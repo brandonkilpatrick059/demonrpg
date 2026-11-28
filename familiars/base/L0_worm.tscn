@@ -15,6 +15,9 @@ familiar_name = "Worm"
 max_hp = 20
 current_hp = 20
 attack = 5
+defense = 5
+speed = 5
+magic = 5
 type = NodePath("TypeExcretion")
 level = 0
 

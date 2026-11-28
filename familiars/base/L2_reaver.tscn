@@ -14,9 +14,10 @@ packedscene_path = "res://familiars/base/L2_reaver.tscn"
 familiar_name = "Reaver"
 max_hp = 15
 current_hp = 15
-attack = 10
-defense = 2
-speed = 2
+attack = 5
+defense = 5
+speed = 5
+magic = 5
 type = NodePath("TypeAcolyte")
 level = 2
 

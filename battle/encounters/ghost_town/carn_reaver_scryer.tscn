@@ -13,12 +13,12 @@ music = ExtResource("2_5l1ub")
 
 [node name="L2carn" parent="." unique_id=1722867992 instance=ExtResource("3_u6stl")]
 visible = false
-max_hp = 40
-current_hp = 40
+max_hp = 60
+current_hp = 60
 attack = 8
-defense = 8
+defense = 12
 speed = 4
-action_cadence_0 = Array[String](["BLOCK", "ATTACK", "BLOCK", "ATTACK", "STAB", "PUSH LEFT"])
+action_cadence_0 = Array[String](["BLOCK", "BLOCK", "BLOCK", "ATTACK", "STAB", "PUSH LEFT"])
 
 [node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("4_5rnhm")]
 visible = false

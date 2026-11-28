@@ -485,7 +485,7 @@ visible = false
 modulate = Color(1, 1, 1, 0)
 position = Vector2(24, 24)
 sprite_frames = ExtResource("26_mgjgc")
-frame_progress = 0.13831054
+frame_progress = 0.47971854
 offset = Vector2(12, 0)
 script = ExtResource("27_3opvd")
 
@@ -522,4 +522,21 @@ texture = ExtResource("30_6h6yh")
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=456840734 groups=["global_modulate"]]
 color = Color(0.6392157, 0.6392157, 0.6392157, 1)
 
+[node name="interact_zone_1" type="Area2D" parent="." unique_id=1360627705 node_paths=PackedStringArray("run_scripts")]
+collision_mask = 2
+script = ExtResource("11_7qqp6")
+gamestate_key = "HAS_MANDRAKE"
+run_if_state = "USED"
+run_scripts = [NodePath("brighten_room")]
+
+[node name="brighten_room" type="Node" parent="interact_zone_1" unique_id=1566353356 node_paths=PackedStringArray("add_node")]
+script = ExtResource("20_6h6yh")
+add_node = NodePath("../../CanvasModulate")
+fade_to = Color(0.6392157, 0.6392157, 0.6392157, 1)
+time_step = 0.5
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="interact_zone_1" unique_id=761856040]
+polygon = PackedVector2Array(24, 24, 72, 24, 72, 144, 96, 144, 96, 24, 96, 0, 24, 0, 0, 0, -24, 0, -24, 24, -24, 96, -24, 144, 0, 144, 72, 144, 72, 120, 0, 120, 0, 24)
+
 [connection signal="body_entered" from="interact_zone_entered_house" to="interact_zone_entered_house" method="_on_body_entered"]
+[connection signal="body_entered" from="interact_zone_1" to="interact_zone_1" method="_on_body_entered"]

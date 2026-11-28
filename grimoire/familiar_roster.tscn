@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://86lg1suye1x"]
+
+[ext_resource type="Script" uid="uid://td4hken4yb66" path="res://scripts/grimoire/familiar_roster.gd" id="1_rbf8d"]
+[ext_resource type="PackedScene" uid="uid://kljr0hxngqkg" path="res://familiars/base/L0_homunculus.tscn" id="2_hsxns"]
+[ext_resource type="PackedScene" uid="uid://c2fp2021t2vq8" path="res://familiars/base/L1_gark.tscn" id="3_aoko8"]
+[ext_resource type="PackedScene" uid="uid://cji52mlwppvu1" path="res://familiars/base/L1_martyr.tscn" id="4_pq5op"]
+[ext_resource type="PackedScene" uid="uid://be8nahf55fp0p" path="res://familiars/base/L1_braim.tscn" id="5_njyg6"]
+[ext_resource type="PackedScene" uid="uid://dogiaxmsxt1y8" path="res://familiars/base/L2_byle.tscn" id="6_1dgur"]
+[ext_resource type="PackedScene" uid="uid://chd5ugll25mm6" path="res://familiars/base/L2_stalf.tscn" id="7_jtt6k"]
+[ext_resource type="PackedScene" uid="uid://73r7ol0x5qyq" path="res://familiars/base/L2_shax.tscn" id="8_bejb6"]
+[ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="9_o4gkv"]
+[ext_resource type="PackedScene" uid="uid://br8pe0ltxqprf" path="res://familiars/base/L2_carn.tscn" id="10_m6ou8"]
+[ext_resource type="PackedScene" uid="uid://fy0jk4wvuhj1" path="res://familiars/base/L2_gorith.tscn" id="11_3q0r5"]
+[ext_resource type="PackedScene" uid="uid://bx34gtoqoco5k" path="res://familiars/base/L0_worm.tscn" id="12_lslcm"]
+[ext_resource type="PackedScene" uid="uid://cno3ohvy65hc8" path="res://familiars/base/L1_scryer.tscn" id="13_v5uwe"]
+[ext_resource type="PackedScene" uid="uid://5cl0snotsklx" path="res://familiars/base/L1_walker.tscn" id="14_770xa"]
+[ext_resource type="PackedScene" uid="uid://dwyadwknobwiw" path="res://familiars/base/L1_cur.tscn" id="15_8fxpt"]
+[ext_resource type="PackedScene" uid="uid://dgil6lq8m0otl" path="res://familiars/base/L1_imp.tscn" id="16_qj7rr"]
+[ext_resource type="PackedScene" uid="uid://c121x6li7hj1m" path="res://familiars/base/L0_damned.tscn" id="17_228si"]
+[ext_resource type="PackedScene" uid="uid://ddlbmm6vmp03i" path="res://familiars/base/L1_ghost.tscn" id="18_rydoc"]
+[ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="19_q1kid"]
+[ext_resource type="PackedScene" uid="uid://d3i3ig2xho7fb" path="res://familiars/base/unknown.tscn" id="20_hsxns"]
+
+[node name="FamiliarRoster" type="Node2D" unique_id=584300725]
+visible = false
+script = ExtResource("1_rbf8d")
+
+[node name="L0Homunculus" parent="." unique_id=2025998125 instance=ExtResource("2_hsxns")]
+position = Vector2(1894.4216, -1698.529)
+
+[node name="L1gark" parent="." unique_id=2120251354 instance=ExtResource("3_aoko8")]
+
+[node name="L1martyr" parent="." unique_id=1657065563 instance=ExtResource("4_pq5op")]
+
+[node name="L1braim" parent="." unique_id=1658016037 instance=ExtResource("5_njyg6")]
+
+[node name="L2byle" parent="." unique_id=1170432072 instance=ExtResource("6_1dgur")]
+
+[node name="L2stalf" parent="." unique_id=2121275838 instance=ExtResource("7_jtt6k")]
+
+[node name="L2shax" parent="." unique_id=749472024 instance=ExtResource("8_bejb6")]
+
+[node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("9_o4gkv")]
+
+[node name="L2carn" parent="." unique_id=1722867992 instance=ExtResource("10_m6ou8")]
+
+[node name="L2gorith" parent="." unique_id=350619396 instance=ExtResource("11_3q0r5")]
+
+[node name="L0Worm" parent="." unique_id=708098482 instance=ExtResource("12_lslcm")]
+
+[node name="L1scryer" parent="." unique_id=795999864 instance=ExtResource("13_v5uwe")]
+
+[node name="L1walker" parent="." unique_id=1872139256 instance=ExtResource("14_770xa")]
+
+[node name="L1cur" parent="." unique_id=330670689 instance=ExtResource("15_8fxpt")]
+
+[node name="L1imp" parent="." unique_id=952569076 instance=ExtResource("16_qj7rr")]
+attack = 1
+defense = 1
+speed = 1
+num_actions = 1
+
+[node name="L0Damned" parent="." unique_id=1463494378 instance=ExtResource("17_228si")]
+attack = 1
+defense = 1
+speed = 1
+magic = 1
+
+[node name="L1ghost" parent="." unique_id=528598057 instance=ExtResource("18_rydoc")]
+
+[node name="L2wraith" parent="." unique_id=674971119 instance=ExtResource("19_q1kid")]
+
+[node name="unknown" parent="." unique_id=898880123 instance=ExtResource("20_hsxns")]

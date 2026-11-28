@@ -51,7 +51,7 @@ func set_basic_actions():
 	var player_ref : Player = get_tree().get_first_node_in_group("player")
 	var actions : Array[String] = []
 	if(player_ref.get_familiars_team().size() > 0):
-		actions.append("GRIMOIRE")
+		actions.append("FAMILIARS")
 		if(player_ref.get_familiars_team().size() > 1):
 			actions.append("SACRIFICE")
 	if(player_ref.has_equip_items()):
@@ -390,7 +390,7 @@ func take_action(action : String):
 		match action:
 			"LEAVE":
 				exit_altar()
-			"GRIMOIRE":
+			"FAMILIARS":
 				main_mode = false
 				grimoire_mode = true
 				handle_grimoire()

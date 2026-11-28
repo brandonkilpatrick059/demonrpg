@@ -15,9 +15,10 @@ packedscene_path = "res://familiars/base/L2_dylith.tscn"
 familiar_name = "Dylith"
 max_hp = 15
 current_hp = 15
-attack = 4
-defense = 4
-speed = 2
+attack = 5
+defense = 5
+speed = 5
+magic = 5
 type = NodePath("TypeBeast")
 level = 3
 

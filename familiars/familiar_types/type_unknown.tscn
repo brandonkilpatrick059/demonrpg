@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c3vamujrhclqq"]
+
+[ext_resource type="Script" uid="uid://3y01n3e0iog5" path="res://scripts/familiars/familiar_type.gd" id="1_byej4"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="2_amdc5"]
+
+[node name="TypeUnknown" type="Node" unique_id=696639826 node_paths=PackedStringArray("name_text", "description_1_text", "description_2_text", "post_battle_buffs", "post_heal_buffs")]
+script = ExtResource("1_byej4")
+name_text = NodePath("name")
+description_1_text = NodePath("description_1")
+description_2_text = NodePath("description_2")
+post_battle_buffs = [NodePath("")]
+post_heal_buffs = [NodePath("")]
+
+[node name="name" type="Node" parent="." unique_id=67882527]
+script = ExtResource("2_amdc5")
+language_map = Array[String](["english"])
+text = Array[String](["???"])
+
+[node name="description_1" type="Node" parent="." unique_id=197035765]
+script = ExtResource("2_amdc5")
+language_map = Array[String](["english"])
+text = Array[String](["???"])
+
+[node name="description_2" type="Node" parent="." unique_id=1383882342]
+script = ExtResource("2_amdc5")
+language_map = Array[String](["english"])
+text = Array[String]([""])

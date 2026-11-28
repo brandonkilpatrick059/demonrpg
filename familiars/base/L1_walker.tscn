@@ -13,8 +13,10 @@ packedscene_path = "res://familiars/base/L1_gark.tscn"
 familiar_name = "Walker"
 max_hp = 10
 current_hp = 10
-attack = 4
-magic = 2
+attack = 5
+defense = 5
+speed = 5
+magic = 5
 num_actions = 2
 type = NodePath("TypeBeast")
 

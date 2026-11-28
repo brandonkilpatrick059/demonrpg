@@ -16,6 +16,10 @@ packedscene_path = "res://familiars/base/L0_homunculus.tscn"
 familiar_name = "Vessel"
 max_hp = 10
 current_hp = 10
+attack = 5
+defense = 5
+speed = 5
+magic = 5
 type = NodePath("TypeHomunculus")
 level = 0
 

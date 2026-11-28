@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://d3i3ig2xho7fb"]
+
+[ext_resource type="Script" uid="uid://ds3mb25b651ui" path="res://scripts/familiars/familiar.gd" id="1_lsnyh"]
+[ext_resource type="SpriteFrames" uid="uid://cv2jfbyqh603j" path="res://sprites/spritesheets/familiars/unknown.tres" id="2_lsnyh"]
+[ext_resource type="PackedScene" uid="uid://c3vamujrhclqq" path="res://familiars/familiar_types/type_unknown.tscn" id="3_lsnyh"]
+
+[node name="unknown" type="Node2D" unique_id=2025998125 node_paths=PackedStringArray("type")]
+script = ExtResource("1_lsnyh")
+packedscene_path = "res://familiars/familiar_types/type_unknown.tscn"
+familiar_name = "???"
+max_hp = 0
+current_hp = 0
+attack = 0
+defense = 0
+speed = 0
+magic = 0
+num_actions = 0
+type = NodePath("TypeUnknown")
+level = -1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=845359863]
+sprite_frames = ExtResource("2_lsnyh")
+animation = &"dead"
+frame_progress = 0.5775326
+
+[node name="actions" type="Node" parent="." unique_id=622052067]
+
+[node name="evolutions" type="Node" parent="." unique_id=1023614109]
+
+[node name="TypeUnknown" parent="." unique_id=696639826 instance=ExtResource("3_lsnyh")]

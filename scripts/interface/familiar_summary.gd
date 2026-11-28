@@ -12,6 +12,8 @@ var select_mode : bool = false
 var equip_item_mode : bool = false
 var item_to_equip : EquipItem = null
 
+var grimoire_mode : bool = false
+
 @onready var action_tabs : Array[SummaryActionTab] = [
 	$summary_action_tabs/summary_action_tab,
 	$summary_action_tabs/summary_action_tab2,
@@ -52,6 +54,22 @@ func disable_equip_item_mode():
 	item_to_equip = null
 	equip_item_mode = false
 
+func enable_grimoire_mode():
+	$hp.visible = false
+	$hp_gauge.visible = false
+	#$attack.visible = false
+	$power_gauge.visible = false
+	$to_next.visible = false
+	#$level.visible = false USED FOR TIERS
+	#$magic.visible = false
+	#$speed.visible = false
+	#$actions.visible = false
+	#$defense.visible = false
+	$power.visible = false
+	$equip_item_interface.visible = false
+	grimoire_mode = true
+	$seal_counter.visible = false
+
 func set_familiars(new_familiars : Array[Familiar]):
 	if(new_familiars.size() > 0):
 		familiars = new_familiars
@@ -67,32 +85,37 @@ func set_familiar(familiar : Familiar):
 		current_familiar.set_inactive()
 		var player = get_tree().get_first_node_in_group("player")
 		current_familiar.reparent(player)
-	if(familiar.is_in_group("player_familiar")):
-		$power.visible = false
-		$to_next.visible = false
-		$seal_counter.visible = true
-		$type_interface.visible = false
-		var player_ref : Player = get_tree().get_first_node_in_group("player")
-		$seal_counter/seal_label.text = str("x",player_ref.get_pentacle_charms())
-		$equip_item_interface.visible = false
-	else:
-		$power.visible = true
-		$to_next.visible = true
-		$seal_counter.visible = false
-		$type_interface.visible = true
-		$equip_item_interface.visible = true
+	if(not grimoire_mode):
+		if(familiar.is_in_group("player_familiar")):
+			$power.visible = false
+			$to_next.visible = false
+			$seal_counter.visible = true
+			$type_interface.visible = false
+			var player_ref : Player = get_tree().get_first_node_in_group("player")
+			$seal_counter/seal_label.text = str("x",player_ref.get_pentacle_charms())
+			$equip_item_interface.visible = false
+		else:
+			$power.visible = true
+			$to_next.visible = true
+			$seal_counter.visible = false
+			$type_interface.visible = true
+			$equip_item_interface.visible = true
 	current_familiar = familiar
 	current_familiar.reparent($familiar_slot)
 	familiar.set_active()
 	if(familiar.is_dead()):
 		familiar.play_animation("dead")
 	familiar.position = Vector2(0,0)
-	$name_label.parse_bbcode(familiar.get_familiar_name())
+	if(not grimoire_mode):
+		$name_label.parse_bbcode(familiar.get_familiar_name())
+	else:
+		var exclude_sigil : bool = true
+		$name_label.parse_bbcode(familiar.get_familiar_name(exclude_sigil))
 	var hp_gauge : HPGauge = $hp_gauge
 	var hp_fraction : float = float(familiar.get_current_hp())/float(familiar.get_max_hp())
 	var no_animate : bool = true
 	hp_gauge.set_gauge(hp_fraction, no_animate)
-	if(familiar.get_exp_to_next_int() > 0):
+	if(familiar.get_exp_to_next_int() > 0 and not grimoire_mode):
 		$power_gauge.visible = true
 		var exp_fraction : float = float(familiar.get_exp())/float(familiar.get_exp_to_next_int())
 		$power_gauge.set_gauge(exp_fraction, no_animate)
@@ -106,11 +129,17 @@ func set_familiar(familiar : Familiar):
 	$speed.text = str("SPEED : ",familiar.get_speed())
 	$magic.text = str("MAGIC : ",familiar.get_magic())
 	$actions.text = str("ACTIONS : ",familiar.get_num_actions())
-	$level.text = str("LEVEL: ",familiar.get_level())
+	if(not grimoire_mode):
+		$level.text = str("LEVEL: ",familiar.get_level())
+	else:
+		$level.text = str("TIER ",familiar.get_tier()+1)
 	if(familiar.is_stored()):
 		$stored_label.visible = true
 	else:
 		$stored_label.visible = false
+	if(grimoire_mode):
+		$stored_label.visible = true
+		$stored_label.text = str("#",familiar_index+1)
 	var familiar_type = familiar.get_familiar_type()
 	if(familiar_type != null):
 		$type_interface/type_label.parse_bbcode(familiar_type.get_type_name_text())

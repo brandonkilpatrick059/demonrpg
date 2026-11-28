@@ -38,6 +38,7 @@
 [ext_resource type="PackedScene" uid="uid://cci1ti3tgr2o2" path="res://equip_items/equip_item_blunt_fang.tscn" id="33_e8j2x"]
 [ext_resource type="PackedScene" uid="uid://5p4stnatam7k" path="res://equip_items/equip_item_cloudy_cross.tscn" id="34_e8j2x"]
 [ext_resource type="PackedScene" uid="uid://bpto0tf7an84i" path="res://equip_items/equip_item_beast_blade.tscn" id="35_pvawi"]
+[ext_resource type="PackedScene" uid="uid://cdomxvm5i24y4" path="res://item/pentacle_seal.tscn" id="39_2dw44"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -1186,3 +1187,7 @@ gamestate_name = "GHOST_TOWN_BLADE_1"
 item = NodePath("EquipItemBeastBlade")
 
 [node name="EquipItemBeastBlade" parent="EquipItemPickupBeastBlade" unique_id=197717711 instance=ExtResource("35_pvawi")]
+
+[node name="PentacleSeal" parent="." unique_id=219853237 instance=ExtResource("39_2dw44")]
+position = Vector2(1032, -24)
+seal_name = "GHOST_TOWN_INT_1"

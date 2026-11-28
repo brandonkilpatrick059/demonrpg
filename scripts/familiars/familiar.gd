@@ -160,6 +160,9 @@ func get_exp_value() -> int:
 	total = total + experience
 	return total
 
+func get_tier() -> int:
+	return level
+
 func get_level() -> int:
 	var total = max_hp
 	total = total + attack

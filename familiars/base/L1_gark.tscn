@@ -17,8 +17,10 @@ packedscene_path = "res://familiars/base/L1_gark.tscn"
 familiar_name = "Gark"
 max_hp = 10
 current_hp = 10
-attack = 4
-magic = 2
+attack = 5
+defense = 5
+speed = 5
+magic = 5
 type = NodePath("TypeExcretion")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1615893862]

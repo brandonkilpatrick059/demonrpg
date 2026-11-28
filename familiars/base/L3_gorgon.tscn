@@ -14,9 +14,10 @@ packedscene_path = "res://familiars/base/L2_gorgon.tscn"
 familiar_name = "Gorgon"
 max_hp = 15
 current_hp = 15
-attack = 4
+attack = 5
 defense = 5
-speed = 2
+speed = 5
+magic = 5
 type = NodePath("TypeBeast")
 level = 3
 

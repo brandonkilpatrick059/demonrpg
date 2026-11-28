@@ -15,8 +15,10 @@ packedscene_path = "res://familiars/base/L1_braim.tscn"
 familiar_name = "Braim"
 max_hp = 10
 current_hp = 10
-attack = 3
-defense = 3
+attack = 5
+defense = 5
+speed = 5
+magic = 5
 type = NodePath("TypeBeast")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=317345956]

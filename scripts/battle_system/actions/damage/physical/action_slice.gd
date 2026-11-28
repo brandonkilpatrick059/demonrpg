@@ -13,7 +13,7 @@ func get_summary(actor : Familiar)-> String:
 	summary = str(summary,"-[color=white]")
 	summary = str(summary,get_min_max_string(actor.get_attack(),actor.get_attack()+actor.get_attack()))
 	summary = str(summary,str("[color=darkred] PHYSICAL DAMAGE [/color]"))
-	summary = str(summary,str("[color=white]TO[/color][color=purple] TWO ADJACENT[/color]"))
+	summary = str(summary,str("[color=white]TO[/color][color=yellow] TWO ADJACENT[/color]"))
 	return summary
 
 func get_announcement(actor : Familiar, target : Familiar) -> String:
@@ -47,7 +47,7 @@ func get_slain_message(actor : Familiar, target : Familiar) -> String:
 func _ready() -> void:
 	action_name = "SLICE"
 	target_type = TargetType.TWO_ADJACENT_OPPONENT
-	energy_cost = 2
+	energy_cost = 1
 	damage_type = DamageType.PHYSICAL
 
 func clean_up():
