@@ -76,10 +76,9 @@ current_zone = NodePath("zone_grandmas_house")
 states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE"])
 states_map_values = Array[String](["TRUE", "TRUE", "TRUE"])
 
-[node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("stored_equip_items") instance=ExtResource("3_r2q7f")]
+[node name="Player" parent="." unique_id=286954556 instance=ExtResource("3_r2q7f")]
 position = Vector2(1728, -1656)
 pentacle_charms = 3
-stored_equip_items = [null]
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1878750654 groups=["camera"]]
 process_mode = 3

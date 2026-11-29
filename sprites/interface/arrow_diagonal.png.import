@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcgjxmyry5lum"
-path="res://.godot/imported/L2_carn_spritesheet.png-ede00c8ff608555ea5afdda1db9e3728.ctex"
+uid="uid://bayq7xeflyjec"
+path="res://.godot/imported/arrow_diagonal.png-ac91bd9b92f5a9467a74b6860146ad68.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/spritesheets/familiars/L2_carn_spritesheet.png"
-dest_files=["res://.godot/imported/L2_carn_spritesheet.png-ede00c8ff608555ea5afdda1db9e3728.ctex"]
+source_file="res://sprites/interface/arrow_diagonal.png"
+dest_files=["res://.godot/imported/arrow_diagonal.png-ac91bd9b92f5a9467a74b6860146ad68.ctex"]
 
 [params]
 

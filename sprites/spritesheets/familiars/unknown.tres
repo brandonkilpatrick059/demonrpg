@@ -48,7 +48,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_p11eu")
 }],
 "loop": 1,
-"name": &"dead",
+"name": &"default",
 "speed": 2.0
 }, {
 "frames": [{
@@ -71,6 +71,6 @@ animations = [{
 "texture": SubResource("AtlasTexture_p11eu")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"default_2",
 "speed": 2.0
 }]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://6bl3n2x812bq"]
 
-[ext_resource type="Script" uid="uid://cgq0in6ytnppd" path="res://grimoire/grimoire_interface.gd" id="1_8k1qe"]
+[ext_resource type="Script" uid="uid://cgq0in6ytnppd" path="res://scripts/grimoire/grimoire_interface.gd" id="1_8k1qe"]
 [ext_resource type="PackedScene" uid="uid://c1lfqegt2qsda" path="res://interface/familiar_summary.tscn" id="2_dlfeu"]
 [ext_resource type="PackedScene" uid="uid://86lg1suye1x" path="res://grimoire/familiar_roster.tscn" id="3_83x7a"]
 

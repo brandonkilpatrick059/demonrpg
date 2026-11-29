@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_5l1ub"]
 [ext_resource type="AudioStream" uid="uid://dwsr4t8ydmprb" path="res://audio/music/battle_1.ogg" id="2_5l1ub"]
-[ext_resource type="PackedScene" uid="uid://br8pe0ltxqprf" path="res://familiars/base/L2_carn.tscn" id="3_u6stl"]
+[ext_resource type="PackedScene" uid="uid://br8pe0ltxqprf" path="res://familiars/base/L2_garn.tscn" id="3_u6stl"]
 [ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="4_5rnhm"]
 [ext_resource type="PackedScene" uid="uid://cno3ohvy65hc8" path="res://familiars/base/L1_scryer.tscn" id="5_w834r"]
 

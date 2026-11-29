@@ -3,7 +3,7 @@ class_name FamiliarRoster extends Node2D
 var name_roster : Array[String] = []
 var full_roster : Array[Familiar] = []
 
-var known_roster : Array[String] = ["Vessel","Gark","Carn","Stalf","Reaver"]
+var known_roster : Array[String] = ["Vessel","Gark","Garn","Byle","Shax","Braim","Martyr"]
 
 func _ready() -> void:
 	for child : Familiar in get_children():
@@ -16,6 +16,19 @@ func _ready() -> void:
 
 func get_familiar_by_index(index : int) -> Familiar:
 	return get_children()[index]
+
+func get_familiar_by_name(familiar_name : String) -> Familiar:
+	for familiar : Familiar in full_roster:
+		var exclude_sigil : bool = true
+		if(familiar.get_familiar_name(exclude_sigil) == familiar_name):
+			return familiar
+	return null
+
+func get_known_familiar_by_name(familiar_name : String) -> Familiar:
+	if(known_roster.has(familiar_name)):
+		return get_familiar_by_name(familiar_name)
+	else:
+		return $unknown
 
 func get_known_roster() -> Array[Familiar]:
 	var roster : Array[Familiar] = []

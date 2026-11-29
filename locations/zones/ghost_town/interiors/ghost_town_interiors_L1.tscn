@@ -27,7 +27,7 @@
 [ext_resource type="PackedScene" uid="uid://bdjob42clmg2b" path="res://battle/encounters/ghost_town/gorith_martyr.tscn" id="24_s4glu"]
 [ext_resource type="SpriteFrames" uid="uid://0niuxcdvgobh" path="res://sprites/spritesheets/monsters/shade_monster_martyr.tres" id="25_dai7j"]
 [ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="25_e4asu"]
-[ext_resource type="PackedScene" uid="uid://dghcn6ea4r6gu" path="res://battle/encounters/ghost_town/carn_reaver_scryer.tscn" id="26_dai7j"]
+[ext_resource type="PackedScene" uid="uid://dghcn6ea4r6gu" path="res://battle/encounters/ghost_town/garn_reaver_scryer.tscn" id="26_dai7j"]
 [ext_resource type="PackedScene" uid="uid://cfsbh1v3m3eh0" path="res://battle/encounters/ghost_town/walker_byle.tscn" id="26_nwvyl"]
 [ext_resource type="Script" uid="uid://jmycwf28f4i8" path="res://scripts/interface/altar.gd" id="27_fwl25"]
 [ext_resource type="Texture2D" uid="uid://l77vpgovl8o0" path="res://sprites/props/exterior/altar.png" id="28_csypn"]

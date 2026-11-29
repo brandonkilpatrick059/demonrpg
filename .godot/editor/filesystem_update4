@@ -113,3 +113,14 @@ res://familiars/base/L0_homunculus.tscn
 res://familiars/base/unknown.tscn
 res://familiars/familiar_types/type_unknown.tscn
 res://sprites/spritesheets/familiars/unknown.tres
+res://battle/actions/action_scry.tscn
+res://battle/encounters/ghost_town/four_curs.tscn
+res://battle/encounters/homunculus_encounter_1.tscn
+res://battle/encounters/homunculus_encounter_2.tscn
+res://grimoire/evol_tree_node.tscn
+res://scripts/grimoire/evol_tree_node.gd
+res://grimoire/evol_trees/vessel_evol_tree.tscn
+res://scripts/grimoire/tree_node_arrow.gd
+res://grimoire/evol_tree_viewer.tscn
+res://scripts/grimoire/evol_tree.gd
+res://familiars/base/L2_garn.tscn

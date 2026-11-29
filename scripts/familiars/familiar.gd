@@ -688,6 +688,9 @@ func load_from_dictionary(dictionary : Dictionary):
 		add_child(loaded_item)
 		set_equipped_item(loaded_item)
 
+func get_sprite_frames() -> SpriteFrames:
+	return $AnimatedSprite2D.sprite_frames
+
 func _physics_process(delta: float) -> void:
 	if(active):
 		if(one_shot_animating &&

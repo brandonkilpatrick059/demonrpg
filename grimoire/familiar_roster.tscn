@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://chd5ugll25mm6" path="res://familiars/base/L2_stalf.tscn" id="7_jtt6k"]
 [ext_resource type="PackedScene" uid="uid://73r7ol0x5qyq" path="res://familiars/base/L2_shax.tscn" id="8_bejb6"]
 [ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="9_o4gkv"]
-[ext_resource type="PackedScene" uid="uid://br8pe0ltxqprf" path="res://familiars/base/L2_carn.tscn" id="10_m6ou8"]
+[ext_resource type="PackedScene" uid="uid://br8pe0ltxqprf" path="res://familiars/base/L2_garn.tscn" id="10_m6ou8"]
 [ext_resource type="PackedScene" uid="uid://fy0jk4wvuhj1" path="res://familiars/base/L2_gorith.tscn" id="11_3q0r5"]
 [ext_resource type="PackedScene" uid="uid://bx34gtoqoco5k" path="res://familiars/base/L0_worm.tscn" id="12_lslcm"]
 [ext_resource type="PackedScene" uid="uid://cno3ohvy65hc8" path="res://familiars/base/L1_scryer.tscn" id="13_v5uwe"]
@@ -21,7 +21,7 @@
 [ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="19_q1kid"]
 [ext_resource type="PackedScene" uid="uid://d3i3ig2xho7fb" path="res://familiars/base/unknown.tscn" id="20_hsxns"]
 
-[node name="FamiliarRoster" type="Node2D" unique_id=584300725]
+[node name="FamiliarRoster" type="Node2D" unique_id=584300725 groups=["familiar_roster"]]
 visible = false
 script = ExtResource("1_rbf8d")
 

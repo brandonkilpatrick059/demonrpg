@@ -258,7 +258,7 @@ dark_texts = Array[bool]([true, true, true, true, true, true, true, true])
 [node name="text13" type="Node" parent="interactable_area_book2/play_texts2" unique_id=232587790]
 script = ExtResource("13_6h6yh")
 language_map = Array[String](["english"])
-text = Array[String](["[color=white]You place the mandrake root in the center of the circle"])
+text = Array[String](["[color=white]You place the [color=purple]Mandrake Root[/color] in the center of the circle"])
 
 [node name="text14" type="Node" parent="interactable_area_book2/play_texts2" unique_id=734884711 node_paths=PackedStringArray("script_node")]
 script = ExtResource("13_6h6yh")
@@ -485,7 +485,7 @@ visible = false
 modulate = Color(1, 1, 1, 0)
 position = Vector2(24, 24)
 sprite_frames = ExtResource("26_mgjgc")
-frame_progress = 0.47971854
+frame_progress = 0.36580318
 offset = Vector2(12, 0)
 script = ExtResource("27_3opvd")
 
