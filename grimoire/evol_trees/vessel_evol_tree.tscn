@@ -12,56 +12,56 @@ down_left_arrow = true
 down_right_arrow = true
 path_names = Array[String](["Shield", "Evil Eye", "Blade"])
 
-[node name="Gark" parent="Vessel" unique_id=1865130721 instance=ExtResource("1_e8v85")]
+[node name="Gark" parent="." unique_id=1865130721 instance=ExtResource("1_e8v85")]
 position = Vector2(96, 96)
 up_right_arrow = true
 down_right_arrow = true
 path_names = Array[String](["Fire", "Healing"])
 
-[node name="Byle" parent="Vessel/Gark" unique_id=1637801225 instance=ExtResource("1_e8v85")]
-position = Vector2(96, 96)
-down_arrow = true
-down_right_arrow = true
-path_names = Array[String]([])
-
-[node name="Stalf" parent="Vessel/Gark" unique_id=865884680 instance=ExtResource("1_e8v85")]
-position = Vector2(96, -96)
-up_right_arrow = true
-down_right_arrow = true
-path_names = Array[String]([])
-
-[node name="Martyr" parent="Vessel" unique_id=480627777 instance=ExtResource("1_e8v85")]
+[node name="Martyr" parent="." unique_id=480627777 instance=ExtResource("1_e8v85")]
 position = Vector2(-96, 96)
 up_left_arrow = true
 down_left_arrow = true
 path_names = Array[String](["Blade", "Jackal"])
 
-[node name="Reaver" parent="Vessel/Martyr" unique_id=1572663443 instance=ExtResource("1_e8v85")]
-position = Vector2(-96, 96)
-down_arrow = true
-down_left_arrow = true
-path_names = Array[String]([])
-
-[node name="Shax" parent="Vessel/Martyr" unique_id=2022668867 instance=ExtResource("1_e8v85")]
-position = Vector2(-96, -96)
-up_left_arrow = true
-down_left_arrow = true
-path_names = Array[String]([])
-
-[node name="Braim" parent="Vessel" unique_id=1807203687 instance=ExtResource("1_e8v85")]
+[node name="Braim" parent="." unique_id=1807203687 instance=ExtResource("1_e8v85")]
 position = Vector2(0, -96)
 up_left_arrow = true
 up_right_arrow = true
 path_names = Array[String](["Boar", "Ox"])
 
-[node name="Garn" parent="Vessel/Braim" unique_id=573786157 instance=ExtResource("1_e8v85")]
-position = Vector2(-96, -96)
+[node name="Byle" parent="." unique_id=1637801225 instance=ExtResource("1_e8v85")]
+position = Vector2(192, 192)
+down_arrow = true
+down_right_arrow = true
+path_names = Array[String]([])
+
+[node name="Stalf" parent="." unique_id=865884680 instance=ExtResource("1_e8v85")]
+position = Vector2(192, 0)
+up_right_arrow = true
+down_right_arrow = true
+path_names = Array[String]([])
+
+[node name="Reaver" parent="." unique_id=1572663443 instance=ExtResource("1_e8v85")]
+position = Vector2(-192, 192)
+down_arrow = true
+down_left_arrow = true
+path_names = Array[String]([])
+
+[node name="Shax" parent="." unique_id=2022668867 instance=ExtResource("1_e8v85")]
+position = Vector2(-192, 0)
+up_left_arrow = true
+down_left_arrow = true
+path_names = Array[String]([])
+
+[node name="Garn" parent="." unique_id=573786157 instance=ExtResource("1_e8v85")]
+position = Vector2(-96, -192)
 up_arrow = true
 up_left_arrow = true
 path_names = Array[String]([])
 
-[node name="Gorith" parent="Vessel/Braim" unique_id=1018751796 instance=ExtResource("1_e8v85")]
-position = Vector2(96, -96)
+[node name="Gorith" parent="." unique_id=1018751796 instance=ExtResource("1_e8v85")]
+position = Vector2(96, -192)
 up_arrow = true
 up_right_arrow = true
 path_names = Array[String]([])

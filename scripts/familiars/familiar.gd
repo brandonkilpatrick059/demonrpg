@@ -26,6 +26,8 @@ var actions_taken = 0
 
 @export var evolutions : Array[Evolution] = []
 
+@export var evol_tree_path : String = ""
+
 var max_energy = 4
 var current_energy = 0
 var energy_depleted : bool = false
@@ -690,6 +692,9 @@ func load_from_dictionary(dictionary : Dictionary):
 
 func get_sprite_frames() -> SpriteFrames:
 	return $AnimatedSprite2D.sprite_frames
+
+func get_evol_tree_path() -> String:
+	return evol_tree_path
 
 func _physics_process(delta: float) -> void:
 	if(active):

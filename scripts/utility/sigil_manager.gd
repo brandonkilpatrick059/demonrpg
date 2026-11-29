@@ -42,7 +42,9 @@ static func get_unused_sigil() -> String:
 	for sigil in sigils:
 		if(used_sigils.find(sigil) < 0):
 			unused_sigils.append(sigil)
-	var unused_sigil = unused_sigils[randi_range(0,unused_sigils.size()-1)]
+	var unused_sigil = ""
+	if(unused_sigils.size() > 0):
+		unused_sigil = unused_sigils[randi_range(0,unused_sigils.size()-1)]
 	checkout_sigil(unused_sigil)
 	return unused_sigil
 

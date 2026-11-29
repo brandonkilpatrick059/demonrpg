@@ -20,6 +20,7 @@ defense = 5
 speed = 5
 magic = 5
 type = NodePath("TypeAcolyte")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
 level = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=998839229]

@@ -22,6 +22,7 @@ defense = 5
 speed = 5
 magic = 5
 type = NodePath("TypeExcretion")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1615893862]
 sprite_frames = ExtResource("2_4v8pp")

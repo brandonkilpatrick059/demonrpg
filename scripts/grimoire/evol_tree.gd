@@ -1,7 +1,11 @@
-extends Node2D
+class_name EvolTree extends Node2D
 
 func _physics_process(delta: float) -> void:
 	handle_input()
+
+func center_on_name(center_name : String):
+	var name_vect : Vector2 = get_node(center_name).global_position
+	global_position = global_position - name_vect
 
 func handle_input():
 	var speed : int = 2

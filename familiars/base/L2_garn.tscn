@@ -20,6 +20,7 @@ defense = 5
 speed = 5
 magic = 5
 type = NodePath("TypeBeast")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
 level = 2
 capture_hp_percent = 0.2
 

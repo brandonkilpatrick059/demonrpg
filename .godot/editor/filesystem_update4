@@ -124,3 +124,5 @@ res://scripts/grimoire/tree_node_arrow.gd
 res://grimoire/evol_tree_viewer.tscn
 res://scripts/grimoire/evol_tree.gd
 res://familiars/base/L2_garn.tscn
+res://scripts/grimoire/evol_tree_viewer.gd
+res://scripts/utility/sigil_manager.gd

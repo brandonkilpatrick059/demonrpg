@@ -13,6 +13,7 @@ var equip_item_mode : bool = false
 var item_to_equip : EquipItem = null
 
 var grimoire_mode : bool = false
+var evol_tree_viewer_mode : bool = false
 
 @onready var action_tabs : Array[SummaryActionTab] = [
 	$summary_action_tabs/summary_action_tab,
@@ -197,6 +198,13 @@ func hide_item():
 	$equip_item_interface/description_box.visible = false
 	$equip_item_interface/sprite.stop()
 
+func evol_tree_callback():
+	evol_tree_viewer_mode = false
+	$familiar_slot.visible = true
+	$stored_label.visible = true
+	$AudioStreamPlayer.stream = load("res://audio/effects/brush_snare.ogg")
+	$AudioStreamPlayer.play()
+
 func handle_input():
 	if(Input.is_action_just_pressed("right")):
 		if(familiars[familiar_index].get_equipped_item() != null and not
@@ -221,6 +229,20 @@ func handle_input():
 			set_familiar(familiars[familiar_index])
 		$AudioStreamPlayer.stream = load("res://audio/effects/click.ogg")
 		$AudioStreamPlayer.play()
+	if(grimoire_mode and 
+	Input.is_action_just_pressed("action_1")):
+		var current_familiar : Familiar = familiars[familiar_index]
+		if(current_familiar.get_evol_tree_path() != ""):
+			var evol_tree_viewer : EvolTreeViewer = load("res://grimoire/evol_tree_viewer.tscn").instantiate()
+			add_child(evol_tree_viewer)
+			var path : String = current_familiar.get_evol_tree_path()
+			var no_sigil : bool = true
+			evol_tree_viewer.load_evol_tree(path,current_familiar.get_familiar_name(no_sigil))
+			evol_tree_viewer_mode = true
+			$familiar_slot.visible = false
+			$stored_label.visible = false
+			$AudioStreamPlayer.stream = load("res://audio/effects/bell_quick.ogg")
+			$AudioStreamPlayer.play()
 	if(select_mode and 
 	Input.is_action_just_pressed("action_1")):
 		if(equip_item_mode):
@@ -258,8 +280,9 @@ func exit_summary():
 	queue_free()
 
 func _physics_process(delta: float) -> void:
-	if(not equip_exiting):
-		handle_input()
-	elif(equip_exit_timer.is_stopped()):
-		selection_callback_node.summary_select_callback(familiars[familiar_index])
-		exit_summary()
+	if(not evol_tree_viewer_mode):
+		if(not equip_exiting):
+			handle_input()
+		elif(equip_exit_timer.is_stopped()):
+			selection_callback_node.summary_select_callback(familiars[familiar_index])
+			exit_summary()
