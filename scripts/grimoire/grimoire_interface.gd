@@ -2,8 +2,23 @@ class_name GrimoireInterface extends Node2D
 
 var initialized : bool = false
 
+var callback_node : Node = null
+
+func set_callback(node : Node):
+	callback_node = node
+
+func summary_callback():
+	callback_node.grimoire_callback()
+	queue_free()
+
+func _ready() -> void:
+	visible = false
+
 func _physics_process(delta: float) -> void:
 	if(not initialized):
 		$FamiliarSummary.enable_grimoire_mode()
 		$FamiliarSummary.set_familiars($FamiliarRoster.get_known_roster())
+		$FamiliarSummary.set_grimoire_mode_callback_node(callback_node)
 		initialized = true
+	else:
+		visible = true

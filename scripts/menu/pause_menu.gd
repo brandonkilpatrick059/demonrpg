@@ -4,6 +4,7 @@ extends Node2D
 @onready var video : Label = $menu/VBoxContainer/video
 @onready var controls : Label = $menu/VBoxContainer/controls
 @onready var return_to_game : Label = $menu/VBoxContainer/return
+@onready var grimoire : Label = $menu/VBoxContainer/grimoire
 @onready var quit : Label = $menu/VBoxContainer/quit
 
 var selected_index : int = 0
@@ -16,13 +17,22 @@ var transition_to_scene : PackedScene = null
 var active : bool = false
 var parent_menu : Node = null
 
+var grimoire_loading : bool = false
+var grimoire_timer := Timer.new()
+
 func set_parent_menu(menu : Node):
 	parent_menu = menu
 
 func _ready() -> void:
 	active = true
+	grimoire_timer.one_shot = true
+	add_child(grimoire_timer)
 	$AudioStreamPlayer.stream = load("res://audio/effects/bell_quick.ogg")
 	$AudioStreamPlayer.play()
+	#TODO: collision doesn't seem to work when the grimoire web runs in the pause menu
+	#can't figure it out might come back and try again later but until then it's not a big deal
+	#menu_buttons = ["GRIMOIRE","AUDIO","VIDEO","CONTROLS","RETURN","QUIT"]
+	#menu_labels = [grimoire,audio,video,controls,return_to_game,quit]
 	menu_buttons = ["AUDIO","VIDEO","CONTROLS","RETURN","QUIT"]
 	menu_labels = [audio,video,controls,return_to_game,quit]
 
@@ -40,6 +50,22 @@ func handle_control():
 	elif(Input.is_action_just_pressed("action_1")):
 		var selection : String = menu_buttons[selected_index]
 		match selection:
+			#"GRIMOIRE":
+				#var camera : Camera2D = get_tree().get_first_node_in_group("camera")
+				#$loading.global_position = camera.get_screen_center_position()
+				#$loading.visible = true
+				#grimoire_loading = true
+				#grimoire_timer.start(0.2)
+				#set_inactive()
+			"AUDIO": 
+				var audio_menu = load("res://menu/audio_menu.tscn").instantiate()
+				var camera : Camera2D = get_tree().get_first_node_in_group("camera")
+				audio_menu.global_position = camera.get_screen_center_position()
+				add_child(audio_menu)
+				audio_menu.set_parent_menu(self)
+				$AudioStreamPlayer.stream = load("res://audio/effects/bell_quicker.ogg")
+				$AudioStreamPlayer.play()
+				set_inactive()
 			"AUDIO": 
 				var audio_menu = load("res://menu/audio_menu.tscn").instantiate()
 				var camera : Camera2D = get_tree().get_first_node_in_group("camera")
@@ -98,6 +124,13 @@ func set_inactive():
 func set_active():
 	active = true
 
+func grimoire_callback():
+	$loading.visible = false
+	$AudioStreamPlayer.stream = load("res://audio/effects/brush_snare.ogg")
+	$AudioStreamPlayer.play()
+	grimoire_timer.start(0.5)
+	set_active()
+
 func fade_out():
 	var fade_node : FadeNode = load("res://utility/faders/fade_node.tscn").instantiate()
 	var fade_out = Color(1,1,1,1)
@@ -108,7 +141,14 @@ func fade_out():
 func _physics_process(delta: float) -> void:
 	var camera : Camera2D = get_tree().get_first_node_in_group("camera")
 	global_position = camera.get_screen_center_position()
-	if(active):
+	if(grimoire_timer.is_stopped() and grimoire_loading):
+		var grimoire_menu : GrimoireInterface = load("res://grimoire/grimoire_interface.tscn").instantiate()
+		grimoire_menu.set_callback(self)
+		add_child(grimoire_menu)
+		grimoire_menu.global_position = camera.get_screen_center_position()
+		grimoire_loading = false
+		$loading.visible = false
+	if(grimoire_timer.is_stopped() and active):
 		var index = 0
 		for label in menu_labels:
 			if(index == selected_index):

@@ -13,6 +13,17 @@ light_mode = 1
 font = ExtResource("3_cdtl2")
 font_size = 8
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vy7sn"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_5urqu"]
+light_mode = 1
+
+[sub_resource type="LabelSettings" id="LabelSettings_lgp46"]
+font = ExtResource("3_cdtl2")
+font_size = 8
+font_color = Color(1, 0, 0, 1)
+
 [node name="PauseMenu" type="Node2D" unique_id=1002540959]
 process_mode = 3
 z_index = 51
@@ -44,6 +55,13 @@ offset_bottom = 32.0
 grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
+
+[node name="grimoire" type="Label" parent="menu/VBoxContainer" unique_id=45872289]
+material = SubResource("CanvasItemMaterial_j1qn7")
+layout_mode = 2
+text = "GRIMOIRE"
+label_settings = SubResource("LabelSettings_e2duo")
+horizontal_alignment = 1
 
 [node name="audio" type="Label" parent="menu/VBoxContainer" unique_id=1126434005]
 material = SubResource("CanvasItemMaterial_j1qn7")
@@ -79,3 +97,23 @@ layout_mode = 2
 text = "QUIT TO MAIN MENU"
 label_settings = SubResource("LabelSettings_e2duo")
 horizontal_alignment = 1
+
+[node name="loading" type="Node2D" parent="." unique_id=1408883095]
+visible = false
+z_index = 5
+
+[node name="Polygon2D" type="Polygon2D" parent="loading" unique_id=1101784540]
+material = SubResource("CanvasItemMaterial_vy7sn")
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-192, -192, 192, -192, 192, 180, -192, 180)
+
+[node name="loading" type="Label" parent="loading" unique_id=1262948078]
+material = SubResource("CanvasItemMaterial_5urqu")
+offset_left = -29.0
+offset_top = -11.0
+offset_right = 33.0
+offset_bottom = 12.0
+text = "LOADING"
+label_settings = SubResource("LabelSettings_lgp46")
+horizontal_alignment = 1
+vertical_alignment = 1

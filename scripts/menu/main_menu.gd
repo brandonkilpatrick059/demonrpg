@@ -6,7 +6,9 @@ extends Node2D
 @onready var video : Label = $VBoxContainer/video
 @onready var controls : Label = $VBoxContainer/controls
 @onready var exit : Label = $VBoxContainer/exit
+@onready var grimoire : Label = $VBoxContainer/grimoire
 @export var web_build : bool = false
+@export var loading_screen : Node = null
 
 var selected_index : int = 0
 
@@ -17,19 +19,24 @@ var transition_to_scene : String = ""
 
 var active : bool = false
 
+var grimoire_loading : bool = false
+var grimoire_timer := Timer.new()
+
 func _ready() -> void:
+	grimoire_timer.one_shot = true
+	add_child(grimoire_timer)
 	var saves_exist : bool = false
 	saves_exist = $save_load_manager.saves_exist()
 	if(saves_exist):
-		menu_buttons = ["NEW","LOAD","AUDIO","VIDEO","CONTROLS"]
-		menu_labels = [new_game,load_game,audio,video,controls]
+		menu_buttons = ["NEW","LOAD","GRIMOIRE","AUDIO","VIDEO","CONTROLS"]
+		menu_labels = [new_game,load_game,grimoire,audio,video,controls]
 	else:
 		menu_buttons = ["NEW","AUDIO","VIDEO","CONTROLS"]
 		menu_labels = [new_game,audio,video,controls]
 		load_game.visible = false
 	if(not web_build):
 		menu_buttons.append("EXIT")
-		menu_labels = [exit]
+		menu_labels.append(exit)
 		exit.visible = true
 	else:
 		exit.visible = false
@@ -62,15 +69,22 @@ func handle_control():
 					$AudioStreamPlayer.stream = load("res://audio/effects/bell_full_low.ogg")
 					$AudioStreamPlayer.play()
 					get_tree().get_first_node_in_group("music_player").stop()
-					active = false
+					set_inactive()
 					fade_out()
 				"LOAD":
 					transition_to_scene = "res://locations/zone_manager_load.tscn"
 					$AudioStreamPlayer.stream = load("res://audio/effects/bell_full_low.ogg")
 					$AudioStreamPlayer.play()
 					get_tree().get_first_node_in_group("music_player").stop()
-					active = false
+					set_inactive()
 					fade_out()
+				"GRIMOIRE":
+					var camera : Camera2D = get_tree().get_first_node_in_group("camera")
+					loading_screen.global_position = camera.get_screen_center_position()
+					loading_screen.visible = true
+					grimoire_loading = true
+					grimoire_timer.start(0.2)
+					set_inactive()
 				"AUDIO":
 					var audio_menu = load("res://menu/audio_menu.tscn").instantiate()
 					var camera : Camera2D = get_tree().get_first_node_in_group("camera")
@@ -101,6 +115,13 @@ func handle_control():
 				"EXIT":
 					get_tree().quit() 
 
+func grimoire_callback():
+	set_active()
+	loading_screen.visible = false
+	$AudioStreamPlayer.stream = load("res://audio/effects/brush_snare.ogg")
+	$AudioStreamPlayer.play()
+	
+
 func fade_out():
 	var fade_node : FadeNode = load("res://utility/faders/fade_node.tscn").instantiate()
 	var fade_out = Color(1,1,1,1)
@@ -115,6 +136,12 @@ func play_sound(stream : AudioStream):
 func _physics_process(delta: float) -> void:
 	var camera : Camera2D = get_tree().get_first_node_in_group("camera")
 	global_position = camera.get_screen_center_position()
+	if(grimoire_timer.is_stopped() and grimoire_loading):
+		var grimoire_menu : GrimoireInterface = load("res://grimoire/grimoire_interface.tscn").instantiate()
+		grimoire_menu.set_callback(self)
+		get_parent().add_child(grimoire_menu)
+		grimoire_menu.global_position = camera.get_screen_center_position()
+		grimoire_loading = false
 	if(active):
 		var index = 0
 		for label in menu_labels:

@@ -178,6 +178,18 @@ offset_bottom = -46.0
 text = "DEFENSE : 999"
 label_settings = SubResource("LabelSettings_n3wst")
 
+[node name="evol_tree_label" type="Label" parent="." unique_id=510456442]
+visible = false
+material = SubResource("CanvasItemMaterial_k8h1s")
+offset_left = -47.0
+offset_top = -55.0
+offset_right = 11.0
+offset_bottom = -31.0
+text = "SELECT FOR WEB VIEW"
+label_settings = SubResource("LabelSettings_n3wst")
+horizontal_alignment = 1
+autowrap_mode = 2
+
 [node name="name_label" type="RichTextLabel" parent="." unique_id=852042283]
 material = SubResource("CanvasItemMaterial_k8h1s")
 offset_left = -47.0

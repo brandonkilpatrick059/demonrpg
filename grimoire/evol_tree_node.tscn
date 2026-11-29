@@ -7,6 +7,9 @@
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="4_xepk2"]
 [ext_resource type="Texture2D" uid="uid://dcmycv1vq5mta" path="res://sprites/interface/small_dark_box.png" id="5_xepk2"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_xiyb4"]
+light_mode = 1
+
 [sub_resource type="LabelSettings" id="LabelSettings_cea73"]
 font = ExtResource("4_xepk2")
 font_size = 8
@@ -14,28 +17,37 @@ font_size = 8
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
 size = Vector2(24, 24)
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_3iwel"]
+light_mode = 1
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3iwel"]
 size = Vector2(48, 48)
 
 [node name="EvolTreeNode" type="Area2D" unique_id=628842390]
+process_mode = 3
+disable_mode = 2
 script = ExtResource("1_xepk2")
-path_names = null
 
 [node name="arrow_up" type="Area2D" parent="." unique_id=2129577596]
+process_mode = 3
+disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_up" unique_id=31817555]
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, -48)
 texture = ExtResource("3_va2kx")
 
 [node name="box" type="Sprite2D" parent="arrow_up" unique_id=1943315503]
 visible = false
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, -48)
 texture = ExtResource("5_xepk2")
 
 [node name="Label" type="Label" parent="arrow_up" unique_id=1216593599]
 visible = false
 z_index = 1
+material = SubResource("CanvasItemMaterial_xiyb4")
 offset_left = -24.0
 offset_top = -60.0
 offset_right = 24.0
@@ -51,21 +63,26 @@ shape = SubResource("RectangleShape2D_cea73")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="arrow_up" unique_id=219340646]
 
 [node name="arrow_down" type="Area2D" parent="." unique_id=1955584515]
+process_mode = 3
+disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_down" unique_id=63341598]
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, 48)
 scale = Vector2(1, -1)
 texture = ExtResource("3_va2kx")
 
 [node name="box" type="Sprite2D" parent="arrow_down" unique_id=2056689019]
 visible = false
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, 47)
 texture = ExtResource("5_xepk2")
 
 [node name="Label" type="Label" parent="arrow_down" unique_id=1231586386]
 visible = false
 z_index = 1
+material = SubResource("CanvasItemMaterial_xiyb4")
 offset_left = -24.0
 offset_top = 35.0
 offset_right = 24.0
@@ -81,21 +98,26 @@ shape = SubResource("RectangleShape2D_cea73")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="arrow_down" unique_id=441333669]
 
 [node name="arrow_up_left" type="Area2D" parent="." unique_id=1560952669]
+process_mode = 3
+disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_up_left" unique_id=138808234]
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, -48)
 rotation = -3.1415925
 texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_up_left" unique_id=766820400]
 visible = false
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, -48)
 texture = ExtResource("5_xepk2")
 
 [node name="Label" type="Label" parent="arrow_up_left" unique_id=283366912]
 visible = false
 z_index = 1
+material = SubResource("CanvasItemMaterial_xiyb4")
 offset_left = -72.0
 offset_top = -60.0
 offset_right = -24.0
@@ -105,27 +127,33 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="arrow_up_left" unique_id=1997192865]
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, -48)
 shape = SubResource("RectangleShape2D_cea73")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="arrow_up_left" unique_id=640550615]
 
 [node name="arrow_up_right" type="Area2D" parent="." unique_id=744161873]
+process_mode = 3
+disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_up_right" unique_id=392818526]
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, -48)
 scale = Vector2(1, -1)
 texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_up_right" unique_id=1491580228]
 visible = false
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, -48)
 texture = ExtResource("5_xepk2")
 
 [node name="Label" type="Label" parent="arrow_up_right" unique_id=1802167523]
 visible = false
 z_index = 1
+material = SubResource("CanvasItemMaterial_xiyb4")
 offset_left = 24.0
 offset_top = -60.0
 offset_right = 72.0
@@ -141,9 +169,12 @@ shape = SubResource("RectangleShape2D_cea73")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="arrow_up_right" unique_id=1443263370]
 
 [node name="arrow_down_left" type="Area2D" parent="." unique_id=1710517213]
+process_mode = 3
+disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_down_left" unique_id=1745196196]
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, 48)
 rotation = 3.1415927
 scale = Vector2(1, -1)
@@ -151,12 +182,14 @@ texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_down_left" unique_id=1545528647]
 visible = false
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, 47)
 texture = ExtResource("5_xepk2")
 
 [node name="Label" type="Label" parent="arrow_down_left" unique_id=533627477]
 visible = false
 z_index = 1
+material = SubResource("CanvasItemMaterial_xiyb4")
 offset_left = -72.0
 offset_top = 35.0
 offset_right = -24.0
@@ -172,20 +205,25 @@ shape = SubResource("RectangleShape2D_cea73")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="arrow_down_left" unique_id=1068586542]
 
 [node name="arrow_down_right" type="Area2D" parent="." unique_id=1124296439]
+process_mode = 3
+disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_down_right" unique_id=1587462978]
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, 48)
 texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_down_right" unique_id=718566130]
 visible = false
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, 47)
 texture = ExtResource("5_xepk2")
 
 [node name="Label" type="Label" parent="arrow_down_right" unique_id=1201591855]
 visible = false
 z_index = 1
+material = SubResource("CanvasItemMaterial_xiyb4")
 offset_left = 24.0
 offset_top = 35.0
 offset_right = 72.0
@@ -201,16 +239,20 @@ shape = SubResource("RectangleShape2D_cea73")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="arrow_down_right" unique_id=1460800928]
 
 [node name="name_plate" type="Node2D" parent="." unique_id=1822818135]
+process_mode = 3
 visible = false
 z_index = 1
+material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, 16)
 
 [node name="box" type="Sprite2D" parent="name_plate" unique_id=941617200]
+material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(0, 25)
 texture = ExtResource("5_xepk2")
 
 [node name="Label" type="Label" parent="name_plate" unique_id=1162833561]
 z_index = 1
+material = SubResource("CanvasItemMaterial_3iwel")
 offset_left = -24.0
 offset_top = 13.0
 offset_right = 24.0
@@ -220,11 +262,15 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=260513839]
+process_mode = 3
+material = SubResource("CanvasItemMaterial_xiyb4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1388427665]
+process_mode = 3
 shape = SubResource("RectangleShape2D_3iwel")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2091773107]
+process_mode = 3
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

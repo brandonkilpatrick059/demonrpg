@@ -14,6 +14,7 @@ var item_to_equip : EquipItem = null
 
 var grimoire_mode : bool = false
 var evol_tree_viewer_mode : bool = false
+var grimoire_mode_callback_node : Node = null
 
 @onready var action_tabs : Array[SummaryActionTab] = [
 	$summary_action_tabs/summary_action_tab,
@@ -34,6 +35,9 @@ func _ready():
 	$AudioStreamPlayer.play()
 	equip_exit_timer.one_shot = true
 	add_child(equip_exit_timer)
+
+func set_grimoire_mode_callback_node(node : Node):
+	grimoire_mode_callback_node = node
 
 func set_select_mode(callback_node : Node):
 	selection_callback_node = callback_node
@@ -112,6 +116,10 @@ func set_familiar(familiar : Familiar):
 	else:
 		var exclude_sigil : bool = true
 		$name_label.parse_bbcode(familiar.get_familiar_name(exclude_sigil))
+		if(familiar.get_evol_tree_path() != ""):
+			$evol_tree_label.visible = true
+		else:
+			$evol_tree_label.visible = false
 	var hp_gauge : HPGauge = $hp_gauge
 	var hp_fraction : float = float(familiar.get_current_hp())/float(familiar.get_max_hp())
 	var no_animate : bool = true
@@ -283,9 +291,12 @@ func exit_summary():
 		current_familiar.set_inactive()
 	var player = get_tree().get_first_node_in_group("player")
 	current_familiar.reparent(player)
-	get_tree().paused = false
+	if(not grimoire_mode):
+		get_tree().paused = false
 	if(equip_item_mode):
 		disable_equip_item_mode()
+	if(grimoire_mode):
+		get_parent().summary_callback()
 	queue_free()
 
 func _physics_process(delta: float) -> void:

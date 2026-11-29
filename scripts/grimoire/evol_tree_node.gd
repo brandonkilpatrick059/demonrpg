@@ -1,4 +1,4 @@
-@tool
+#@tool
 class_name EvolTreeNode extends Node2D
 
 @export var up_arrow : bool = false
