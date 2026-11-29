@@ -7,7 +7,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_cea73"]
 radius = 5.0
 
-[node name="EvolTreeViewer" type="Node2D" unique_id=1550808923]
+[node name="EvolTreeViewer" type="Node2D" unique_id=1550808923 groups=["evol_tree_viewer"]]
 z_index = 2
 script = ExtResource("1_4slp0")
 

@@ -198,7 +198,16 @@ func hide_item():
 	$equip_item_interface/description_box.visible = false
 	$equip_item_interface/sprite.stop()
 
-func evol_tree_callback():
+func evol_tree_callback(centered_name : String = ""):
+	if(centered_name != ""):
+		var index = 0
+		for familiar : Familiar in familiars:
+			var no_sigil : bool = true
+			if(familiar.get_familiar_name(no_sigil) == centered_name):
+				familiar_index = index
+				set_familiar(familiar)
+				break
+			index = index + 1
 	evol_tree_viewer_mode = false
 	$familiar_slot.visible = true
 	$stored_label.visible = true
