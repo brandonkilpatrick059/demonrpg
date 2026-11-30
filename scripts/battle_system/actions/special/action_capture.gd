@@ -51,6 +51,11 @@ func switch_to_player_familiars(target : Familiar):
 	var charms : int = player.get_pentacle_charms() - 1
 	player.set_pentacle_charms(charms)
 	battle_sys_ref.play_sound(load("res://audio/effects/bell_full_low.ogg"))
+	
+	var no_sigil : bool = true
+	var new_familiar : String = target.get_familiar_name(no_sigil)
+	if(not player.get_discovered_familiars().has(new_familiar)):
+		player.add_discovered_familiar_name(new_familiar)
 
 func action_process(actor : Familiar, targets : Array[Familiar]):
 	battle_sys_ref = get_tree().get_first_node_in_group("battle_system")

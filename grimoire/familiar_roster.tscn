@@ -20,54 +20,60 @@
 [ext_resource type="PackedScene" uid="uid://ddlbmm6vmp03i" path="res://familiars/base/L1_ghost.tscn" id="18_rydoc"]
 [ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="19_q1kid"]
 [ext_resource type="PackedScene" uid="uid://d3i3ig2xho7fb" path="res://familiars/base/unknown.tscn" id="20_hsxns"]
+[ext_resource type="Script" uid="uid://dp20msu5qynda" path="res://scripts/utility/save_load_manager.gd" id="21_aoko8"]
 
 [node name="FamiliarRoster" type="Node2D" unique_id=584300725 groups=["familiar_roster"]]
 visible = false
 script = ExtResource("1_rbf8d")
 
-[node name="L0Homunculus" parent="." unique_id=2025998125 instance=ExtResource("2_hsxns")]
+[node name="unknown" parent="." unique_id=898880123 instance=ExtResource("20_hsxns")]
+
+[node name="save_load_manager" type="Node" parent="." unique_id=442246311]
+script = ExtResource("21_aoko8")
+
+[node name="roster" type="Node2D" parent="." unique_id=1840022838]
+
+[node name="L0Homunculus" parent="roster" unique_id=2025998125 instance=ExtResource("2_hsxns")]
 position = Vector2(1894.4216, -1698.529)
 
-[node name="L1gark" parent="." unique_id=2120251354 instance=ExtResource("3_aoko8")]
+[node name="L1gark" parent="roster" unique_id=2120251354 instance=ExtResource("3_aoko8")]
 
-[node name="L1martyr" parent="." unique_id=1657065563 instance=ExtResource("4_pq5op")]
+[node name="L1martyr" parent="roster" unique_id=1657065563 instance=ExtResource("4_pq5op")]
 
-[node name="L1braim" parent="." unique_id=1658016037 instance=ExtResource("5_njyg6")]
+[node name="L1braim" parent="roster" unique_id=1658016037 instance=ExtResource("5_njyg6")]
 
-[node name="L2byle" parent="." unique_id=1170432072 instance=ExtResource("6_1dgur")]
+[node name="L2byle" parent="roster" unique_id=1170432072 instance=ExtResource("6_1dgur")]
 
-[node name="L2stalf" parent="." unique_id=2121275838 instance=ExtResource("7_jtt6k")]
+[node name="L2stalf" parent="roster" unique_id=2121275838 instance=ExtResource("7_jtt6k")]
 
-[node name="L2shax" parent="." unique_id=749472024 instance=ExtResource("8_bejb6")]
+[node name="L2shax" parent="roster" unique_id=749472024 instance=ExtResource("8_bejb6")]
 
-[node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("9_o4gkv")]
+[node name="L2reaver" parent="roster" unique_id=888126814 instance=ExtResource("9_o4gkv")]
 
-[node name="L2carn" parent="." unique_id=1722867992 instance=ExtResource("10_m6ou8")]
+[node name="L2carn" parent="roster" unique_id=1722867992 instance=ExtResource("10_m6ou8")]
 
-[node name="L2gorith" parent="." unique_id=350619396 instance=ExtResource("11_3q0r5")]
+[node name="L2gorith" parent="roster" unique_id=350619396 instance=ExtResource("11_3q0r5")]
 
-[node name="L0Worm" parent="." unique_id=708098482 instance=ExtResource("12_lslcm")]
+[node name="L0Worm" parent="roster" unique_id=708098482 instance=ExtResource("12_lslcm")]
 
-[node name="L1scryer" parent="." unique_id=795999864 instance=ExtResource("13_v5uwe")]
+[node name="L1scryer" parent="roster" unique_id=795999864 instance=ExtResource("13_v5uwe")]
 
-[node name="L1walker" parent="." unique_id=1872139256 instance=ExtResource("14_770xa")]
+[node name="L1walker" parent="roster" unique_id=1872139256 instance=ExtResource("14_770xa")]
 
-[node name="L1cur" parent="." unique_id=330670689 instance=ExtResource("15_8fxpt")]
+[node name="L1cur" parent="roster" unique_id=330670689 instance=ExtResource("15_8fxpt")]
 
-[node name="L1imp" parent="." unique_id=952569076 instance=ExtResource("16_qj7rr")]
+[node name="L1imp" parent="roster" unique_id=952569076 instance=ExtResource("16_qj7rr")]
 attack = 1
 defense = 1
 speed = 1
 num_actions = 1
 
-[node name="L0Damned" parent="." unique_id=1463494378 instance=ExtResource("17_228si")]
+[node name="L0Damned" parent="roster" unique_id=1463494378 instance=ExtResource("17_228si")]
 attack = 1
 defense = 1
 speed = 1
 magic = 1
 
-[node name="L1ghost" parent="." unique_id=528598057 instance=ExtResource("18_rydoc")]
+[node name="L1ghost" parent="roster" unique_id=528598057 instance=ExtResource("18_rydoc")]
 
-[node name="L2wraith" parent="." unique_id=674971119 instance=ExtResource("19_q1kid")]
-
-[node name="unknown" parent="." unique_id=898880123 instance=ExtResource("20_hsxns")]
+[node name="L2wraith" parent="roster" unique_id=674971119 instance=ExtResource("19_q1kid")]

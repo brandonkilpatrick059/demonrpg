@@ -69,3 +69,17 @@ res://sprites/spritesheets/familiars/L1_cur.tres
 res://sprites/spritesheets/familiars/L3_moloch.tres
 res://sprites/spritesheets/familiars/unknown.tres
 res://scripts/menu/pause_menu.gd
+res://scripts/utility/save_load_manager.gd
+res://scripts/grimoire/familiar_roster.gd
+res://menu/main_menu.tscn
+res://scripts/menu/main_menu.gd
+res://grimoire/grimoire_interface.tscn
+res://scripts/grimoire/grimoire_interface.gd
+res://scripts/character/player/player.gd
+res://scripts/battle_system/actions/special/action_capture.gd
+res://locations/zone_manager_test.tscn
+res://locations/zones/zone_grandmas_house.tscn
+res://grimoire/familiar_roster.tscn
+res://battle/encounters/gark_encounter_2.tscn
+res://battle/encounters/gark_encounter_solo.tscn
+res://battle/encounters/gark_encounter_1.tscn

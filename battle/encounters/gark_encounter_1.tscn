@@ -11,4 +11,7 @@ music = ExtResource("2_gcamg")
 
 [node name="L1gark" parent="." unique_id=1455997946 instance=ExtResource("4_mrena")]
 position = Vector2(63.68, 585.98)
+attack = 1
+defense = 1
+speed = 1
 action_cadence_0 = Array[String](["EVIL EYE", "DEFEND", "EVIL EYE", "ATTACK"])

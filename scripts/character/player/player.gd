@@ -44,6 +44,8 @@ var grid_aligned_callback_node : Node = null
 var play_time_timer := Timer.new()
 var play_time_seconds : int = 0
 
+var discovered_familiars : Array[String] = []
+
 func _ready() -> void:
 	RenderingServer.set_default_clear_color(Color(0,0,0,1))
 	head.play(facing_direction)
@@ -586,6 +588,12 @@ func handle_camera_panning():
 				var speed_to_vect = normal_to_vect * camera_pan_speed
 				camera_ref.global_position = cam_pos + speed_to_vect
 				camera_panning_timer.start(0.005)
+
+func add_discovered_familiar_name(familiar_name : String):
+	discovered_familiars.append(familiar_name)
+
+func get_discovered_familiars() -> Array[String]:
+	return discovered_familiars
 
 func _physics_process(delta: float) -> void:
 	if(camera_panning):

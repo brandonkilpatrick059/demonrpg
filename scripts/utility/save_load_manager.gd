@@ -9,6 +9,8 @@ var loading_file_path : String = ""
 
 var num_save_slots : int = 4
 
+var grimoire_path = "user://grimoire.save"
+
 func _ready() -> void:
 	var dir : DirAccess = DirAccess.open("user://")
 	if(!dir.dir_exists(saves_location)):
@@ -16,6 +18,9 @@ func _ready() -> void:
 
 func settings_save_file_exists() -> bool:
 	return FileAccess.file_exists("user://settings.save")
+
+func grimoire_file_exists() -> bool:
+	return FileAccess.file_exists(grimoire_path)
 
 func game_save_file_exists(name : String) -> bool:
 	return FileAccess.file_exists(name)
@@ -69,10 +74,11 @@ func get_load_tab(save_slot : int, tab : SaveLoadTab):
 		var player_dictionary : Dictionary = JSON.parse_string(player_line)
 		var num_charms : int = int(player_dictionary.get("pentacle_charms"))
 		var time_played : int = int(player_dictionary.get("play_time_secs"))
-		var minutes_played : int = time_played/60
+		var seconds_in_minute : int = 60
+		var minutes_played : int = time_played/seconds_in_minute
 		var hours_played : int = 0
-		while(minutes_played >= 60):
-			minutes_played = minutes_played - 60
+		while(minutes_played >= seconds_in_minute):
+			minutes_played = minutes_played - seconds_in_minute
 			hours_played = hours_played + 1
 		var time_line : String = str(str(hours_played,"hrs "),str(minutes_played,"min"))
 		var name_line : String = ""
@@ -97,6 +103,7 @@ func save(slot : int, location : String, load_scene_path : String):
 	save_file= FileAccess.open(path, FileAccess.WRITE)
 	save_game(location,load_scene_path)
 	save_file.close()
+	save_grimoire()
 
 func save_game(location : String, load_scene_path : String):
 	save_location(location,load_scene_path)
@@ -109,7 +116,7 @@ func save_location(location: String, load_scene_path : String):
 	save_file.store_line(load_scene_path)
 
 func save_total_time():
-	pass
+	pass #?
 	var time_secs : float = 0.0 #TODO: retrieve
 	save_file.store_line(str(time_secs))
 
@@ -132,3 +139,31 @@ func save_player():
 	var player_ref : Player = get_tree().get_first_node_in_group("player")
 	var save_dict : Dictionary = player_ref.get_save_dictionary()
 	save_file.store_line(JSON.stringify(save_dict))
+
+func save_grimoire():
+	var player_ref : Player = get_tree().get_first_node_in_group("player")
+	var known_roster : Array[String] = []
+	if(grimoire_file_exists()):
+		save_file = FileAccess.open(grimoire_path, FileAccess.READ)
+		
+		var known_roster_line = save_file.get_line()
+		var known_roster_dictionary : Dictionary = JSON.parse_string(known_roster_line)
+		var load_roster = known_roster_dictionary.get("known_roster")
+		for load_name in load_roster:
+			known_roster.append(str(load_name))
+		save_file.close()
+	known_roster.append_array(player_ref.get_discovered_familiars())
+	save_file = FileAccess.open(grimoire_path, FileAccess.WRITE)
+	var ret_dictionary : Dictionary = {
+		"known_roster" : known_roster
+ 	}
+	save_file.store_line(JSON.stringify(ret_dictionary))
+	save_file.close()
+
+func load_grimoire_dictionary() -> Dictionary:
+	save_file = FileAccess.open(grimoire_path, FileAccess.READ)
+	var known_roster_line = save_file.get_line()
+	var known_roster_dictionary : Dictionary = JSON.parse_string(known_roster_line)
+	save_file.close()
+	return known_roster_dictionary
+	
