@@ -186,19 +186,31 @@ shape = SubResource("RectangleShape2D_7crqw")
 
 [node name="run_interact" type="Node" parent="interact_zone_1" unique_id=714813663 node_paths=PackedStringArray("texts", "interact_node")]
 script = ExtResource("12_8wh00")
-texts = [NodePath("Text"), NodePath("Text2"), NodePath("Text4")]
+texts = [NodePath("Text"), NodePath("Text3"), NodePath("Text5"), NodePath("Text2"), NodePath("Text4")]
 interact_node = NodePath("../../NPCMother")
 
 [node name="Text" type="Node" parent="interact_zone_1/run_interact" unique_id=478972146]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["Oh, there you are!"])
+text = Array[String](["Oh, you're awake!"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="Text3" type="Node" parent="interact_zone_1/run_interact" unique_id=1783161119]
+script = ExtResource("14_kpw7i")
+language_map = Array[String](["english"])
+text = Array[String](["Are you feeling better?"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="Text5" type="Node" parent="interact_zone_1/run_interact" unique_id=1858475702]
+script = ExtResource("14_kpw7i")
+language_map = Array[String](["english"])
+text = Array[String](["You were so feverish last night, I was worried."])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text2" type="Node" parent="interact_zone_1/run_interact" unique_id=1809961601]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["Are you going to visit your [color=red]Older Sister[/color] this afternoon?"])
+text = Array[String](["Do you think you feel well enough to visit your [color=red]Older Sister[/color] this afternoon?"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text4" type="Node" parent="interact_zone_1/run_interact" unique_id=1715564140]

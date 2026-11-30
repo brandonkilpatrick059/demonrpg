@@ -1,15 +1,8 @@
 [gd_scene format=3 uid="uid://dwjfqr6uf2180"]
 
 [ext_resource type="Script" uid="uid://dxirl64x2x7gn" path="res://scripts/interface/title_card.gd" id="1_25sv1"]
-[ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="2_sdpe3"]
+[ext_resource type="Texture2D" uid="uid://dpil2i1chkbik" path="res://sprites/menu/title_card.png" id="3_25sv1"]
 [ext_resource type="AudioStream" uid="uid://djmqo105c3hge" path="res://audio/music/echo_snare.ogg" id="4_sdpe3"]
-
-[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_25sv1"]
-light_mode = 1
-
-[sub_resource type="LabelSettings" id="LabelSettings_ncc4n"]
-font = ExtResource("2_sdpe3")
-font_color = Color(1, 0, 0, 1)
 
 [node name="title_card" type="Node2D" unique_id=2105510505]
 script = ExtResource("1_25sv1")
@@ -19,16 +12,11 @@ z_index = 10
 color = Color(0, 0, 0, 1)
 polygon = PackedVector2Array(-240, -168, 264, -168, 264, 168, -240, 168)
 
-[node name="Label" type="Label" parent="." unique_id=1482955883]
-z_index = 11
-material = SubResource("CanvasItemMaterial_25sv1")
-offset_left = -72.0
-offset_top = -12.0
-offset_right = 72.0
-offset_bottom = 11.0
-text = "WITCHES SABBATH"
-label_settings = SubResource("LabelSettings_ncc4n")
-horizontal_alignment = 1
-
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1140286273]
 stream = ExtResource("4_sdpe3")
+
+[node name="Label" type="Sprite2D" parent="." unique_id=1037590955]
+modulate = Color(4.165, 0, 0, 1)
+z_index = 11
+position = Vector2(-2, 0)
+texture = ExtResource("3_25sv1")

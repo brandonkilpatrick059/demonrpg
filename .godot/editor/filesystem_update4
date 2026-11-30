@@ -104,3 +104,6 @@ res://locations/zone_manager_intro.tscn
 res://interface/title_card.tscn
 res://scripts/interface/title_card.gd
 res://scripts/utility/fade_node.gd
+res://locations/zones/zone_homestead_interior.tscn
+res://locations/zone_manager_start.tscn
+res://scripts/utility/throttle_volume.gd

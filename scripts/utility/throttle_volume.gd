@@ -7,13 +7,20 @@ extends AudioStreamPlayer
 
 var timer := Timer.new()
 
+var started_playing : bool = false
+
 func _ready() -> void:
 	timer.one_shot = true
 	add_child(timer)
 	volume_db = zero_db
-	play()
 
 func _physics_process(delta: float) -> void:
+	if(not started_playing and volume_db != zero_db):
+		volume_db = zero_db
+	elif(not started_playing):
+		started_playing = true
+		play()
+
 	if(timer.is_stopped()):
 		if(volume_db < throttle_to_db):
 			volume_db = volume_db + db_step
