@@ -47,6 +47,12 @@ var battle_closed : bool = false
 
 var player_deployed : bool = false
 
+#CAMERA SHAKE
+var shake_degree : int = 0
+var shake_timer := Timer.new()
+var shake_right : bool = true
+var origin : Vector2
+
 class ActionQueueItem:
 	var actor : Familiar = null
 	var action : BattleAction = null
@@ -76,8 +82,10 @@ var special_action_queue : Array[ActionQueueItem] = []
 func _ready() -> void:
 	wait_timer.one_shot = true
 	input_gate_timer.one_shot = true
+	shake_timer.one_shot = true
 	add_child(wait_timer)
 	add_child(input_gate_timer)
+	add_child(shake_timer)
 	hide_all_interface()
 	set_up_audio()
 	add_to_group("battle_system")
@@ -86,6 +94,13 @@ func _ready() -> void:
 	wait_timer.start(1.5)
 	if(is_sandbox):
 		initialize_familiars()
+	establish_origin()
+
+func establish_origin():
+	origin = global_position
+
+func set_shake_degree(degree : int ):
+	shake_degree = degree
 
 func set_familiars(set_player_familiars : Array[Familiar],
 set_opponent_familiars : Array[Familiar]):
@@ -309,6 +324,26 @@ func append_special_action_queue(action : ActionQueueItem):
 func _physics_process(delta: float) -> void:
 	if(familiars_initialized):
 		process_battle()
+		handle_camera_shake()
+
+func shake_camera_ratio(ratio : float):
+	if(ratio > 0.5):
+		set_shake_degree(6)
+	elif(ratio > 0.25):
+		set_shake_degree(3)
+
+func handle_camera_shake():
+	var camera_shake_step = 0.08
+	if(shake_timer.is_stopped()):
+		if(shake_degree > 0):
+			if(shake_right):
+				global_position = origin + Vector2(shake_degree,0)
+				shake_right = false
+			else:
+				global_position = origin + Vector2(-shake_degree,0)
+				shake_right = true
+			shake_degree = shake_degree - 1
+			shake_timer.start(camera_shake_step)
 
 func process_battle():
 	clean_familiars()

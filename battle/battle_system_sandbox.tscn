@@ -83,11 +83,11 @@ action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
 [node name="L2shax" parent="BattleSystem/player" unique_id=749472024 instance=ExtResource("4_xl0jl")]
 max_hp = 200
 current_hp = 200
-attack = 2
 
 [node name="L1scryer" parent="BattleSystem/player" unique_id=2120251354 instance=ExtResource("4_iuu78")]
 max_hp = 50
 current_hp = 50
+attack = 2
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)

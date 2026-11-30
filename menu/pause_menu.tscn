@@ -56,13 +56,6 @@ grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="grimoire" type="Label" parent="menu/VBoxContainer" unique_id=45872289]
-material = SubResource("CanvasItemMaterial_j1qn7")
-layout_mode = 2
-text = "GRIMOIRE"
-label_settings = SubResource("LabelSettings_e2duo")
-horizontal_alignment = 1
-
 [node name="audio" type="Label" parent="menu/VBoxContainer" unique_id=1126434005]
 material = SubResource("CanvasItemMaterial_j1qn7")
 layout_mode = 2

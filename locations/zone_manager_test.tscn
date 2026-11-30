@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://c81wetankxf32" path="res://scripts/locations/zone_manager.gd" id="1_5ulbo"]
 [ext_resource type="Script" uid="uid://dlwaagmlxkwrm" path="res://scripts/utility/choose_screen_effect.gd" id="3_2gs5w"]
 [ext_resource type="PackedScene" uid="uid://bfr1438c6fbr0" path="res://player/player.tscn" id="3_r2q7f"]
-[ext_resource type="PackedScene" uid="uid://kljr0hxngqkg" path="res://familiars/base/L0_homunculus.tscn" id="4_vlo4x"]
+[ext_resource type="PackedScene" uid="uid://cji52mlwppvu1" path="res://familiars/base/L1_martyr.tscn" id="4_vlo4x"]
 [ext_resource type="PackedScene" uid="uid://p1l1ljou3n3l" path="res://locations/gamestate_plug_1.tscn" id="5_5ulbo"]
 [ext_resource type="Shader" uid="uid://diden6j6u8tjh" path="res://shaders/screen_shader.gdshader" id="6_je83m"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_ak4ce"]
@@ -78,8 +78,8 @@ states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE"])
 states_map_values = Array[String](["TRUE", "TRUE", "TRUE"])
 
 [node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
-position = Vector2(2976, -2064)
-familiar_team = [NodePath("L0Homunculus"), NodePath("L0Homunculus2")]
+position = Vector2(3000, -3000)
+familiar_team = [NodePath("L1martyr")]
 pentacle_charms = 3
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1878750654 groups=["camera"]]
@@ -87,13 +87,8 @@ process_mode = 3
 offset = Vector2(12, -12)
 process_callback = 0
 
-[node name="L0Homunculus" parent="Player" unique_id=2025998125 instance=ExtResource("4_vlo4x")]
+[node name="L1martyr" parent="Player" unique_id=1657065563 instance=ExtResource("4_vlo4x")]
 visible = false
-attack = 1
-
-[node name="L0Homunculus2" parent="Player" unique_id=1773261041 instance=ExtResource("4_vlo4x")]
-visible = false
-attack = 1
 
 [node name="loading" type="Node2D" parent="." unique_id=47417405]
 visible = false

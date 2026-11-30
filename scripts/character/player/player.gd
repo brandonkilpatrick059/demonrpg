@@ -289,6 +289,7 @@ func start_battle():
 	var camera : Camera2D = get_tree().get_first_node_in_group("camera")
 	var pos : Vector2 = camera.get_screen_center_position()
 	battle_system.global_position = pos
+	battle_system.establish_origin()
 	battle_system.play_music(staged_encounter.get_music())
 	var player_input_familiars : Array[Familiar] = []
 	for familiar in familiar_team:

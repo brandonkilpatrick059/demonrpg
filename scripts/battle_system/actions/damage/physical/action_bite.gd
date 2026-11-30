@@ -84,6 +84,7 @@ func visual_effects_2(pkg : BattlePkg):
 		#healing = 0
 	hp_particle.set_particle(str(final_heal_amount),Color(0.542, 0.691, 1.0, 1.0))
 	#battle_sys_ref.play_sound(load("res://audio/effects/dark_bell.ogg"))
+	battle_sys_ref.shake_camera_ratio(float(final_damage)/float(target.get_max_hp()))
 
 func get_half_damage(actor : Familiar) -> int:
 	return actor.get_attack()/2 + 1

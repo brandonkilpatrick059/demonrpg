@@ -83,3 +83,15 @@ res://grimoire/familiar_roster.tscn
 res://battle/encounters/gark_encounter_2.tscn
 res://battle/encounters/gark_encounter_solo.tscn
 res://battle/encounters/gark_encounter_1.tscn
+res://menu/pause_menu.tscn
+res://battle/battle_system.tscn
+res://scripts/battle_system/battle_system_manager.gd
+res://battle/actions/action_attack.tscn
+res://scripts/battle_system/actions/damage/physical/action_attack.gd
+res://battle/battle_system_sandbox.tscn
+res://scripts/battle_system/actions/damage/physical/action_bite.gd
+res://scripts/battle_system/actions/damage/physical/action_slice.gd
+res://scripts/battle_system/actions/damage/physical/action_stab.gd
+res://scripts/battle_system/actions/damage/magic/action_wither.gd
+res://scripts/battle_system/actions/damage/magic/action_fire.gd
+res://scripts/battle_system/actions/damage/magic/action_burn.gd
