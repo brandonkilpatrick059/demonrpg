@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://cggnba5l8h2gr" path="res://sprites/props/effects/tire_tracks.png" id="12_x5mje"]
 [ext_resource type="PackedScene" uid="uid://psu5rylk358d" path="res://mechanism/gate.tscn" id="13_oxy48"]
 [ext_resource type="PackedScene" uid="uid://c5e1w7vfebiaw" path="res://locations/zone_link.tscn" id="14_6qcli"]
+[ext_resource type="AudioStream" uid="uid://d3yp70a3ukwqb" path="res://audio/music/homestead.ogg" id="14_h628r"]
 [ext_resource type="Script" uid="uid://vwa6870wpx2h" path="res://scripts/utility/interactable_script_area.gd" id="15_0dkg3"]
 [ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="16_1alcv"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="17_yupxm"]
@@ -220,7 +221,13 @@ texture = ExtResource("12_x5mje")
 
 [node name="crickets" type="AudioStreamPlayer" parent="." unique_id=1207380185]
 stream = ExtResource("12_gcecd")
-volume_db = -26.0
+volume_db = -48.0
+autoplay = true
+bus = &"effects"
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1682200231]
+stream = ExtResource("14_h628r")
+volume_db = -16.0
 autoplay = true
 bus = &"effects"
 
@@ -498,6 +505,11 @@ audio_player = NodePath("../../wind")
 [node name="stop_cricket_sound" type="Node" parent="entered_house_ready_scripts" unique_id=402685073 node_paths=PackedStringArray("audio_player")]
 script = ExtResource("21_ivfa5")
 audio_player = NodePath("../../crickets")
+playing = false
+
+[node name="stop_music" type="Node" parent="entered_house_ready_scripts" unique_id=1945124260 node_paths=PackedStringArray("audio_player")]
+script = ExtResource("21_ivfa5")
+audio_player = NodePath("../../music")
 playing = false
 
 [node name="gate_open" type="Node" parent="entered_house_ready_scripts" unique_id=963125642 node_paths=PackedStringArray("gate")]

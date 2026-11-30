@@ -329,8 +329,10 @@ func _physics_process(delta: float) -> void:
 func shake_camera_ratio(ratio : float):
 	if(ratio > 0.5):
 		set_shake_degree(6)
+		play_sound(load("res://audio/effects/shake_big.ogg"))
 	elif(ratio > 0.25):
 		set_shake_degree(3)
+		play_sound(load("res://audio/effects/shake_small.ogg"))
 
 func handle_camera_shake():
 	var camera_shake_step = 0.08

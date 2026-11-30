@@ -32,10 +32,11 @@ func _ready() -> void:
 func set_parent_is_canvas_mod():
 	parent_is_canvas_mod = true
 
-func set_target_modulate(color : Color, mod_step : float, set_time_step : float):
+func set_target_modulate(color : Color, mod_step : float, set_time_step : float, wait : float = 0.0):
 	target_modulate = color
 	modulate_step = mod_step
 	time_step = set_time_step
+	start_after_wait = wait
 
 func get_stepped_value(mod_val : float, target_val : float):
 	var ret_val = mod_val

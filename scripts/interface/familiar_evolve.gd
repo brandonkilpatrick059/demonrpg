@@ -143,6 +143,11 @@ func _physics_process(delta: float) -> void:
 					text = text.replace("[NAME1]",evolving_familiar.get_familiar_name())
 					text = text.replace("[NAME2]",new_evolution.get_familiar_name())
 					$InterfaceMessage.play_text(text)
+					var player : Player = get_tree().get_first_node_in_group("player")
+					var no_sigil : bool = true
+					var new_familiar : String = new_evolution.get_familiar_name(no_sigil)
+					if(not player.get_discovered_familiars().has(new_familiar)):
+						player.add_discovered_familiar_name(new_familiar)
 					awaiting_input = true
 					ready_to_close = true
 				if(ready_to_close && not awaiting_input):

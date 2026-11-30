@@ -65,7 +65,7 @@ func handle_control():
 			var selection : String = menu_buttons[selected_index]
 			match selection:
 				"NEW":
-					transition_to_scene = "res://locations/zone_manager_start.tscn"
+					transition_to_scene = "res://locations/zone_manager_intro.tscn"
 					$AudioStreamPlayer.stream = load("res://audio/effects/bell_full_low.ogg")
 					$AudioStreamPlayer.play()
 					get_tree().get_first_node_in_group("music_player").stop()

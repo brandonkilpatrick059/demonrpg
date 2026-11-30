@@ -152,7 +152,9 @@ func save_grimoire():
 		for load_name in load_roster:
 			known_roster.append(str(load_name))
 		save_file.close()
-	known_roster.append_array(player_ref.get_discovered_familiars())
+	for familiar : String in player_ref.get_discovered_familiars():
+		if(not known_roster.has(familiar)):
+			known_roster.append(familiar)
 	save_file = FileAccess.open(grimoire_path, FileAccess.WRITE)
 	var ret_dictionary : Dictionary = {
 		"known_roster" : known_roster

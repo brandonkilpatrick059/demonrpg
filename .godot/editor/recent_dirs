@@ -1,7 +1,8 @@
+res://scripts/interface/
+res://interface/
 res://sprites/spritesheets/familiars/
 res://scripts/grimoire/
 res://sprites/spritesheets/equip_items/
-res://scripts/interface/
 res://sprites/spritesheets/props/interior/
 res://sprites/spritesheets/props/structure/
 res://utility/
@@ -35,4 +36,3 @@ res://scripts/item/
 res://sprites/spritesheets/effects/
 res://sprites/
 res://scripts/mechanism/
-res://scripts/character/npc/

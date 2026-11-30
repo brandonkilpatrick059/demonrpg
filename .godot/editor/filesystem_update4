@@ -95,3 +95,12 @@ res://scripts/battle_system/actions/damage/physical/action_stab.gd
 res://scripts/battle_system/actions/damage/magic/action_wither.gd
 res://scripts/battle_system/actions/damage/magic/action_fire.gd
 res://scripts/battle_system/actions/damage/magic/action_burn.gd
+res://scripts/interface/familiar_evolve.gd
+res://locations/zones/gloomy_woods/zone_gloomy_woods_cliffs.tscn
+res://locations/zones/country_road/zone_country_road.tscn
+res://locations/zones/zone_homestead.tscn
+res://locations/zones/zone_dream_sequence_intro.tscn
+res://locations/zone_manager_intro.tscn
+res://interface/title_card.tscn
+res://scripts/interface/title_card.gd
+res://scripts/utility/fade_node.gd

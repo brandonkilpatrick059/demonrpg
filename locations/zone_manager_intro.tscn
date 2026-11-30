@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://dk8ks1nj8wekx"]
+
+[ext_resource type="Script" uid="uid://c81wetankxf32" path="res://scripts/locations/zone_manager.gd" id="1_mar28"]
+[ext_resource type="PackedScene" uid="uid://bfr1438c6fbr0" path="res://player/player.tscn" id="2_okwfr"]
+[ext_resource type="Script" uid="uid://ckvi7r3fcenhi" path="res://scripts/control_lock_timer.gd" id="3_307p8"]
+[ext_resource type="PackedScene" uid="uid://p1l1ljou3n3l" path="res://locations/gamestate_plug_1.tscn" id="4_0icks"]
+[ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_lcuuf"]
+[ext_resource type="PackedScene" uid="uid://dainnixgjw8nl" path="res://locations/zones/zone_dream_sequence_intro.tscn" id="8_6jb20"]
+[ext_resource type="Script" uid="uid://dlwaagmlxkwrm" path="res://scripts/utility/choose_screen_effect.gd" id="9_1voc4"]
+[ext_resource type="Shader" uid="uid://diden6j6u8tjh" path="res://shaders/screen_shader.gdshader" id="10_aby7a"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vaw0c"]
+light_mode = 1
+
+[sub_resource type="LabelSettings" id="LabelSettings_4d246"]
+font = ExtResource("7_lcuuf")
+font_size = 8
+font_color = Color(1, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vaw0c"]
+shader = ExtResource("10_aby7a")
+shader_parameter/resolution = Vector2(320, 180)
+shader_parameter/scan_line_amount = 0.50000002375
+shader_parameter/warp_amount = 0.010000000475
+shader_parameter/noise_amount = 0.02000000095
+shader_parameter/interference_amount = 0.2050000097375
+shader_parameter/grille_amount = 0.0
+shader_parameter/grille_size = 1.0
+shader_parameter/vignette_amount = 0.3590000170525
+shader_parameter/vignette_intensity = 0.36800001748
+shader_parameter/aberation_amount = 0.25200001197
+shader_parameter/roll_line_amount = 0.0
+shader_parameter/roll_speed = -8.0
+shader_parameter/scan_line_strength = -7.99999981
+shader_parameter/pixel_strength = -4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4d246"]
+shader = ExtResource("10_aby7a")
+shader_parameter/resolution = Vector2(300, 180)
+shader_parameter/scan_line_amount = 0.50000002375
+shader_parameter/warp_amount = 0.010000000475
+shader_parameter/noise_amount = 0.02000000095
+shader_parameter/interference_amount = 0.2050000097375
+shader_parameter/grille_amount = 0.0
+shader_parameter/grille_size = 1.0
+shader_parameter/vignette_amount = 0.3590000170525
+shader_parameter/vignette_intensity = 0.36800001748
+shader_parameter/aberation_amount = 0.25200001197
+shader_parameter/roll_line_amount = 0.0
+shader_parameter/roll_speed = -8.0
+shader_parameter/scan_line_strength = -7.99999981
+shader_parameter/pixel_strength = -4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mvjqu"]
+shader = ExtResource("10_aby7a")
+shader_parameter/resolution = Vector2(316, 160)
+shader_parameter/scan_line_amount = 0.50000002375
+shader_parameter/warp_amount = 0.010000000475
+shader_parameter/noise_amount = 0.02000000095
+shader_parameter/interference_amount = 0.2050000097375
+shader_parameter/grille_amount = 0.0
+shader_parameter/grille_size = 1.0
+shader_parameter/vignette_amount = 0.3590000170525
+shader_parameter/vignette_intensity = 0.36800001748
+shader_parameter/aberation_amount = 0.25200001197
+shader_parameter/roll_line_amount = 0.0
+shader_parameter/roll_speed = -8.0
+shader_parameter/scan_line_strength = -7.99999981
+shader_parameter/pixel_strength = -4.0
+
+[node name="zone_manager" type="Node2D" unique_id=576886889 node_paths=PackedStringArray("current_zone")]
+y_sort_enabled = true
+script = ExtResource("1_mar28")
+current_zone = NodePath("zone_dream_sequence_intro")
+
+[node name="Player" parent="." unique_id=286954556 instance=ExtResource("2_okwfr")]
+position = Vector2(24, 1200)
+pentacle_charms = 3
+
+[node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1878750654 groups=["camera"]]
+process_mode = 3
+offset = Vector2(12, -12)
+process_callback = 0
+
+[node name="control_lock_timer" type="Node" parent="Player" unique_id=132201903]
+script = ExtResource("3_307p8")
+wait = 4.0
+
+[node name="gamestate" parent="." unique_id=1216957 instance=ExtResource("4_0icks")]
+states_map_keys = Array[String]([])
+states_map_values = Array[String]([])
+
+[node name="loading" type="Node2D" parent="." unique_id=248162607]
+visible = false
+z_index = 51
+
+[node name="Polygon2D" type="Polygon2D" parent="loading" unique_id=291718729]
+material = SubResource("CanvasItemMaterial_vaw0c")
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-192, -192, 192, -192, 192, 180, -192, 180)
+
+[node name="loading" type="Label" parent="loading" unique_id=1318262860]
+offset_left = -29.0
+offset_top = -11.0
+offset_right = 33.0
+offset_bottom = 12.0
+text = "LOADING"
+label_settings = SubResource("LabelSettings_4d246")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="screen_effect_layer" type="CanvasLayer" parent="." unique_id=529895620]
+process_mode = 3
+script = ExtResource("9_1voc4")
+
+[node name="screen_effect_320x180" type="ColorRect" parent="screen_effect_layer" unique_id=603798481]
+z_index = 50
+material = SubResource("ShaderMaterial_vaw0c")
+custom_minimum_size = Vector2(3840, 2160)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1760.0
+offset_top = -990.0
+offset_right = 2080.0
+offset_bottom = 1170.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="screen_effect_300x180" type="ColorRect" parent="screen_effect_layer" unique_id=898081739]
+visible = false
+z_index = 50
+material = SubResource("ShaderMaterial_4d246")
+custom_minimum_size = Vector2(3840, 2160)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1760.0
+offset_top = -990.0
+offset_right = 2080.0
+offset_bottom = 1170.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="screen_effect_316x160" type="ColorRect" parent="screen_effect_layer" unique_id=1628393305]
+visible = false
+z_index = 50
+material = SubResource("ShaderMaterial_mvjqu")
+custom_minimum_size = Vector2(3840, 2160)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1760.0
+offset_top = -990.0
+offset_right = 2080.0
+offset_bottom = 1170.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="zone_dream_sequence_intro" parent="." unique_id=1169712370 node_paths=PackedStringArray("zone_links") instance=ExtResource("8_6jb20")]
+zone_links = [null, NodePath("ZoneLinkTrailer"), null, NodePath("ZoneLinkGhostTown")]
