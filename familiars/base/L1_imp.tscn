@@ -34,9 +34,6 @@ frame_progress = 0.071291305
 
 [node name="actions" type="Node" parent="." unique_id=671533593]
 
-[node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_8233o")]
-opponent_choice_weight = 0.1
-
 [node name="EvilEye" parent="actions" unique_id=931603606 instance=ExtResource("6_71f1i")]
 opponent_choice_weight = 0.4
 
@@ -49,6 +46,9 @@ speed_scale = 0.5
 max_hp_scale = 0.25
 
 [node name="ActionMagicShield" parent="actions" unique_id=852871821 instance=ExtResource("9_yvoo7")]
+
+[node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_8233o")]
+opponent_choice_weight = 0.1
 
 [node name="evolutions" type="Node" parent="." unique_id=1074968313]
 

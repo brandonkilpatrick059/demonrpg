@@ -35,11 +35,11 @@ opponent_choice_weight = 0.5
 [node name="ActionDefend" parent="actions" unique_id=291277945 instance=ExtResource("4_1iyrd")]
 opponent_choice_weight = 0.1
 
-[node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_2gn7t")]
-opponent_choice_weight = 0.1
-
 [node name="EvilEye" parent="actions" unique_id=931603606 instance=ExtResource("6_gverm")]
 opponent_choice_weight = 0.4
+
+[node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_2gn7t")]
+opponent_choice_weight = 0.1
 
 [node name="ActionRun" parent="actions" unique_id=469350760 instance=ExtResource("7_4v8pp")]
 

@@ -93,7 +93,7 @@ func get_base() -> int:
 	return 2
 
 func get_divided_magic(actor : Familiar) -> int:
-	return actor.get_magic() / 5
+	return actor.get_magic() / 2
 
 func action_process(actor : Familiar, targets : Array[Familiar]):
 	battle_sys_ref = get_tree().get_first_node_in_group("battle_system")

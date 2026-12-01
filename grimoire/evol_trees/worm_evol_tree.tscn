@@ -8,6 +8,7 @@
 [node name="WormEvolTree" type="Node2D" unique_id=894723917]
 process_mode = 3
 script = ExtResource("1_mrarp")
+border_size = 384
 
 [node name="Worm" parent="." unique_id=72405702 instance=ExtResource("2_rbkib")]
 material = SubResource("CanvasItemMaterial_3iwel")

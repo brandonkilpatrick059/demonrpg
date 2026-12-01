@@ -1,11 +1,5 @@
 extends BattleBuff
 
-var damage_reduction : int = 0
-
-func set_damage_reduction(reduction : int):
-	damage_reduction = reduction
-	$Label.text = str(reduction)
-
 func _ready():
 	modulate = Color(1,1,1,0)
 	var fade_node : FadeNode = load("res://utility/faders/fade_node.tscn").instantiate()

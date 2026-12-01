@@ -33,14 +33,14 @@ frame_progress = 0.7442388
 [node name="ActionAttack" parent="actions" unique_id=1153769441 instance=ExtResource("3_3amv8")]
 opponent_choice_weight = 0.5
 
+[node name="ActionStab" parent="actions" unique_id=333046964 instance=ExtResource("6_5hcx6")]
+opponent_choice_weight = 0.7
+
 [node name="ActionDefend" parent="actions" unique_id=112189470 instance=ExtResource("4_xfasu")]
 opponent_choice_weight = 0.4
 
 [node name="ActionFeed" parent="actions" unique_id=523585405 instance=ExtResource("5_krugs")]
 opponent_choice_weight = 0.2
-
-[node name="ActionStab" parent="actions" unique_id=333046964 instance=ExtResource("6_5hcx6")]
-opponent_choice_weight = 0.7
 
 [node name="evolutions" type="Node" parent="." unique_id=144678217]
 

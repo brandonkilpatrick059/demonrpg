@@ -47,6 +47,8 @@ var show_mini_status : bool = false
 
 @export var equipped_item : EquipItem = null
 
+var healing_buffs : Array[Node] = []
+
 #var exp_req_for_level_up : Array[int] = [
 	#10, #Level 0 -> Level 1
 	#20, #Level 1 -> Level 2
@@ -278,11 +280,19 @@ func action_taken():
 func reset_actions_taken():
 	actions_taken = 0
 
+func append_to_healing_buffs(node : Node):
+	healing_buffs.append(node)
+
+func erase_from_healing_buffs(node : Node):
+	healing_buffs.erase(node)
+
 func heal(amount : int, no_heal_effects : bool = false) -> int:
 	var new_amount = 0
 	if(not dead):
 		var healing_buff = apply_type_healing_buffs(amount)
 		new_amount = amount + healing_buff
+		for buff in healing_buffs:
+			new_amount = buff.apply_buff_healing(new_amount,self)
 		var new_hp = current_hp + new_amount
 		if(new_hp >= get_max_hp()):
 			new_hp = get_max_hp()

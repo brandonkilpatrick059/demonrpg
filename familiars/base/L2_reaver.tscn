@@ -31,11 +31,11 @@ frame_progress = 0.307611
 [node name="ActionAttack" parent="actions" unique_id=735785509 instance=ExtResource("3_3alu3")]
 opponent_choice_weight = 0.4
 
+[node name="ActionSlice" parent="actions" unique_id=365391198 instance=ExtResource("7_8hv6a")]
+
 [node name="ActionDefend" parent="actions" unique_id=1033048955 instance=ExtResource("4_jd7bf")]
 
 [node name="ActionFeed" parent="actions" unique_id=2083201686 instance=ExtResource("5_6tmxf")]
 opponent_choice_weight = 0.1
-
-[node name="ActionSlice" parent="actions" unique_id=365391198 instance=ExtResource("7_8hv6a")]
 
 [node name="TypeAcolyte" parent="." unique_id=696639826 instance=ExtResource("7_a4jfi")]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dgsqlocll80sk"]
+
+[ext_resource type="Script" uid="uid://cjmeso0ex3ecc" path="res://scripts/battle_system/actions/buff/action_mageye.gd" id="1_vyiup"]
+
+[node name="MagEye" type="Node" unique_id=440088239]
+script = ExtResource("1_vyiup")

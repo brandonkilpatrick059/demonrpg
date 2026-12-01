@@ -13,8 +13,10 @@
 [ext_resource type="PackedScene" uid="uid://hvgjpnfasq2w" path="res://equip_items/equip_item_devil_fang.tscn" id="7_bhxgs"]
 [ext_resource type="Texture2D" uid="uid://wsecgsub2ytg" path="res://sprites/effects/mist_2.png" id="8_143nw"]
 [ext_resource type="Script" uid="uid://c8nsbo4604d1a" path="res://utility/wobble.gd" id="9_1nvlj"]
+[ext_resource type="PackedScene" uid="uid://dx0p2e82fwrn2" path="res://familiars/base/L3_moloch.tscn" id="10_ew3m0"]
 [ext_resource type="Shader" uid="uid://ctbt1f24kbll6" path="res://shaders/rain_shader.gdshader" id="10_utd3o"]
 [ext_resource type="Texture2D" uid="uid://5rlts5urifo0" path="res://sprites/effects/empty_screen_sprite.png" id="11_2a837"]
+[ext_resource type="PackedScene" uid="uid://dwyadwknobwiw" path="res://familiars/base/L1_cur.tscn" id="11_bhxgs"]
 [ext_resource type="Script" uid="uid://dtp58j4vg44s8" path="res://scripts/utility/rain_effect_layer.gd" id="12_ow41a"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mte6a"]
@@ -36,15 +38,15 @@ shader_parameter/slant = 4.7499999933364734e-08
 [node name="BattleSystem" parent="." unique_id=883968846 node_paths=PackedStringArray("opponent_familiars", "player_familiars") instance=ExtResource("1_13ec6")]
 position = Vector2(160, 90)
 opponent_familiars = [NodePath("opponents/L0Worm"), NodePath("opponents/L0Worm2"), NodePath("opponents/L0Worm3"), NodePath("opponents/L0Worm4")]
-player_familiars = [NodePath("player/L2shax"), NodePath("player/L1scryer")]
+player_familiars = [NodePath("player/L2shax"), NodePath("player/L1scryer"), NodePath("player/L3moloch"), NodePath("player/L1cur")]
 music = ExtResource("2_k5gt0")
 is_sandbox = true
 
 [node name="opponents" type="Node2D" parent="BattleSystem" unique_id=1490793808]
 
 [node name="L0Worm" parent="BattleSystem/opponents" unique_id=2025998125 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_k5gt0")]
-max_hp = 10
-current_hp = 10
+max_hp = 40
+current_hp = 40
 attack = 2
 equipped_item = NodePath("EquipItemBluntFang")
 action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "BITE"])
@@ -52,8 +54,8 @@ action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "BITE"])
 [node name="EquipItemBluntFang" parent="BattleSystem/opponents/L0Worm" unique_id=979938698 instance=ExtResource("4_61bb5")]
 
 [node name="L0Worm2" parent="BattleSystem/opponents" unique_id=786279704 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_k5gt0")]
-max_hp = 10
-current_hp = 10
+max_hp = 25
+current_hp = 25
 attack = 2
 equipped_item = NodePath("EquipItemBeastBlade")
 action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
@@ -61,8 +63,8 @@ action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
 [node name="EquipItemBeastBlade" parent="BattleSystem/opponents/L0Worm2" unique_id=111753377 instance=ExtResource("5_74jql")]
 
 [node name="L0Worm3" parent="BattleSystem/opponents" unique_id=1436028571 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_k5gt0")]
-max_hp = 10
-current_hp = 10
+max_hp = 30
+current_hp = 30
 attack = 2
 equipped_item = NodePath("EquipItemCloudyCharm")
 action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
@@ -70,8 +72,6 @@ action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
 [node name="EquipItemCloudyCharm" parent="BattleSystem/opponents/L0Worm3" unique_id=318896533 instance=ExtResource("6_ew3m0")]
 
 [node name="L0Worm4" parent="BattleSystem/opponents" unique_id=439796759 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_k5gt0")]
-max_hp = 10
-current_hp = 10
 attack = 2
 equipped_item = NodePath("EquipItemDevilFang")
 action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
@@ -81,13 +81,20 @@ action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
 [node name="player" type="Node2D" parent="BattleSystem" unique_id=310176509]
 
 [node name="L2shax" parent="BattleSystem/player" unique_id=749472024 instance=ExtResource("4_xl0jl")]
-max_hp = 200
-current_hp = 200
+max_hp = 50
+current_hp = 50
 
 [node name="L1scryer" parent="BattleSystem/player" unique_id=2120251354 instance=ExtResource("4_iuu78")]
 max_hp = 50
 current_hp = 50
 attack = 2
+
+[node name="L3moloch" parent="BattleSystem/player" unique_id=1170432072 instance=ExtResource("10_ew3m0")]
+max_hp = 50
+current_hp = 50
+magic = 10
+
+[node name="L1cur" parent="BattleSystem/player" unique_id=1182086753 instance=ExtResource("11_bhxgs")]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)

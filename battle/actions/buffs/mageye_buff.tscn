@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://caso75l27odtl"]
+
+[ext_resource type="Script" uid="uid://kg38ollch2kt" path="res://scripts/battle_system/buffs/mageye_buff.gd" id="1_cp5rm"]
+[ext_resource type="Texture2D" uid="uid://wt3jbn2bta5g" path="res://sprites/battle/interface/buff_symbols/mag_eye.png" id="2_cp5rm"]
+
+[node name="MagEyeBuff" type="Node2D" unique_id=975709703]
+script = ExtResource("1_cp5rm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=668274596]
+texture = ExtResource("2_cp5rm")

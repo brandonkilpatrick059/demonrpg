@@ -15,7 +15,7 @@ music = ExtResource("2_5l1ub")
 visible = false
 max_hp = 60
 current_hp = 60
-attack = 8
+attack = 10
 defense = 12
 speed = 4
 action_cadence_0 = Array[String](["BLOCK", "BLOCK", "BLOCK", "ATTACK", "STAB", "PUSH LEFT"])
@@ -24,11 +24,11 @@ action_cadence_0 = Array[String](["BLOCK", "BLOCK", "BLOCK", "ATTACK", "STAB", "
 visible = false
 max_hp = 40
 current_hp = 40
-action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "SLICE"])
+action_cadence_0 = Array[String](["ATTACK", "SLICE", "ATTACK", "SLICE"])
 
 [node name="L1scryer" parent="." unique_id=2120251354 instance=ExtResource("5_w834r")]
 visible = false
-max_hp = 30
-current_hp = 30
-magic = 6
+max_hp = 50
+current_hp = 50
+magic = 10
 action_cadence_0 = Array[String](["WITHER", "EVIL EYE", "WITHER", "SCRY"])

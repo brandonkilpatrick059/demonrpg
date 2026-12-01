@@ -15,7 +15,6 @@ visible = false
 max_hp = 30
 current_hp = 30
 attack = 1
-speed = 5
 magic = 10
 capture_hp_percent = 0.2
 action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
@@ -25,14 +24,13 @@ visible = false
 max_hp = 30
 current_hp = 30
 attack = 1
-speed = 5
 magic = 10
 capture_hp_percent = 0.2
 action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
 
 [node name="L2stalf" parent="." unique_id=2121275838 instance=ExtResource("5_8hh6b")]
 visible = false
-max_hp = 45
-current_hp = 45
+max_hp = 50
+current_hp = 50
 magic = 8
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "FIRE", "DEFEND"])

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://8nyeb5nrtlxi"]
+
+[ext_resource type="Script" uid="uid://d0epck011jmec" path="res://scripts/battle_system/actions/damage/magic/action_blight.gd" id="1_l76fx"]
+
+[node name="ActionBlight" type="Node" unique_id=1312202459]
+script = ExtResource("1_l76fx")

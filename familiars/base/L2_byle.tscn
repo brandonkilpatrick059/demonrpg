@@ -8,8 +8,10 @@
 [ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="6_d11f7"]
 [ext_resource type="PackedScene" uid="uid://cwaw606w62g4y" path="res://battle/actions/action_heal.tscn" id="7_15da5"]
 [ext_resource type="PackedScene" uid="uid://brh4vye4i0gas" path="res://familiars/familiar_types/type_acolyte.tscn" id="8_56qed"]
+[ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="9_uyvc8"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="10_mx2nn"]
 
-[node name="L2byle" type="Node2D" unique_id=1170432072 node_paths=PackedStringArray("type")]
+[node name="L2byle" type="Node2D" unique_id=1170432072 node_paths=PackedStringArray("type", "evolutions")]
 script = ExtResource("1_5vyt4")
 packedscene_path = "res://familiars/base/L2_byle.tscn"
 familiar_name = "Byle"
@@ -20,6 +22,7 @@ defense = 5
 speed = 5
 magic = 5
 type = NodePath("TypeAcolyte")
+evolutions = [null, null]
 evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
 level = 2
 
@@ -36,13 +39,26 @@ opponent_choice_weight = 0.3
 [node name="ActionDefend" parent="actions" unique_id=1675622861 instance=ExtResource("4_uyvc8")]
 opponent_choice_weight = 0.1
 
-[node name="ActionFeed" parent="actions" unique_id=530655088 instance=ExtResource("5_mx2nn")]
-opponent_choice_weight = 0.1
-
 [node name="EvilEye" parent="actions" unique_id=330363720 instance=ExtResource("6_d11f7")]
 opponent_choice_weight = 0.4
 
 [node name="ActionHeal" parent="actions" unique_id=752021787 instance=ExtResource("7_15da5")]
 opponent_choice_weight = 0.5
 
+[node name="ActionFeed" parent="actions" unique_id=530655088 instance=ExtResource("5_mx2nn")]
+opponent_choice_weight = 0.1
+
 [node name="TypeAcolyte" parent="." unique_id=696639826 instance=ExtResource("8_56qed")]
+
+[node name="evolutions" type="Node" parent="." unique_id=1588266449]
+
+[node name="moloch" type="Node" parent="evolutions" unique_id=1299234381 node_paths=PackedStringArray("path_text")]
+script = ExtResource("9_uyvc8")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_moloch.tscn"
+plus_magic = 10
+
+[node name="path_text" type="Node" parent="evolutions/moloch" unique_id=633658595]
+script = ExtResource("10_mx2nn")
+language_map = Array[String](["english"])
+text = Array[String](["Path of the Mageye"])

@@ -34,18 +34,18 @@ frame_progress = 0.28570285
 [node name="ActionAttack" parent="actions" unique_id=1402574932 instance=ExtResource("3_8hmwl")]
 opponent_choice_weight = 0.4
 
-[node name="ActionBlock" parent="actions" unique_id=1578553038 instance=ExtResource("4_85poi")]
-opponent_choice_weight = 0.5
-
-[node name="ActionFeed" parent="actions" unique_id=1028991397 instance=ExtResource("5_m701p")]
-opponent_choice_weight = 0.1
-
 [node name="ActionStab" parent="actions" unique_id=586744762 instance=ExtResource("6_n62l3")]
 opponent_choice_weight = 0.6
+
+[node name="ActionBlock" parent="actions" unique_id=1578553038 instance=ExtResource("4_85poi")]
+opponent_choice_weight = 0.5
 
 [node name="ActionPushLeft" parent="actions" unique_id=1137409868 instance=ExtResource("7_2mre1")]
 
 [node name="ActionPushRight" parent="actions" unique_id=1769868228 instance=ExtResource("7_2mre1")]
 direction = "RIGHT"
+
+[node name="ActionFeed" parent="actions" unique_id=1028991397 instance=ExtResource("5_m701p")]
+opponent_choice_weight = 0.1
 
 [node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("8_8lfsd")]

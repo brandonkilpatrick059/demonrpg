@@ -8,6 +8,7 @@
 [node name="VesselEvolTree" type="Node2D" unique_id=894723917]
 process_mode = 3
 script = ExtResource("1_ooapk")
+border_size = 544
 
 [node name="Vessel" parent="." unique_id=72405702 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
@@ -42,6 +43,11 @@ material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(192, 192)
 down_arrow = true
 down_right_arrow = true
+path_names = Array[String](["Mageye", "Light"])
+
+[node name="Moloch" parent="." unique_id=628842390 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(288, 288)
 
 [node name="Stalf" parent="." unique_id=865884680 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
