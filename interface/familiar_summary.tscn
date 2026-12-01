@@ -65,6 +65,9 @@ light_mode = 1
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_cp5na"]
 light_mode = 1
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_h628r"]
+light_mode = 1
+
 [node name="FamiliarSummary" type="Node2D" unique_id=1432410905]
 process_mode = 3
 z_index = 20
@@ -377,4 +380,5 @@ position = Vector2(1, 70)
 
 [node name="EquipItemSummary" parent="." unique_id=145563450 instance=ExtResource("14_ftgtg")]
 visible = false
+material = SubResource("CanvasItemMaterial_h628r")
 position = Vector2(0, 39)

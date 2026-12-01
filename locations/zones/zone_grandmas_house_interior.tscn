@@ -33,6 +33,7 @@
 [ext_resource type="SpriteFrames" uid="uid://ck0da3rqttoqt" path="res://sprites/spritesheets/monsters/shade_monster_2.tres" id="26_mgjgc"]
 [ext_resource type="Script" uid="uid://dxmosqab7qxhy" path="res://scripts/utility/play_default_animation.gd" id="27_3opvd"]
 [ext_resource type="SpriteFrames" uid="uid://v0to6i8110f3" path="res://sprites/spritesheets/battle/actions/fire.tres" id="29_xgjo6"]
+[ext_resource type="Script" uid="uid://ljej72q7bulv" path="res://scripts/utility/throttle_volume.gd" id="30_1me3i"]
 [ext_resource type="Texture2D" uid="uid://dkgi27ooiydcj" path="res://sprites/spritesheets/player/flash_light.png" id="30_6h6yh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
@@ -414,6 +415,7 @@ nodes = [NodePath("../../lamp")]
 stream = ExtResource("22_mgjgc")
 autoplay = true
 bus = &"music"
+script = ExtResource("30_1me3i")
 
 [node name="interact_zone_entered_house" type="Area2D" parent="." unique_id=589240200 node_paths=PackedStringArray("run_scripts")]
 position = Vector2(-48, 72)
@@ -485,31 +487,35 @@ visible = false
 modulate = Color(1, 1, 1, 0)
 position = Vector2(24, 24)
 sprite_frames = ExtResource("26_mgjgc")
-frame_progress = 0.36580318
+frame_progress = 0.19962998
 offset = Vector2(12, 0)
 script = ExtResource("27_3opvd")
 
 [node name="fire" type="AnimatedSprite2D" parent="ritual" unique_id=1814690707]
 position = Vector2(-1, -13)
 sprite_frames = ExtResource("29_xgjo6")
+frame_progress = 0.44511455
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire2" type="AnimatedSprite2D" parent="ritual" unique_id=1948383660]
 position = Vector2(26, -13)
 sprite_frames = ExtResource("29_xgjo6")
+frame_progress = 0.44511455
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire3" type="AnimatedSprite2D" parent="ritual" unique_id=994824683]
 position = Vector2(-13, 12)
 sprite_frames = ExtResource("29_xgjo6")
+frame_progress = 0.44511455
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire4" type="AnimatedSprite2D" parent="ritual" unique_id=1507749045]
 position = Vector2(37, 12)
 sprite_frames = ExtResource("29_xgjo6")
+frame_progress = 0.44511455
 script = ExtResource("27_3opvd")
 random_frame = true
 

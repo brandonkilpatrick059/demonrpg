@@ -74,7 +74,7 @@ script = ExtResource("1_mar28")
 current_zone = NodePath("zone_dream_sequence_intro")
 
 [node name="Player" parent="." unique_id=286954556 instance=ExtResource("2_okwfr")]
-position = Vector2(24, 1200)
+position = Vector2(0, 1680)
 pentacle_charms = 3
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1878750654 groups=["camera"]]

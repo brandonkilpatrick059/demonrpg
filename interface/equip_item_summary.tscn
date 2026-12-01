@@ -5,6 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://ni48gkg4mnwk" path="res://sprites/interface/equip_item_summary.png" id="3_gcjr4"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="5_xhmsr"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_gqtp2"]
+light_mode = 1
+
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_o38hn"]
 light_mode = 1
 
@@ -18,6 +21,7 @@ light_mode = 1
 script = ExtResource("1_gcjr4")
 
 [node name="background" type="Sprite2D" parent="." unique_id=105796835]
+material = SubResource("CanvasItemMaterial_gqtp2")
 texture = ExtResource("3_gcjr4")
 
 [node name="description_label" type="RichTextLabel" parent="." unique_id=562627780]

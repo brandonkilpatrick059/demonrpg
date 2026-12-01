@@ -171,4 +171,4 @@ texts = [NodePath("text")]
 [node name="text" type="Node" parent="interactable_area_fireplace/play_texts" unique_id=950066920]
 script = ExtResource("10_ocd0a")
 language_map = Array[String](["english"])
-text = Array[String](["(You can hear the wind rushing through the chimney)"])
+text = Array[String](["(I can hear the wind rushing through the chimney)"])

@@ -484,7 +484,7 @@ polygon = PackedVector2Array(264, -48, 264, 72, 288, 72, 288, -24, 336, -24, 336
 script = ExtResource("18_6qcli")
 gamestate_key = "HOUSE_ENTERED"
 run_if_state = "TRUE"
-scripts = [NodePath("start_raining"), NodePath("set_modulate_visible"), NodePath("gate_open"), NodePath("play_organ_music"), NodePath("play_wind_sound"), NodePath("stop_cricket_sound"), NodePath("q_free_truck"), NodePath("q_free_father"), NodePath("q_free_chicken"), NodePath("q_free_chicken2"), NodePath("change_mod_trees"), NodePath("change_mod_green"), NodePath("change_mod_green_above"), NodePath("q_free_gate")]
+scripts = [NodePath("start_raining"), NodePath("set_modulate_visible"), NodePath("gate_open"), NodePath("play_organ_music"), NodePath("play_wind_sound"), NodePath("stop_cricket_sound"), NodePath("q_free_truck"), NodePath("q_free_father"), NodePath("q_free_chicken"), NodePath("q_free_chicken2"), NodePath("change_mod_trees"), NodePath("change_mod_green"), NodePath("change_mod_green_above"), NodePath("q_free_gate"), NodePath("stop_homestead_music")]
 
 [node name="start_raining" type="Node" parent="entered_house_ready_scripts" unique_id=842511683 node_paths=PackedStringArray("rain_layer")]
 script = ExtResource("19_d20f1")
@@ -497,6 +497,11 @@ node = NodePath("../../CanvasModulate")
 [node name="play_organ_music" type="Node" parent="entered_house_ready_scripts" unique_id=73039122 node_paths=PackedStringArray("audio_player")]
 script = ExtResource("21_ivfa5")
 audio_player = NodePath("../../organ_music")
+
+[node name="stop_homestead_music" type="Node" parent="entered_house_ready_scripts" unique_id=1382137428 node_paths=PackedStringArray("audio_player")]
+script = ExtResource("21_ivfa5")
+audio_player = NodePath("../../music")
+playing = false
 
 [node name="play_wind_sound" type="Node" parent="entered_house_ready_scripts" unique_id=754031512 node_paths=PackedStringArray("audio_player")]
 script = ExtResource("21_ivfa5")

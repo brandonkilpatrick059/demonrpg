@@ -70,7 +70,7 @@ func write_text():
 			current_text = full_text.substr(0,text_index)
 			timer.start(text_speed)
 			update_label()
-			audio_player.play_audio(load("res://audio/effects/bell_first_low.ogg"))
+			audio_player.play_audio(load("res://audio/effects/text_type.ogg"))
 			text_index = text_index + 1
 	else:
 		finished_writing = true

@@ -26,6 +26,8 @@ func gather() -> void:
 	damned.set_inactive()
 	player_ref.add_child(damned)
 	player_ref.familiar_team.append(damned)
+	var no_sigil = true
+	player_ref.add_discovered_familiar_name(damned.get_familiar_name(no_sigil))
 	queue_free()
 
 func _physics_process(delta: float) -> void:
@@ -65,6 +67,8 @@ func start_battle():
 	get_parent().add_child(encounter)
 	familiar.set_inactive()
 	encounter.add_child(familiar)
+	var gamestate : GlobalGamestate = get_tree().get_first_node_in_group("gamestate")
+	gamestate.set_state_map_value(damned_name,"GATHERED")
 	var player_ref : Player = get_tree().get_first_node_in_group("player")
 	player_ref.unfreeze_input()
 	player_ref.start_encounter(encounter)
