@@ -116,3 +116,8 @@ res://locations/zones/gloomy_woods/zone_cliffs_house_interior_2.tscn
 res://scripts/item/damned.gd
 res://interface/familiar_summary.tscn
 res://interface/equip_item_summary.tscn
+res://grimoire/evol_trees/worm_evol_tree.tscn
+res://familiars/base/L0_worm.tscn
+res://familiars/base/L1_walker.tscn
+res://familiars/base/L1_scryer.tscn
+res://familiars/base/L1_cur.tscn

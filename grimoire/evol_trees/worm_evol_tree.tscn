@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://co43i516exlul"]
+
+[ext_resource type="Script" uid="uid://dv4o7hg5gccls" path="res://scripts/grimoire/evol_tree.gd" id="1_mrarp"]
+[ext_resource type="PackedScene" uid="uid://ftc6i1o52mpu" path="res://grimoire/evol_tree_node.tscn" id="2_rbkib"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_3iwel"]
+
+[node name="WormEvolTree" type="Node2D" unique_id=894723917]
+process_mode = 3
+script = ExtResource("1_mrarp")
+
+[node name="Worm" parent="." unique_id=72405702 instance=ExtResource("2_rbkib")]
+material = SubResource("CanvasItemMaterial_3iwel")
+up_arrow = true
+down_left_arrow = true
+down_right_arrow = true
+path_names = Array[String](["Dog", "Scrying Eye", "Withering"])
+
+[node name="Walker" parent="." unique_id=1865130721 instance=ExtResource("2_rbkib")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(96, 96)
+down_arrow = true
+
+[node name="Scryer" parent="." unique_id=480627777 instance=ExtResource("2_rbkib")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(-96, 96)
+down_arrow = true
+
+[node name="Cur" parent="." unique_id=1807203687 instance=ExtResource("2_rbkib")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(0, -96)
+up_arrow = true
