@@ -33,7 +33,6 @@ frame_progress = 0.8482131
 opponent_choice_weight = 0.4
 
 [node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_qoxlp")]
-opponent_choice_weight = 0.1
 
 [node name="evolutions" type="Node" parent="." unique_id=1074968313]
 

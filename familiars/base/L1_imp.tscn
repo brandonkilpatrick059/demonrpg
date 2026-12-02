@@ -48,7 +48,6 @@ max_hp_scale = 0.25
 [node name="ActionMagicShield" parent="actions" unique_id=852871821 instance=ExtResource("9_yvoo7")]
 
 [node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_8233o")]
-opponent_choice_weight = 0.1
 
 [node name="evolutions" type="Node" parent="." unique_id=1074968313]
 

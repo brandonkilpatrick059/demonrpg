@@ -40,7 +40,6 @@ opponent_choice_weight = 0.7
 opponent_choice_weight = 0.4
 
 [node name="ActionFeed" parent="actions" unique_id=523585405 instance=ExtResource("5_krugs")]
-opponent_choice_weight = 0.2
 
 [node name="evolutions" type="Node" parent="." unique_id=144678217]
 

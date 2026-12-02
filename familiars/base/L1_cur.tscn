@@ -31,7 +31,6 @@ frame_progress = 0.9537726
 [node name="ActionBite" parent="actions" unique_id=1364718884 instance=ExtResource("3_5k04b")]
 
 [node name="ActionFeed" parent="actions" unique_id=518185212 instance=ExtResource("4_u41bn")]
-opponent_choice_weight = 0.1
 
 [node name="ActionRun" parent="actions" unique_id=670639646 instance=ExtResource("5_qjn6l")]
 

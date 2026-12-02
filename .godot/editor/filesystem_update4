@@ -146,3 +146,8 @@ res://scripts/battle_system/actions/buff/action_evil_eye.gd
 res://scripts/battle_system/actions/buff/action_scry.gd
 res://scripts/battle_system/actions/damage/magic/action_blight.gd
 res://battle/actions/action_blight.tscn
+res://familiars/familiar_types/type_faerie.tscn
+res://familiars/base/L3_volac.tscn
+res://sprites/spritesheets/familiars/L3_volac.tres
+res://familiars/base/L0_homunculus.tscn
+res://familiars/base/L1_braim.tscn

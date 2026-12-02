@@ -1,11 +1,10 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://dr1u08c8rhc61"]
 
-[ext_resource type="Texture2D" uid="uid://5g6sfskeavai" path="res://sprites/spritesheets/familiars/L2_byle_spritesheet.png" id="1_yob0x"]
 [ext_resource type="Texture2D" uid="uid://c43wcpujvc80j" path="res://sprites/spritesheets/familiars/L3_moloch_spritesheet.png" id="2_xudhu"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_r0tpl"]
-atlas = ExtResource("1_yob0x")
-region = Rect2(384, 128, 64, 64)
+[sub_resource type="AtlasTexture" id="AtlasTexture_yob0x"]
+atlas = ExtResource("2_xudhu")
+region = Rect2(648, 144, 72, 72)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_l0u6b"]
 atlas = ExtResource("2_xudhu")
@@ -99,7 +98,7 @@ region = Rect2(504, 72, 72, 72)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_r0tpl")
+"texture": SubResource("AtlasTexture_yob0x")
 }],
 "loop": 1,
 "name": &"dead",

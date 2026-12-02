@@ -19,7 +19,7 @@ text = Array[String](["FAERIE"])
 [node name="description_1" type="Node" parent="." unique_id=197035765]
 script = ExtResource("2_wtckg")
 language_map = Array[String](["english"])
-text = Array[String](["[color=yellow]50%[/color] [color=green]RESISTANCE[/color] TO [color=blue]MAGIC DAMAGE[/color]"])
+text = Array[String](["[color=yellow]75%[/color] [color=green]RESISTANCE[/color] TO [color=blue]MAGIC DAMAGE[/color]"])
 
 [node name="description_2" type="Node" parent="." unique_id=1383882342]
 script = ExtResource("2_wtckg")
@@ -28,7 +28,7 @@ text = Array[String](["[color=yellow]20%[/color] [color=red]WEAKNESS[/color] TO 
 
 [node name="magic_resistance" type="Node" parent="." unique_id=1555063793]
 script = ExtResource("3_5i55b")
-magic_dmg_scale_add = -0.5
+magic_dmg_scale_add = -0.75
 
 [node name="phys_weakness" type="Node" parent="." unique_id=967380997]
 script = ExtResource("3_5i55b")

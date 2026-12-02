@@ -967,14 +967,6 @@ func get_next_action():
 	update_buff_positions()
 	if(combined_action_queue.size() > 0):
 		var current_action : ActionQueueItem = combined_action_queue.pop_front()
-		#while(current_action == null || 
-			#current_action.get_actor() == null ||
-			#current_action.get_actor().is_dead()):
-			#if(combined_action_queue.size() > 0):
-				#current_action = combined_action_queue.pop_front()
-			#else:
-				#no_more_actions()
-				#break
 		if(current_action != null):
 			if(current_action.get_action() != null):
 				current_battle_action = current_action.get_action()

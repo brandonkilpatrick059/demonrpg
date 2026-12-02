@@ -39,7 +39,6 @@ opponent_choice_weight = 0.1
 opponent_choice_weight = 0.4
 
 [node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_2gn7t")]
-opponent_choice_weight = 0.1
 
 [node name="ActionRun" parent="actions" unique_id=469350760 instance=ExtResource("7_4v8pp")]
 

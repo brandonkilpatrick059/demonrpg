@@ -210,13 +210,13 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text2" type="Node" parent="interact_zone_1/run_interact" unique_id=1809961601]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["Do you think you feel well enough to visit your [color=red]Older Sister[/color] this afternoon?"])
+text = Array[String](["Do you feel well enough to visit your [color=red]Older Sister[/color] at [color=blue]Grandma's House[/color]?"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text4" type="Node" parent="interact_zone_1/run_interact" unique_id=1715564140]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["You should probably get going soon."])
+text = Array[String](["I'm sure they would like to see you."])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="adjust_gamestate" type="Node" parent="interact_zone_1" unique_id=1595859108]

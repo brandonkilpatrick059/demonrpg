@@ -46,6 +46,5 @@ opponent_choice_weight = 0.5
 direction = "RIGHT"
 
 [node name="ActionFeed" parent="actions" unique_id=1028991397 instance=ExtResource("5_m701p")]
-opponent_choice_weight = 0.1
 
 [node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("8_8lfsd")]

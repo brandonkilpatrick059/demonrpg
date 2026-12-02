@@ -36,6 +36,5 @@ opponent_choice_weight = 0.4
 [node name="ActionDefend" parent="actions" unique_id=1033048955 instance=ExtResource("4_jd7bf")]
 
 [node name="ActionFeed" parent="actions" unique_id=2083201686 instance=ExtResource("5_6tmxf")]
-opponent_choice_weight = 0.1
 
 [node name="TypeAcolyte" parent="." unique_id=696639826 instance=ExtResource("7_a4jfi")]
