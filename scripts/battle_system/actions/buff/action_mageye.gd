@@ -74,6 +74,7 @@ func action_process(actor : Familiar, targets : Array[Familiar]):
 			mageye_buff.set_lifetime(lifetime)
 			target.add_battle_buff(mageye_buff)
 			target.append_to_healing_buffs(mageye_buff)
+			target.append_to_energy_buffs(mageye_buff)
 			visual_effects(actor,target)
 			var battle_sys_ref : BattleSystemManager
 			battle_sys_ref = get_tree().get_first_node_in_group("battle_system")

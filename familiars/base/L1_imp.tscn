@@ -26,6 +26,7 @@ type = NodePath("TypeDevil")
 level = -1
 capture_hp_percent = 0.1
 action_cadence_0 = Array[String](["SHIELD", "HEAL", "SUMMON", "HEAL", "SHIELD", "FIRE", "HEAL", "SHIELD", "SUMMON"])
+action_cadence_1 = Array[String](["SHIELD", "HEAL", "SUMMON", "EVIL EYE", "SHIELD", "FEED", "HEAL", "SHIELD", "SUMMON"])
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1615893862]
 sprite_frames = ExtResource("2_uo36o")

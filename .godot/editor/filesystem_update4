@@ -151,3 +151,16 @@ res://familiars/base/L3_volac.tscn
 res://sprites/spritesheets/familiars/L3_volac.tres
 res://familiars/base/L0_homunculus.tscn
 res://familiars/base/L1_braim.tscn
+res://battle/encounters/ghost_town/four_curs.tscn
+res://battle/encounters/imp_encounter.tscn
+res://battle/encounters/martyr_encounter_gark_braim.tscn
+res://locations/zones/zone_mountain.tscn
+res://scripts/battle_system/actions/damage/physical/action_light.gd
+res://battle/effects/2_energy_particle.tscn
+res://battle/effects/4_energy_particle.tscn
+res://battle/actions/action_light.tscn
+res://locations/zones/ghost_town/interiors/ghost_town_interiors_L1.tscn
+res://locations/zones/ghost_town/zone_ghost_town.tscn
+res://sprites/tile_atlas_structure.tres
+res://mechanism/estate_gate.tscn
+res://sprites/spritesheets/props/structure/estate_gate.tres

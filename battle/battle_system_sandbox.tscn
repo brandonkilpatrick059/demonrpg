@@ -3,7 +3,6 @@
 [ext_resource type="PackedScene" uid="uid://d1yksn1grty30" path="res://battle/battle_system.tscn" id="1_13ec6"]
 [ext_resource type="AudioStream" uid="uid://deysb4q75hgex" path="res://audio/music/drone_2.ogg" id="2_k5gt0"]
 [ext_resource type="PackedScene" uid="uid://cci1ti3tgr2o2" path="res://equip_items/equip_item_blunt_fang.tscn" id="4_61bb5"]
-[ext_resource type="PackedScene" uid="uid://cno3ohvy65hc8" path="res://familiars/base/L1_scryer.tscn" id="4_iuu78"]
 [ext_resource type="PackedScene" uid="uid://bx34gtoqoco5k" path="res://familiars/base/L0_worm.tscn" id="4_k5gt0"]
 [ext_resource type="PackedScene" uid="uid://73r7ol0x5qyq" path="res://familiars/base/L2_shax.tscn" id="4_xl0jl"]
 [ext_resource type="PackedScene" uid="uid://bpto0tf7an84i" path="res://equip_items/equip_item_beast_blade.tscn" id="5_74jql"]
@@ -13,10 +12,11 @@
 [ext_resource type="PackedScene" uid="uid://hvgjpnfasq2w" path="res://equip_items/equip_item_devil_fang.tscn" id="7_bhxgs"]
 [ext_resource type="Texture2D" uid="uid://wsecgsub2ytg" path="res://sprites/effects/mist_2.png" id="8_143nw"]
 [ext_resource type="Script" uid="uid://c8nsbo4604d1a" path="res://utility/wobble.gd" id="9_1nvlj"]
+[ext_resource type="PackedScene" uid="uid://bmujoy3hf6dor" path="res://familiars/base/L3_volac.tscn" id="10_bhxgs"]
 [ext_resource type="PackedScene" uid="uid://dx0p2e82fwrn2" path="res://familiars/base/L3_moloch.tscn" id="10_ew3m0"]
 [ext_resource type="Shader" uid="uid://ctbt1f24kbll6" path="res://shaders/rain_shader.gdshader" id="10_utd3o"]
 [ext_resource type="Texture2D" uid="uid://5rlts5urifo0" path="res://sprites/effects/empty_screen_sprite.png" id="11_2a837"]
-[ext_resource type="PackedScene" uid="uid://dwyadwknobwiw" path="res://familiars/base/L1_cur.tscn" id="11_bhxgs"]
+[ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="11_6rqlv"]
 [ext_resource type="Script" uid="uid://dtp58j4vg44s8" path="res://scripts/utility/rain_effect_layer.gd" id="12_ow41a"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mte6a"]
@@ -38,7 +38,7 @@ shader_parameter/slant = 4.7499999933364734e-08
 [node name="BattleSystem" parent="." unique_id=883968846 node_paths=PackedStringArray("opponent_familiars", "player_familiars") instance=ExtResource("1_13ec6")]
 position = Vector2(160, 90)
 opponent_familiars = [NodePath("opponents/L0Worm"), NodePath("opponents/L0Worm2"), NodePath("opponents/L0Worm3"), NodePath("opponents/L0Worm4")]
-player_familiars = [NodePath("player/L2shax"), NodePath("player/L1scryer"), NodePath("player/L3moloch"), NodePath("player/L1cur")]
+player_familiars = [NodePath("player/L2shax"), NodePath("player/L3volac"), NodePath("player/L3moloch"), NodePath("player/L2reaver")]
 music = ExtResource("2_k5gt0")
 is_sandbox = true
 
@@ -84,17 +84,19 @@ action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
 max_hp = 50
 current_hp = 50
 
-[node name="L1scryer" parent="BattleSystem/player" unique_id=2120251354 instance=ExtResource("4_iuu78")]
-max_hp = 50
-current_hp = 50
-attack = 2
-
 [node name="L3moloch" parent="BattleSystem/player" unique_id=1170432072 instance=ExtResource("10_ew3m0")]
 max_hp = 50
 current_hp = 50
 magic = 10
 
-[node name="L1cur" parent="BattleSystem/player" unique_id=1182086753 instance=ExtResource("11_bhxgs")]
+[node name="L3volac" parent="BattleSystem/player" unique_id=205880813 instance=ExtResource("10_bhxgs")]
+max_hp = 40
+current_hp = 40
+
+[node name="L2reaver" parent="BattleSystem/player" unique_id=888126814 instance=ExtResource("11_6rqlv")]
+max_hp = 40
+current_hp = 40
+attack = 8
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)

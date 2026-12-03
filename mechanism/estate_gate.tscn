@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://qv8nfa8l2cfa"]
+
+[ext_resource type="Script" uid="uid://dp5wqjdvpnvqx" path="res://scripts/mechanism/gate.gd" id="1_fyxkv"]
+[ext_resource type="SpriteFrames" uid="uid://cawyt04qxs28v" path="res://sprites/spritesheets/props/structure/estate_gate.tres" id="2_fyxkv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(48, 24)
+
+[node name="EstateGate" type="Node2D" unique_id=1985675524]
+script = ExtResource("1_fyxkv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1482740844]
+position = Vector2(24, -24)
+sprite_frames = ExtResource("2_fyxkv")
+animation = &"closed"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=968609869]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=575774807]
+visible = false
+position = Vector2(24, -12)
+shape = SubResource("RectangleShape2D_cea73")

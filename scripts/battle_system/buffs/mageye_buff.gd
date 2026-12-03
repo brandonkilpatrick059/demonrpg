@@ -20,6 +20,16 @@ func apply_buff_healing(amount : int, host : Familiar) -> int:
 	var battle_sys_ref = get_tree().get_first_node_in_group("battle_system")
 	battle_sys_ref.play_sound(load("res://audio/effects/mageye_2.ogg"))
 	host.erase_from_healing_buffs(self)
+	host.erase_from_energy_buffs(self)
+	active = false
+	return new_amount
+
+func apply_buff_energy(amount : int, host : Familiar) -> int:
+	var new_amount : int = amount * 2
+	var battle_sys_ref = get_tree().get_first_node_in_group("battle_system")
+	battle_sys_ref.play_sound(load("res://audio/effects/mageye_3.ogg"))
+	host.erase_from_energy_buffs(self)
+	host.erase_from_healing_buffs(self)
 	active = false
 	return new_amount
 

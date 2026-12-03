@@ -16,7 +16,6 @@ visible = false
 position = Vector2(63.68, 585.98)
 max_hp = 15
 current_hp = 15
-magic = 5
 action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "EVIL EYE", "ATTACK"])
 
 [node name="L1martyr" parent="." unique_id=1186111173 instance=ExtResource("5_nj4m5")]

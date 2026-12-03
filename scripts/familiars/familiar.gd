@@ -48,6 +48,7 @@ var show_mini_status : bool = false
 @export var equipped_item : EquipItem = null
 
 var healing_buffs : Array[Node] = []
+var energy_buffs : Array[Node] = []
 
 #var exp_req_for_level_up : Array[int] = [
 	#10, #Level 0 -> Level 1
@@ -285,6 +286,12 @@ func append_to_healing_buffs(node : Node):
 
 func erase_from_healing_buffs(node : Node):
 	healing_buffs.erase(node)
+
+func append_to_energy_buffs(node : Node):
+	energy_buffs.append(node)
+
+func erase_from_energy_buffs(node : Node):
+	energy_buffs.erase(node)
 
 func heal(amount : int, no_heal_effects : bool = false) -> int:
 	var new_amount = 0
@@ -534,6 +541,15 @@ func kill(return_sigil : bool = true):
 	if(return_sigil):
 		Sigil.return_sigil(sigil)
 	dead = true
+
+func add_energy(energy : int) -> int:
+	var add_amount = energy
+	for buff in energy_buffs:
+		add_amount = buff.apply_buff_energy(add_amount,self)
+	current_energy = current_energy + add_amount
+	if(current_energy > max_energy):
+		current_energy = max_energy
+	return add_amount
 
 func get_exp() -> int:
 	return experience

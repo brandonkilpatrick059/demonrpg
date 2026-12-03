@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ce14xia2u1tso"]
+
+[ext_resource type="Script" uid="uid://c1ry72olukskw" path="res://scripts/battle_system/actions/damage/physical/action_light.gd" id="1_68dtn"]
+
+[node name="Light" type="Node" unique_id=440088239]
+script = ExtResource("1_68dtn")

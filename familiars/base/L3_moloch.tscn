@@ -25,9 +25,7 @@ level = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=998839229]
 sprite_frames = ExtResource("2_6qxao")
-animation = &"die"
-frame = 3
-frame_progress = 0.1252249
+frame_progress = 0.33562118
 
 [node name="actions" type="Node" parent="." unique_id=151527095]
 
@@ -36,12 +34,11 @@ frame_progress = 0.1252249
 [node name="EvilEye" parent="actions" unique_id=330363720 instance=ExtResource("6_61uh0")]
 opponent_choice_weight = 0.4
 
-[node name="MagEye" parent="actions" unique_id=440088239 instance=ExtResource("7_kixg3")]
-
 [node name="ActionHeal" parent="actions" unique_id=752021787 instance=ExtResource("7_dvrgh")]
 opponent_choice_weight = 0.5
 
+[node name="MagEye" parent="actions" unique_id=440088239 instance=ExtResource("7_kixg3")]
+
 [node name="ActionFeed" parent="actions" unique_id=530655088 instance=ExtResource("5_wnlb0")]
-opponent_choice_weight = 0.1
 
 [node name="TypeAcolyte" parent="." unique_id=696639826 instance=ExtResource("8_k644x")]

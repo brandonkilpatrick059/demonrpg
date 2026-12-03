@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://chumf44uu57tr"]
+
+[ext_resource type="Script" uid="uid://dr1garu4ltdmj" path="res://scripts/battle_system/effects/hp_particle.gd" id="1_afibs"]
+[ext_resource type="FontFile" uid="uid://bimdomgyc2vy7" path="res://fonts/Silkscreen-Regular.ttf" id="2_0txsm"]
+[ext_resource type="PackedScene" uid="uid://dmkucvdeg44w8" path="res://utility/faders/fade_node.tscn" id="3_5q1q3"]
+[ext_resource type="SpriteFrames" uid="uid://cl54bhecgyn8d" path="res://sprites/spritesheets/battle/interface/energy_cost.tres" id="4_85ksr"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_cea73"]
+font = ExtResource("2_0txsm")
+
+[node name="2EnergyParticle" type="Node2D" unique_id=424293675]
+z_index = 2
+script = ExtResource("1_afibs")
+
+[node name="Label" type="Label" parent="." unique_id=1869775303]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -28.0
+offset_top = -13.0
+offset_right = 12.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "+"
+label_settings = SubResource("LabelSettings_cea73")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FadeNode" parent="." unique_id=1769188447 instance=ExtResource("3_5q1q3")]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=847205143]
+position = Vector2(20, -3)
+sprite_frames = ExtResource("4_85ksr")
+frame = 2

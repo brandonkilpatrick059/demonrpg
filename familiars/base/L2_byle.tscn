@@ -61,3 +61,14 @@ plus_magic = 10
 script = ExtResource("10_mx2nn")
 language_map = Array[String](["english"])
 text = Array[String](["Path of the Mageye"])
+
+[node name="volac" type="Node" parent="evolutions" unique_id=1579393003 node_paths=PackedStringArray("path_text")]
+script = ExtResource("9_uyvc8")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_volac.tscn"
+plus_magic = 10
+
+[node name="path_text" type="Node" parent="evolutions/volac" unique_id=448639669]
+script = ExtResource("10_mx2nn")
+language_map = Array[String](["english"])
+text = Array[String](["Path of Light"])

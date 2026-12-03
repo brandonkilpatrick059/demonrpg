@@ -49,6 +49,10 @@ path_names = Array[String](["Mageye", "Light"])
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(288, 288)
 
+[node name="Volac" parent="." unique_id=1595982721 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(192, 288)
+
 [node name="Stalf" parent="." unique_id=865884680 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(192, 0)

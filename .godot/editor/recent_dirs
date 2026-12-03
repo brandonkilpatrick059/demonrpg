@@ -1,10 +1,11 @@
+res://sprites/spritesheets/props/structure/
+res://sprites/
 res://sprites/spritesheets/familiars/
 res://scripts/interface/
 res://interface/
 res://scripts/grimoire/
 res://sprites/spritesheets/equip_items/
 res://sprites/spritesheets/props/interior/
-res://sprites/spritesheets/props/structure/
 res://utility/
 res://sprites/spritesheets/battle/actions/
 res://sprites/spritesheets/npc/
@@ -34,5 +35,4 @@ res://sprites/spritesheets/interface/
 res://locations/
 res://scripts/item/
 res://sprites/spritesheets/effects/
-res://sprites/
 res://scripts/mechanism/
