@@ -165,3 +165,4 @@ res://sprites/tile_atlas_structure.tres
 res://mechanism/estate_gate.tscn
 res://sprites/spritesheets/props/structure/estate_gate.tres
 res://scripts/character/monster/monster.gd
+res://player/player.tscn

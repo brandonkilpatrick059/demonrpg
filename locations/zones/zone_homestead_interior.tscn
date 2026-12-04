@@ -614,7 +614,6 @@ color = Color(0.6706895, 0.6706895, 0.6706895, 1)
 [node name="wind" type="AudioStreamPlayer" parent="." unique_id=1974339771 groups=["global_music_player"]]
 stream = ExtResource("21_msxrq")
 volume_db = -20.612
-autoplay = true
 bus = &"effects"
 
 [connection signal="body_entered" from="interact_zone_1" to="interact_zone_1" method="_on_body_entered"]

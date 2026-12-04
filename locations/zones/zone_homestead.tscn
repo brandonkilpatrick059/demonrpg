@@ -183,7 +183,7 @@ polygon = PackedVector2Array(0, 0, 24, 0, 24, 24, 72, 24, 96, 24, 96, 0, 120, 0,
 [node name="props" type="Node2D" parent="." unique_id=1693047477]
 
 [node name="homestead" type="Node2D" parent="props" unique_id=252313395]
-modulate = Color(0.5647059, 1, 1, 1)
+modulate = Color(0.4340409, 0.8024579, 0.81916076, 1)
 position = Vector2(-192, -168)
 
 [node name="homestead_house_roof" type="Sprite2D" parent="props/homestead" unique_id=1258505222]
@@ -202,7 +202,7 @@ texture = ExtResource("9_3ydjh")
 offset = Vector2(60, 18)
 
 [node name="chicken_coop" type="Sprite2D" parent="props" unique_id=1335705729]
-modulate = Color(0.5647059, 1, 1, 1)
+modulate = Color(0.4340409, 0.8024579, 0.81916076, 1)
 z_index = 10
 position = Vector2(-24, -192)
 texture = ExtResource("10_h3066")

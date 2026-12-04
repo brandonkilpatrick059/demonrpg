@@ -111,6 +111,7 @@ vertical_alignment = 1
 
 [node name="screen_effect_layer" type="CanvasLayer" parent="." unique_id=309004948]
 process_mode = 3
+visible = false
 script = ExtResource("3_2gs5w")
 
 [node name="screen_effect_320x180" type="ColorRect" parent="screen_effect_layer" unique_id=968331395]
