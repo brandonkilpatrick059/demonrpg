@@ -31,17 +31,8 @@
 [ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="28_yk2pb"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="29_8c551"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_qbdog"]
-size = Vector2(144, 24)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1eqvx"]
 size = Vector2(120, 24)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yk2pb"]
-size = Vector2(48, 24)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8c551"]
-size = Vector2(24, 144)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xah8n"]
 size = Vector2(288, 24)
@@ -51,12 +42,6 @@ size = Vector2(240, 24)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ghynl"]
 size = Vector2(48, 24)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2fctl"]
-size = Vector2(24, 120)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_gf4qp"]
-size = Vector2(24, 48)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_13bgd"]
 size = Vector2(24, 24)
@@ -241,24 +226,9 @@ collision_enabled = false
 [node name="monster_fence" type="StaticBody2D" parent="." unique_id=1716141219]
 collision_layer = 16
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="monster_fence" unique_id=761148890]
-position = Vector2(4584, -2508)
-shape = SubResource("RectangleShape2D_qbdog")
-debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
-
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="monster_fence" unique_id=1443572717]
 position = Vector2(4428, -2700)
 shape = SubResource("RectangleShape2D_1eqvx")
-debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="monster_fence" unique_id=700645289]
-position = Vector2(4248, -2508)
-shape = SubResource("RectangleShape2D_yk2pb")
-debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="monster_fence" unique_id=1843635646]
-position = Vector2(4428, -2376)
-shape = SubResource("RectangleShape2D_8c551")
 debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
 
 [node name="CollisionShape2D6" type="CollisionShape2D" parent="monster_fence" unique_id=2122634591]
@@ -274,16 +244,6 @@ debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="monster_fence" unique_id=1472876533]
 position = Vector2(4272, -2124)
 shape = SubResource("RectangleShape2D_ghynl")
-debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
-
-[node name="CollisionShape2D9" type="CollisionShape2D" parent="monster_fence" unique_id=1843135412]
-position = Vector2(4428, -1932)
-shape = SubResource("RectangleShape2D_2fctl")
-debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
-
-[node name="CollisionShape2D10" type="CollisionShape2D" parent="monster_fence" unique_id=2085358927]
-position = Vector2(4428, -2064)
-shape = SubResource("RectangleShape2D_gf4qp")
 debug_color = Color(0.6357654, 0.5273669, 1.92523e-07, 0.41960785)
 
 [node name="CollisionShape2D11" type="CollisionShape2D" parent="monster_fence" unique_id=1023437110]
@@ -652,7 +612,7 @@ script = ExtResource("15_ghynl")
 
 [node name="ShadeMonster_martyr_solo" parent="." unique_id=791987415 instance=ExtResource("16_2fctl")]
 z_index = 2
-position = Vector2(4320, -2592)
+position = Vector2(4392, -2520)
 encounter = ExtResource("20_24mjc")
 sprite_frames = ExtResource("20_j8nig")
 
@@ -664,19 +624,25 @@ sprite_frames = ExtResource("20_j8nig")
 
 [node name="ShadeMonster_martyr5" parent="." unique_id=1369125826 instance=ExtResource("16_2fctl")]
 z_index = 2
-position = Vector2(4320, -2328)
+position = Vector2(4272, -2424)
 encounter = ExtResource("20_1rfu8")
 sprite_frames = ExtResource("20_j8nig")
 
 [node name="ShadeMonster_martyr7" parent="." unique_id=1974528743 instance=ExtResource("16_2fctl")]
 z_index = 2
-position = Vector2(4512, -2400)
+position = Vector2(4440, -2160)
 encounter = ExtResource("20_1rfu8")
 sprite_frames = ExtResource("20_j8nig")
 
 [node name="ShadeMonster_martyr8" parent="." unique_id=1843554477 instance=ExtResource("16_2fctl")]
 z_index = 2
 position = Vector2(4200, -2016)
+encounter = ExtResource("20_1rfu8")
+sprite_frames = ExtResource("20_j8nig")
+
+[node name="ShadeMonster_martyr9" parent="." unique_id=1584043122 instance=ExtResource("16_2fctl")]
+z_index = 2
+position = Vector2(4320, -1944)
 encounter = ExtResource("20_1rfu8")
 sprite_frames = ExtResource("20_j8nig")
 
