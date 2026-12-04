@@ -71,7 +71,7 @@ func check_charge_player():
 						charge(Vector2(-charge_speed,0))
 
 func make_noise():
-	var noise : int = randi_range(1,19)
+	var noise : int = randi_range(1,13)
 	var path = str(str("res://audio/effects/monster_noise_",noise),".ogg")
 	$AudioStreamPlayer2D.stream = load(path)
 	$AudioStreamPlayer2D.play()

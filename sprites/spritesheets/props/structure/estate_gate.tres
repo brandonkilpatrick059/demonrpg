@@ -1,15 +1,14 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://cawyt04qxs28v"]
 
 [ext_resource type="Texture2D" uid="uid://u5o4c2x3uskj" path="res://sprites/spritesheets/props/structure/estate_gate.png" id="1_6brs0"]
-[ext_resource type="Texture2D" uid="uid://cq0ditax8tyfa" path="res://sprites/spritesheets/props/structure/gate.png" id="1_qpjh7"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3cih5"]
 atlas = ExtResource("1_6brs0")
 region = Rect2(0, 0, 48, 48)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_4cxlp"]
-atlas = ExtResource("1_qpjh7")
-region = Rect2(0, 48, 56, 48)
+[sub_resource type="AtlasTexture" id="AtlasTexture_qpjh7"]
+atlas = ExtResource("1_6brs0")
+region = Rect2(48, 0, 48, 48)
 
 [resource]
 animations = [{
@@ -23,7 +22,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_4cxlp")
+"texture": SubResource("AtlasTexture_qpjh7")
 }],
 "loop": 1,
 "name": &"open",
