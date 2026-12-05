@@ -2,6 +2,8 @@
 
 [ext_resource type="SpriteFrames" uid="uid://b2st80belhu50" path="res://sprites/spritesheets/effects/hole.tres" id="1_66ou8"]
 [ext_resource type="Script" uid="uid://cb8iarv633eae" path="res://mechanism/hole.gd" id="1_wc14t"]
+[ext_resource type="SpriteFrames" uid="uid://c7praiewkx2m3" path="res://sprites/spritesheets/effects/player_fall.tres" id="3_ft6b4"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="4_8nl1j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wc14t"]
 
@@ -9,11 +11,17 @@
 size = Vector2(24, 24)
 
 [node name="hole" type="Area2D" unique_id=878547802]
+collision_mask = 3
 script = ExtResource("1_wc14t")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1020422177]
+[node name="hole_sprite" type="AnimatedSprite2D" parent="." unique_id=1020422177]
 sprite_frames = ExtResource("1_66ou8")
 animation = &"closed"
+offset = Vector2(12, 12)
+
+[node name="player_fall" type="AnimatedSprite2D" parent="." unique_id=1613182929]
+sprite_frames = ExtResource("3_ft6b4")
+animation = &"fall"
 offset = Vector2(12, 12)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=583894485]
@@ -22,10 +30,17 @@ shape = SubResource("RectangleShape2D_wc14t")
 debug_color = Color(0.886025, 0.3325347, 1.92523e-07, 0.41960785)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1455818772]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2067268908]
 position = Vector2(12, 12)
 shape = SubResource("RectangleShape2D_cea73")
 debug_color = Color(0.886025, 0.3325347, 1.92523e-07, 0.41960785)
+
+[node name="Text" type="Node" parent="." unique_id=1141723804]
+script = ExtResource("4_8nl1j")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]The floor crumbles beneath you.[/color]"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

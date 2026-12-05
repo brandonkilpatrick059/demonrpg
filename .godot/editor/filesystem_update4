@@ -89,3 +89,6 @@ res://scripts/item/damned.gd
 res://sprites/spritesheets/effects/hole.tres
 res://mechanism/hole.tscn
 res://mechanism/hole.gd
+res://sprites/spritesheets/effects/player_fall.tres
+res://scripts/character/player/player.gd
+res://scripts/locations/zone_manager.gd

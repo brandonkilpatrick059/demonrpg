@@ -116,6 +116,7 @@ func _physics_process(delta: float) -> void:
 				player_ref.stop()
 			if(timer.is_stopped() and not fading_in):
 				player_ref.fade_in()
+				player_ref.set_body_visible()
 				fading_in = true
 			if(fading_in and not player_ref.fader_is_fading()):
 				player_ref.unfreeze_input()

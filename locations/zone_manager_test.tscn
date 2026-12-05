@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://p1l1ljou3n3l" path="res://locations/gamestate_plug_1.tscn" id="5_5ulbo"]
 [ext_resource type="Shader" uid="uid://diden6j6u8tjh" path="res://shaders/screen_shader.gdshader" id="6_je83m"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_ak4ce"]
-[ext_resource type="PackedScene" uid="uid://t6er31oiqokt" path="res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L1.tscn" id="8_vlo4x"]
+[ext_resource type="PackedScene" uid="uid://cpkl5vpvdd764" path="res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior.tscn" id="8_vlo4x"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vlo4x"]
 light_mode = 1
@@ -78,7 +78,7 @@ states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE"])
 states_map_values = Array[String](["TRUE", "TRUE", "TRUE"])
 
 [node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
-position = Vector2(24, 192)
+position = Vector2(24, 312)
 familiar_team = [NodePath("L2shax"), NodePath("L2shax2")]
 pentacle_charms = 3
 

@@ -315,6 +315,14 @@ func end_battle(end_player_familiars : Array[Familiar]):
 		return_to_overworld()
 		battle_underway = false
 
+func set_body_invisible():
+	$body.visible = false
+	$head.visible = false
+
+func set_body_visible():
+	$body.visible = true
+	$head.visible = true
+
 func check_and_handle_evolutions():
 	var evolving_familiars : Array[Familiar] = get_familiars_ready_to_evolve()
 	if(evolving_familiars.size() > 0):
