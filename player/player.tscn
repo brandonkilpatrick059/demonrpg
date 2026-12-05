@@ -25,9 +25,9 @@ line_spacing = 0.0
 font = ExtResource("8_8t03j")
 font_color = Color(0.0046038027, 0.00050768314, 0.91087765, 1)
 outline_size = 4
-outline_color = Color(0.9448069, 0.56610984, 0.85720104, 1)
+outline_color = Color(0.89427155, 0.41289088, 0.7939852, 1)
 shadow_size = 4
-shadow_color = Color(0, 0, 1, 1)
+shadow_color = Color(1.5883148e-06, 0, 0.550048, 1)
 
 [node name="Player" type="RigidBody2D" unique_id=122139857 groups=["player"]]
 z_index = 2
@@ -134,7 +134,9 @@ position = Vector2(-48, 48)
 report_interface = NodePath("..")
 
 [node name="location_label" type="Label" parent="." unique_id=1493567714]
+visible = false
 z_index = 10
+texture_filter = 1
 material = SubResource("CanvasItemMaterial_ppngs")
 offset_left = -78.0
 offset_top = -56.0

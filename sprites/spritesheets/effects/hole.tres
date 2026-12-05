@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b2st80belhu50"]
+
+[ext_resource type="Texture2D" uid="uid://bh4n8fbsml2r8" path="res://sprites/spritesheets/effects/hole.png" id="1_d5u5y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ctps"]
+atlas = ExtResource("1_d5u5y")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_viym6"]
+atlas = ExtResource("1_d5u5y")
+region = Rect2(24, 0, 24, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ctps")
+}],
+"loop": 1,
+"name": &"closed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_viym6")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}]

@@ -375,6 +375,9 @@ func start_process():
 		elif(opponent_familiars.size() > 1):
 			intro_text = text.get_text("intro_mult")
 		play_messages([intro_text])
+		var battle_visible_excluded_nodes : Array[Node] = get_tree().get_nodes_in_group("battle_visible_exclude")
+		for node in battle_visible_excluded_nodes:
+			node.visible = false
 	if(not awaiting_input):
 		current_phase = BattlePhase.INPUT
 		finished_input_indexes.clear()
@@ -1248,6 +1251,9 @@ func end_process():
 		fade_out()
 	elif(waiting_to_fade and not fader_is_fading()):
 		var victory : bool = not player_is_dead()
+		var battle_visible_excluded_nodes : Array[Node] = get_tree().get_nodes_in_group("battle_visible_exclude")
+		for node in battle_visible_excluded_nodes:
+			node.visible = true
 		if(player_deployed):
 			withdraw_player()
 			update_buff_positions()

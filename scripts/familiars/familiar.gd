@@ -541,6 +541,10 @@ func kill(return_sigil : bool = true):
 	if(return_sigil):
 		Sigil.return_sigil(sigil)
 	dead = true
+	#every killshot shakes the camera
+	var battle_sys_ref : BattleSystemManager = get_tree().get_first_node_in_group("battle_system")
+	if(battle_sys_ref != null):
+		battle_sys_ref.shake_camera_ratio(0.6)
 
 func add_energy(energy : int) -> int:
 	var add_amount = energy

@@ -29,7 +29,7 @@ size = Vector2(24, 24)
 [node name="ZoneGhostTownInteriorsL1" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_n3kin")
 zone_name = "Homestead Interior"
-zone_links = [NodePath("ZoneLink_H1"), NodePath("ZoneLink_H2"), NodePath("ZoneLink_H3"), NodePath("ZoneLink_H5"), NodePath("ZoneLink_H6"), NodePath("ZoneLink_H8"), NodePath("ZoneLink_H9"), NodePath("ZoneLink_H10"), NodePath("ZoneLink_school")]
+zone_links = [NodePath("ZoneLink_H1"), NodePath("ZoneLink_H2"), NodePath("ZoneLink_H3"), NodePath("ZoneLink_H5"), NodePath("ZoneLink_H6"), NodePath("ZoneLink_H8"), NodePath("ZoneLink_H9"), NodePath("ZoneLink_H10"), NodePath("ZoneLink_school"), NodePath("ZoneLink_stables")]
 dark = true
 dark_canvas_mod = NodePath("CanvasModulate")
 
@@ -185,6 +185,25 @@ debug_color = Color(1, 0.836507, 0.421465, 0.713726)
 position = Vector2(0, 120)
 
 [node name="stop_point" type="Node2D" parent="ZoneLink_H9" unique_id=197593805]
+position = Vector2(0, 168)
+
+[node name="ZoneLink_stables" parent="." unique_id=863534863 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("6_koys4")]
+position = Vector2(864, -1824)
+link_zone_scene_path = "res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_stables.tscn"
+link_name = "STABLES"
+teleport_spot = NodePath("load_in")
+stop_point = NodePath("stop_point")
+to_link_name = "EXIT_TUNNELS"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZoneLink_stables" unique_id=579931869]
+position = Vector2(12, 60)
+shape = SubResource("RectangleShape2D_0qpjh")
+debug_color = Color(1, 0.836507, 0.421465, 0.713726)
+
+[node name="load_in" type="Node2D" parent="ZoneLink_stables" unique_id=359684512]
+position = Vector2(0, 120)
+
+[node name="stop_point" type="Node2D" parent="ZoneLink_stables" unique_id=1606016066]
 position = Vector2(0, 168)
 
 [node name="ZoneLink_H10" parent="." unique_id=1949810265 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("6_koys4")]
@@ -360,7 +379,7 @@ sprite_frames = ExtResource("14_koys4")
 
 [node name="ShadeMonster_cur_three" parent="encounters" unique_id=863965217 instance=ExtResource("12_8tcdm")]
 z_index = 2
-position = Vector2(408, -384)
+position = Vector2(432, -1080)
 encounter = ExtResource("15_koys4")
 sprite_frames = ExtResource("14_koys4")
 
@@ -372,7 +391,7 @@ sprite_frames = ExtResource("14_koys4")
 
 [node name="ShadeMonster_cur_four" parent="encounters" unique_id=1686184752 instance=ExtResource("12_8tcdm")]
 z_index = 2
-position = Vector2(432, -1104)
+position = Vector2(840, -1320)
 encounter = ExtResource("16_koys4")
 sprite_frames = ExtResource("14_koys4")
 
@@ -397,6 +416,14 @@ polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
 
 [node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="npc_fence" unique_id=1077934501]
 position = Vector2(192, -744)
+polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="npc_fence" unique_id=1885982731]
+position = Vector2(648, -744)
+polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="npc_fence" unique_id=733110172]
+position = Vector2(672, -1152)
 polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="npc_fence" unique_id=1000540508]

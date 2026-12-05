@@ -1,0 +1,205 @@
+[gd_scene format=4 uid="uid://eh6bmt5nmu14"]
+
+[ext_resource type="Script" uid="uid://v73shmuwmbhw" path="res://scripts/locations/location_zone.gd" id="1_fblpl"]
+[ext_resource type="TileSet" uid="uid://45qv0vaq80jk" path="res://sprites/tile_atlas_interior.tres" id="2_c62ib"]
+[ext_resource type="TileSet" uid="uid://be4tfq16y1gax" path="res://sprites/tile_atlas_effects.tres" id="3_5bjii"]
+[ext_resource type="TileSet" uid="uid://cn8j6o1opxy46" path="res://sprites/tile_atlas_terrain.tres" id="3_x1jf6"]
+[ext_resource type="PackedScene" uid="uid://c5e1w7vfebiaw" path="res://locations/zone_link.tscn" id="4_o38fb"]
+[ext_resource type="AudioStream" uid="uid://de3omlrdbp7l2" path="res://audio/effects/wind_loop.ogg" id="5_18fty"]
+[ext_resource type="Script" uid="uid://cplgclpqe7oqt" path="res://scripts/utility/visible_on_ready.gd" id="6_f44k7"]
+[ext_resource type="Script" uid="uid://vwa6870wpx2h" path="res://scripts/utility/interactable_script_area.gd" id="8_gj3r4"]
+[ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="9_jfkll"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="10_ixaad"]
+[ext_resource type="TileSet" uid="uid://oaaawdggdxv5" path="res://sprites/tile_atlas_foliage.tres" id="11_6msa2"]
+[ext_resource type="Texture2D" uid="uid://c0tdndx1fpj2s" path="res://sprites/props/effects/stables_heart.png" id="12_cmsjo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(46, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2wre"]
+size = Vector2(24, 24)
+
+[node name="ZoneCliffsHouseInterior1" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
+script = ExtResource("1_fblpl")
+zone_name = "Homestead Interior"
+zone_links = [NodePath("ZoneLink"), NodePath("ZoneLink2")]
+dark = true
+dark_canvas_mod = NodePath("CanvasModulate")
+
+[node name="TileMapLayer_wall" type="TileMapLayer" parent="." unique_id=1591578392]
+modulate = Color(0.3788215, 0.3591835, 0.34278297, 1)
+z_index = -1
+tile_set = ExtResource("2_c62ib")
+
+[node name="TileMapLayer_furniture" type="TileMapLayer" parent="." unique_id=817401735]
+modulate = Color(0.61806, 0.59782547, 0.5776148, 1)
+tile_map_data = PackedByteArray("AAD//wQAAAAAAAEAAAAAAAQAAAAAAAEAAAADAAQAAAAAAAEAAAAFAAQAAAAAAAEAAAAGAAQAAAAAAAEAAAAIAAQAAAAAAAEAAAAJAAQAAAAAAAEAAAAJAAMAAAAAAAAAAAAIAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAADAAMAAAAAAAAAAAAAAAMAAAAAAAAAAAD//wMAAAAAAAAAAAACAAQAAAAAAAEAAAACAAMAAAAAAAAAAAABAAcAAAAAAAEAAAABAAYAAAAAAAAAAAAEAAYAAAAAAAAAAAAEAAcAAAAAAAEAAAAHAAYAAAAAAAAAAAAHAAcAAAAAAAEAAAAKAAYAAAAAAAAAAAAKAAcAAAAAAAEAAAD+/wYAAAAAAAAAAAD+/wcAAAAAAAEAAAD7/wYAAAAAAAAAAAD7/wcAAAAAAAEAAAD8/wMAAAAAAAAAAAD8/wQAAAAAAAEAAAD9/wMAAAAAAAAAAAD9/wQAAAAAAAEAAAAGAAsAAAAAAAAAAAAGAAwAAAAAAAEAAAAHAAsAAAAAAAAAAAAHAAwAAAAAAAEAAAAJAAsAAAAAAAAAAAAJAAwAAAAAAAEAAAAKAAsAAAAAAAAAAAAKAAwAAAAAAAEAAAA=")
+tile_set = ExtResource("2_c62ib")
+
+[node name="TileMapLayer_floor" type="TileMapLayer" parent="." unique_id=1933344317]
+modulate = Color(0.44452596, 0.32254463, 0.22588217, 1)
+z_index = -1
+tile_set = ExtResource("2_c62ib")
+
+[node name="TileMapLayer_brown" type="TileMapLayer" parent="." unique_id=1265215159]
+modulate = Color(0.80513483, 0.6486396, 0.5226564, 1)
+z_index = -1
+tile_map_data = PackedByteArray("AAAAAAsAAQABAAAAAAAAAAwAAQABAAAAAAD//wsAAQABAAAAAAABAAsAAQABAAAAAAABAAoAAQABAAAAAAAAAAoAAQABAAAAAAD//woAAQABAAAAAAD//wkAAQABAAAAAAAAAAkAAQABAAAAAAABAAkAAQABAAAAAAABAAgAAQABAAAAAAAAAAgAAQABAAAAAAD//wgAAQABAAAAAAABAAcAAQABAAAAAAAAAAcAAQAEAAIAAAD//wcAAQADAAIAAAABAAYAAQABAAAAAAAAAAUAAQAEAAEAAAAAAAYAAQAAAAAAAAD//wYAAQAAAAAAAAD//wUAAQADAAEAAAACAAUAAQADAAEAAAACAAYAAQAAAAAAAAACAAcAAQADAAIAAAACAAgAAQABAAAAAAACAAkAAQABAAAAAAACAAoAAQABAAAAAAACAAsAAQABAAAAAAADAAsAAQABAAAAAAADAAoAAQABAAAAAAADAAkAAQABAAAAAAADAAgAAQABAAAAAAADAAcAAQAEAAIAAAADAAYAAQAAAAAAAAADAAUAAQAEAAEAAAAEAAYAAQABAAAAAAAEAAcAAQABAAAAAAAEAAgAAQABAAAAAAAEAAkAAQABAAAAAAAEAAoAAQABAAAAAAAEAAsAAQABAAAAAAAFAAkAAQABAAAAAAAFAAgAAQABAAAAAAAFAAcAAQADAAIAAAAFAAYAAQAAAAAAAAAFAAUAAQADAAEAAAAGAAUAAQAEAAEAAAAGAAYAAQAAAAAAAAAGAAcAAQAEAAIAAAAGAAgAAQABAAAAAAAGAAkAAQABAAAAAAAGAAsAAQABAAAAAAAHAAkAAQABAAAAAAAHAAgAAQABAAAAAAAHAAcAAQABAAAAAAAHAAYAAQABAAAAAAAIAAYAAQAAAAAAAAAIAAcAAQADAAIAAAAIAAgAAQABAAAAAAAIAAkAAQABAAAAAAAIAAoAAQABAAAAAAAIAAUAAQADAAEAAAAJAAUAAQAEAAEAAAAJAAYAAQAAAAAAAAAJAAcAAQAEAAIAAAAJAAgAAQABAAAAAAAJAAkAAQABAAAAAAAKAAsAAQABAAAAAAAKAAkAAQABAAAAAAAKAAgAAQABAAAAAAAKAAcAAQABAAAAAAAKAAYAAQABAAAAAAAKAAwAAQABAAAAAAAGAAwAAQABAAAAAAAGAA0AAQABAAAAAAAKAA0AAQABAAAAAAAHAA4AAQABAAAAAAAGAA4AAQABAAAAAAAGAA8AAQABAAAAAAAHAA8AAQABAAAAAAAKABEAAQABAAAAAAAHABAAAQABAAAAAAAGABAAAQABAAAAAAAGABEAAQABAAAAAAAHABEAAQABAAAAAAAIABEAAQABAAAAAAAJABEAAQABAAAAAAD+/wgAAQABAAAAAAD+/wkAAQABAAAAAAD+/woAAQABAAAAAAD+/wsAAQABAAAAAAD9/wsAAQABAAAAAAD8/wsAAQABAAAAAAD8/woAAQABAAAAAAD9/woAAQABAAAAAAD9/wkAAQABAAAAAAD9/wgAAQABAAAAAAD8/wgAAQABAAAAAAD8/wkAAQABAAAAAAD7/wgAAQABAAAAAAD7/wkAAQABAAAAAAD7/woAAQABAAAAAAD7/wsAAQABAAAAAAD9/wcAAQAEAAIAAAD9/wYAAQAAAAAAAAD9/wUAAQAEAAEAAAD8/wUAAQADAAEAAAD8/wYAAQAAAAAAAAD8/wcAAQADAAIAAAAJAAsAAQABAAAAAAAIAAsAAQABAAAAAAAHAAsAAQABAAAAAAAHAAwAAQABAAAAAAAIAAwAAQABAAAAAAAJAAwAAQABAAAAAAAJAA0AAQABAAAAAAAIAA0AAQABAAAAAAAHAA0AAQABAAAAAAAJAA4AAQACAAYAAAAJAA8AAQACAAYAAAAIAA4AAQABAAYAAAAKAA4AAQABAAYAAAA=")
+tile_set = ExtResource("3_x1jf6")
+
+[node name="TileMapLayer_green" type="TileMapLayer" parent="." unique_id=2113463254]
+modulate = Color(0.45882353, 0.64705884, 0.52156866, 1)
+z_index = -1
+tile_map_data = PackedByteArray("AAAFAAkAAQACAAMAABAEAAkAAQADAAMAAAADAAkAAQADAAMAAAACAAkAAQADAAMAAAABAAkAAQACAAMAAAABAAoAAQACAAQAAAABAAsAAQACAAQAAAAEAAsAAQADAAQAAAADAAsAAQADAAQAAAACAAsAAQADAAQAAAACAAoAAQADAAQAAAADAAoAAQADAAQAAAAEAAoAAQADAAQAAAD9/wsAAQACAAQAABD9/woAAQACAAQAABD9/wkAAQACAAMAABD8/wkAAQADAAMAAAD7/wkAAQADAAMAAAD8/woAAQADAAQAAAD8/wsAAQADAAQAAAD7/wsAAQADAAQAAAD7/woAAQADAAQAAAAKABEAAQADAAMAAAAJABEAAQADAAMAAAAIABEAAQADAAMAAAAHABEAAQAEAAQAADAHABAAAQACAAQAABAHAA8AAQACAAQAABAHAA4AAQACAAQAABAHAA0AAQACAAMAABAGAA0AAQACAAMAAAAGAA4AAQACAAQAAAAGAA8AAQACAAQAAAAGABAAAQACAAQAAAAGABEAAQACAAQAAAA=")
+tile_set = ExtResource("3_x1jf6")
+
+[node name="TileMapLayer_black" type="TileMapLayer" parent="." unique_id=1544376239]
+modulate = Color(0, 0, 0, 1)
+z_index = 6
+tile_map_data = PackedByteArray("AAAJAA8AAQADAAMAAAAIAA8AAQACAAAAAAAIABAAAQACAAAAAAAJABAAAQACAAAAAAAKABAAAQACAAAAAAAKAA8AAQACAAAAAAA=")
+tile_set = ExtResource("3_x1jf6")
+
+[node name="TileMapLayer_effect" type="TileMapLayer" parent="." unique_id=1312739034]
+modulate = Color(0.24840015, 0.24840018, 0.24840015, 0.25882354)
+z_index = -1
+tile_map_data = PackedByteArray("AAAIAA4AAAAEAAAAAAAKAA4AAAAAAAIAABD8/wUAAAAAAAEAAAD//wUAAAAAAAEAAAACAAUAAAAAAAEAAAAFAAUAAAAAAAEAAAAIAAUAAAAAAAEAAAD7/wgAAAAAAAEAAAD9/wUAAAAAAAEAABAAAAUAAAAAAAEAABADAAUAAAAAAAEAABAGAAUAAAAAAAEAABAJAAUAAAAAAAEAABAKAAgAAAAAAAEAABAKAAkAAAAAAAEAAHD7/wsAAAAAAAEAACD7/woAAAAAAAIAAAD7/wkAAAAAAAIAAAAKAA0AAAAAAAEAAFAJAA0AAAAAAAIAAEAHAA0AAAAAAAIAAEAGAA0AAAAAAAEAAAAGAA4AAAAAAAIAAAAGAA8AAAAAAAIAAAAGABAAAAAAAAIAAAAGABEAAAAAAAEAAGAHABEAAAAAAAIAAGAIABEAAAAAAAIAAGAJABEAAAAAAAIAAGAKABEAAAAAAAEAADAKABAAAAAAAAIAABAKAA8AAAAAAAIAABAJAAYAAAAAAAIAABAJAAcAAAAAAAIAABAIAAYAAAAAAAIAAAAIAAcAAAAAAAIAAAAFAAYAAAAAAAIAAAAFAAcAAAAAAAIAAAACAAYAAAAAAAIAAAACAAcAAAAAAAIAAAD//wYAAAAAAAIAAAD//wcAAAAAAAIAAAD8/wYAAAAAAAIAAAD8/wcAAAAAAAIAAAD9/wYAAAAAAAIAABD9/wcAAAAAAAIAABAAAAYAAAAAAAIAABAAAAcAAAAAAAIAABADAAYAAAAAAAIAABADAAcAAAAAAAIAABAGAAYAAAAAAAIAABAGAAcAAAAAAAIAABD+/wgAAAAAAAIAAEABAAgAAAAAAAIAAEAEAAgAAAAAAAIAAEAHAAgAAAAAAAIAAED8/wsAAAAAAAIAAHD9/wsAAAAAAAIAAHD+/wsAAAAAAAIAAHD//wsAAAAAAAIAAHABAAsAAAAAAAIAAHACAAsAAAAAAAIAAHADAAsAAAAAAAIAAHAEAAsAAAAAAAEAADAEAAoAAAAAAAIAABAFAAkAAAAAAAIAAHAGAAkAAAAAAAIAAHAHAAkAAAAAAAIAAHAJAAkAAAAAAAIAAHA=")
+tile_set = ExtResource("3_5bjii")
+
+[node name="ZoneLink" parent="." unique_id=1869762347 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("4_o38fb")]
+position = Vector2(0, 24)
+link_zone_scene_path = "res://locations/zones/ghost_town/zone_ghost_town.tscn"
+link_name = "EXIT_ESTATE"
+teleport_spot = NodePath("load_in")
+stop_point = NodePath("stop_point")
+to_link_name = "STABLES"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZoneLink" unique_id=833735083]
+position = Vector2(12, 300)
+shape = SubResource("RectangleShape2D_0qpjh")
+debug_color = Color(1, 0.836507, 0.421465, 0.713726)
+
+[node name="load_in" type="Node2D" parent="ZoneLink" unique_id=1416006420]
+position = Vector2(0, 264)
+
+[node name="stop_point" type="Node2D" parent="ZoneLink" unique_id=88330025]
+position = Vector2(0, 240)
+
+[node name="ZoneLink2" parent="." unique_id=514851389 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("4_o38fb")]
+position = Vector2(216, 72)
+link_zone_scene_path = "res://locations/zones/ghost_town/interiors/ghost_town_interiors_L0.tscn"
+link_name = "EXIT_TUNNELS"
+teleport_spot = NodePath("load_in")
+stop_point = NodePath("stop_point")
+to_link_name = "STABLES"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZoneLink2" unique_id=1392662916]
+position = Vector2(12, 300)
+shape = SubResource("RectangleShape2D_0qpjh")
+debug_color = Color(1, 0.836507, 0.421465, 0.713726)
+
+[node name="load_in" type="Node2D" parent="ZoneLink2" unique_id=1859440894]
+position = Vector2(0, 264)
+
+[node name="stop_point" type="Node2D" parent="ZoneLink2" unique_id=944383198]
+position = Vector2(0, 240)
+
+[node name="walls" type="StaticBody2D" parent="." unique_id=567641062]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="walls" unique_id=1656537552]
+polygon = PackedVector2Array(-24, 120, 24, 120, 24, 192, 48, 192, 48, 120, 96, 120, 96, 192, 120, 192, 120, 120, 168, 120, 168, 192, 192, 192, 192, 120, 240, 120, 240, 192, 264, 192, 264, 240, 216, 240, 216, 312, 264, 312, 264, 336, 240, 336, 240, 408, 216, 408, 216, 360, 216, 336, 192, 336, 192, 264, 192, 240, 120, 240, 120, 288, 24, 288, 24, 408, 0, 408, 0, 432, 36, 432, 108, 444, 264, 432, 348, 432, 372, 324, 360, 84, 264, 36, -120, 36, -192, 240, -192, 288, -192, 384, 0, 432, 0, 408, 0, 384, 0, 288, -72, 288, -72, 240, -120, 240, -120, 192, -96, 192, -96, 120, -48, 120, -48, 192, -24, 192)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="walls" unique_id=1147536296]
+position = Vector2(73, 240)
+shape = SubResource("RectangleShape2D_cea73")
+
+[node name="wind" type="AudioStreamPlayer" parent="." unique_id=1556662474 groups=["global_music_player"]]
+stream = ExtResource("5_18fty")
+volume_db = -36.0
+autoplay = true
+bus = &"effects"
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2129903169 groups=["global_modulate"]]
+visible = false
+z_index = 50
+color = Color(0, 0, 0, 1)
+script = ExtResource("6_f44k7")
+
+[node name="interactable_area_pit" type="StaticBody2D" parent="." unique_id=115396377 node_paths=PackedStringArray("scripts")]
+position = Vector2(-216, 168)
+script = ExtResource("8_gj3r4")
+scripts = [NodePath("play_texts")]
+
+[node name="play_texts" type="Node" parent="interactable_area_pit" unique_id=1797406720 node_paths=PackedStringArray("texts")]
+script = ExtResource("9_jfkll")
+texts = [NodePath("text")]
+
+[node name="text" type="Node" parent="interactable_area_pit/play_texts" unique_id=1619426094]
+script = ExtResource("10_ixaad")
+language_map = Array[String](["english"])
+text = Array[String](["(There are dark, gaping holes in the floorboards)"])
+
+[node name="interactable_area_windows" type="StaticBody2D" parent="." unique_id=649358754 node_paths=PackedStringArray("scripts")]
+position = Vector2(-216, 168)
+script = ExtResource("8_gj3r4")
+scripts = [NodePath("play_texts")]
+
+[node name="play_texts" type="Node" parent="interactable_area_windows" unique_id=382503537 node_paths=PackedStringArray("texts")]
+script = ExtResource("9_jfkll")
+texts = [NodePath("text2"), NodePath("text")]
+
+[node name="text2" type="Node" parent="interactable_area_windows/play_texts" unique_id=1515452552]
+script = ExtResource("10_ixaad")
+language_map = Array[String](["english"])
+text = Array[String](["(I only see my reflection when I lift the lantern up to the window)"])
+
+[node name="text" type="Node" parent="interactable_area_windows/play_texts" unique_id=571694931]
+script = ExtResource("10_ixaad")
+language_map = Array[String](["english"])
+text = Array[String](["(...For a moment, I thought I saw my [color=red]Older Sister[/color] in the reflection)"])
+
+[node name="interactable_area_windows2" type="StaticBody2D" parent="." unique_id=1146664088 node_paths=PackedStringArray("scripts")]
+position = Vector2(-216, 168)
+script = ExtResource("8_gj3r4")
+scripts = [NodePath("play_texts")]
+
+[node name="play_texts" type="Node" parent="interactable_area_windows2" unique_id=1380331144 node_paths=PackedStringArray("texts")]
+script = ExtResource("9_jfkll")
+texts = [NodePath("text")]
+
+[node name="text" type="Node" parent="interactable_area_windows2/play_texts" unique_id=1342680702]
+script = ExtResource("10_ixaad")
+language_map = Array[String](["english"])
+text = Array[String](["(I only see my reflection when I lift the lantern up to the window)"])
+
+[node name="interactable_area_heart" type="StaticBody2D" parent="." unique_id=1820510487 node_paths=PackedStringArray("scripts")]
+position = Vector2(72, 96)
+script = ExtResource("8_gj3r4")
+scripts = [NodePath("play_texts")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interactable_area_heart" unique_id=955643424]
+position = Vector2(156, 12)
+shape = SubResource("RectangleShape2D_p2wre")
+debug_color = Color(1, 1, 0, 0.41960785)
+
+[node name="play_texts" type="Node" parent="interactable_area_heart" unique_id=225762796 node_paths=PackedStringArray("texts")]
+script = ExtResource("9_jfkll")
+texts = [NodePath("text")]
+
+[node name="text" type="Node" parent="interactable_area_heart/play_texts" unique_id=950066920]
+script = ExtResource("10_ixaad")
+language_map = Array[String](["english"])
+text = Array[String](["(It's scratched into the wall)"])
+
+[node name="TileMapLayer_trees" type="TileMapLayer" parent="." unique_id=1560070205]
+modulate = Color(0.30588236, 0.5254902, 0.69803923, 1)
+z_index = 7
+tile_map_data = PackedByteArray("AAD7/wkAAAALAAMAAAD7/woAAAALAAQAAAD7/wsAAAALAAUAAAD8/wkAAAASAAMAAAD8/woAAAASAAQAAAD8/wsAAAASAAUAAAACAAgAAAALAAMAAAACAAkAAAALAAQAAAACAAoAAAALAAUAAAADAAgAAAASAAMAAAADAAkAAAASAAQAAAADAAoAAAASAAUAAAAGAA8AAAALAAMAAAAGABAAAAALAAQAAAAGABEAAAALAAUAAAAHAA8AAAASAAMAAAAHABAAAAASAAQAAAAHABEAAAASAAUAAAAJAA8AAAALAAMAAAAJABAAAAALAAQAAAAJABEAAAALAAUAAAAKAA8AAAASAAMAAAAKABAAAAASAAQAAAAKABEAAAASAAUAAAAGAAwAAAALAAMAAAAGAA0AAAALAAQAAAAGAA4AAAALAAUAAAAHAAwAAAASAAMAAAAHAA0AAAASAAQAAAAHAA4AAAASAAUAAAA=")
+tile_set = ExtResource("11_6msa2")
+collision_enabled = false
+
+[node name="heart" type="Sprite2D" parent="." unique_id=1947510954]
+position = Vector2(228, 108)
+texture = ExtResource("12_cmsjo")

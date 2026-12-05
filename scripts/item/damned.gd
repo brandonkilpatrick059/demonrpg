@@ -4,10 +4,13 @@ extends StaticBody2D
 var interacted : bool = false
 var showed_options : bool = false
 @export var familiar_path : String = ""
+@export var random_wait_to_play_sound : bool = false
+@export var volume_db : float = 0.0
 
 var action_menu : GenericActionMenu
 
 var interact_timer := Timer.new()
+var sound_timer := Timer.new()
 
 func _ready() -> void:
 	var gamestate : GlobalGamestate = get_tree().get_first_node_in_group("gamestate")
@@ -15,6 +18,11 @@ func _ready() -> void:
 		queue_free()
 	interact_timer.one_shot = true
 	add_child(interact_timer)
+	sound_timer.one_shot = true
+	add_child(sound_timer)
+	if(random_wait_to_play_sound):
+		sound_timer.start(randf_range(0.5,3.0))
+	$AudioStreamPlayer2D.volume_db = volume_db
 
 func gather() -> void:
 	var gamestate : GlobalGamestate = get_tree().get_first_node_in_group("gamestate")
@@ -31,6 +39,8 @@ func gather() -> void:
 	queue_free()
 
 func _physics_process(delta: float) -> void:
+	if(sound_timer.is_stopped() and not $AudioStreamPlayer2D.playing):
+		$AudioStreamPlayer2D.play()
 	if(interacted):
 		var player_ref : Player = get_tree().get_first_node_in_group("player")
 		if(not player_ref.input_is_frozen() and not showed_options):
