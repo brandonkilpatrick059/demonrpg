@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://djw05xya3j8mi"]
+
+[ext_resource type="Script" uid="uid://c81wetankxf32" path="res://scripts/locations/zone_manager.gd" id="1_5ulbo"]
+[ext_resource type="Script" uid="uid://dlwaagmlxkwrm" path="res://scripts/utility/choose_screen_effect.gd" id="3_2gs5w"]
+[ext_resource type="PackedScene" uid="uid://bfr1438c6fbr0" path="res://player/player.tscn" id="3_r2q7f"]
+[ext_resource type="PackedScene" uid="uid://73r7ol0x5qyq" path="res://familiars/base/L2_shax.tscn" id="4_vlo4x"]
+[ext_resource type="PackedScene" uid="uid://p1l1ljou3n3l" path="res://locations/gamestate_plug_1.tscn" id="5_5ulbo"]
+[ext_resource type="Shader" uid="uid://diden6j6u8tjh" path="res://shaders/screen_shader.gdshader" id="6_je83m"]
+[ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_ak4ce"]
+[ext_resource type="PackedScene" uid="uid://brxnfsumjbra8" path="res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L4.tscn" id="8_vlo4x"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vlo4x"]
+light_mode = 1
+
+[sub_resource type="LabelSettings" id="LabelSettings_pag8u"]
+font = ExtResource("7_ak4ce")
+font_size = 8
+font_color = Color(1, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vlo4x"]
+shader = ExtResource("6_je83m")
+shader_parameter/resolution = Vector2(320, 180)
+shader_parameter/scan_line_amount = 0.50000002375
+shader_parameter/warp_amount = 0.010000000475
+shader_parameter/noise_amount = 0.02000000095
+shader_parameter/interference_amount = 0.2050000097375
+shader_parameter/grille_amount = 0.0
+shader_parameter/grille_size = 1.0
+shader_parameter/vignette_amount = 0.3590000170525
+shader_parameter/vignette_intensity = 0.36800001748
+shader_parameter/aberation_amount = 0.25200001197
+shader_parameter/roll_line_amount = 0.0
+shader_parameter/roll_speed = -8.0
+shader_parameter/scan_line_strength = -7.99999981
+shader_parameter/pixel_strength = -4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pag8u"]
+shader = ExtResource("6_je83m")
+shader_parameter/resolution = Vector2(300, 180)
+shader_parameter/scan_line_amount = 0.50000002375
+shader_parameter/warp_amount = 0.010000000475
+shader_parameter/noise_amount = 0.02000000095
+shader_parameter/interference_amount = 0.2050000097375
+shader_parameter/grille_amount = 0.0
+shader_parameter/grille_size = 1.0
+shader_parameter/vignette_amount = 0.3590000170525
+shader_parameter/vignette_intensity = 0.36800001748
+shader_parameter/aberation_amount = 0.25200001197
+shader_parameter/roll_line_amount = 0.0
+shader_parameter/roll_speed = -8.0
+shader_parameter/scan_line_strength = -7.99999981
+shader_parameter/pixel_strength = -4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nn1l1"]
+shader = ExtResource("6_je83m")
+shader_parameter/resolution = Vector2(316, 160)
+shader_parameter/scan_line_amount = 0.50000002375
+shader_parameter/warp_amount = 0.010000000475
+shader_parameter/noise_amount = 0.02000000095
+shader_parameter/interference_amount = 0.2050000097375
+shader_parameter/grille_amount = 0.0
+shader_parameter/grille_size = 1.0
+shader_parameter/vignette_amount = 0.3590000170525
+shader_parameter/vignette_intensity = 0.36800001748
+shader_parameter/aberation_amount = 0.25200001197
+shader_parameter/roll_line_amount = 0.0
+shader_parameter/roll_speed = -8.0
+shader_parameter/scan_line_strength = -7.99999981
+shader_parameter/pixel_strength = -4.0
+
+[node name="zone_manager" type="Node2D" unique_id=576886889 node_paths=PackedStringArray("current_zone")]
+y_sort_enabled = true
+script = ExtResource("1_5ulbo")
+current_zone = NodePath("ZoneCliffsHouseInteriorL4")
+
+[node name="gamestate" parent="." unique_id=1216957 instance=ExtResource("5_5ulbo")]
+states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE"])
+states_map_values = Array[String](["TRUE", "TRUE", "TRUE"])
+
+[node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
+position = Vector2(144, 48)
+familiar_team = [NodePath("L2shax"), NodePath("L2shax2")]
+pentacle_charms = 3
+
+[node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1878750654 groups=["camera"]]
+process_mode = 3
+offset = Vector2(12, -12)
+process_callback = 0
+
+[node name="L2shax" parent="Player" unique_id=749472024 instance=ExtResource("4_vlo4x")]
+visible = false
+max_hp = 60
+current_hp = 40
+attack = 14
+
+[node name="L2shax2" parent="Player" unique_id=1709509810 instance=ExtResource("4_vlo4x")]
+visible = false
+max_hp = 50
+current_hp = 50
+attack = 14
+
+[node name="loading" type="Node2D" parent="." unique_id=47417405]
+visible = false
+z_index = 51
+
+[node name="Polygon2D" type="Polygon2D" parent="loading" unique_id=1249015615]
+material = SubResource("CanvasItemMaterial_vlo4x")
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-192, -192, 192, -192, 192, 180, -192, 180)
+
+[node name="loading" type="Label" parent="loading" unique_id=1846944785]
+offset_left = -29.0
+offset_top = -11.0
+offset_right = 33.0
+offset_bottom = 12.0
+text = "LOADING"
+label_settings = SubResource("LabelSettings_pag8u")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="screen_effect_layer" type="CanvasLayer" parent="." unique_id=309004948]
+process_mode = 3
+visible = false
+script = ExtResource("3_2gs5w")
+
+[node name="screen_effect_320x180" type="ColorRect" parent="screen_effect_layer" unique_id=968331395]
+z_index = 50
+material = SubResource("ShaderMaterial_vlo4x")
+custom_minimum_size = Vector2(3840, 2160)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1760.0
+offset_top = -990.0
+offset_right = 2080.0
+offset_bottom = 1170.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="screen_effect_300x180" type="ColorRect" parent="screen_effect_layer" unique_id=834201046]
+visible = false
+z_index = 50
+material = SubResource("ShaderMaterial_pag8u")
+custom_minimum_size = Vector2(3840, 2160)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1760.0
+offset_top = -990.0
+offset_right = 2080.0
+offset_bottom = 1170.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="screen_effect_316x160" type="ColorRect" parent="screen_effect_layer" unique_id=1794083642]
+visible = false
+z_index = 50
+material = SubResource("ShaderMaterial_nn1l1")
+custom_minimum_size = Vector2(3840, 2160)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1760.0
+offset_top = -990.0
+offset_right = 2080.0
+offset_bottom = 1170.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ZoneCliffsHouseInteriorL4" parent="." unique_id=797840269 node_paths=PackedStringArray("zone_links") instance=ExtResource("8_vlo4x")]
+position = Vector2(384, -24)
+zone_links = [NodePath("ZoneLink_balcony_2"), NodePath("ZoneLink_balcony_1"), NodePath("ZoneLink_L3"), null]

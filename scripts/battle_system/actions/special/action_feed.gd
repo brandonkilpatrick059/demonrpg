@@ -49,10 +49,11 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 func determine_feed_success(actor : Familiar, target : Familiar):
 	if(not target.is_incorporeal()):
 		success_message = get_comment_message(actor,target)
-		if(target.is_dead()):
-			feed_succeeded = true
-		elif(target.is_in_group("player_familiar")):
+		
+		if(target.is_in_group("player_familiar")):
 			feed_succeeded = false
+		elif(target.is_dead()):
+			feed_succeeded = true
 		else:
 			var actor_roll_total : int = 0
 			actor_roll_total = actor_roll_total + actor.get_current_hp()

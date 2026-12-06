@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dgqwt6wvryvk2"]
+
+[ext_resource type="Script" uid="uid://7d50baysrqr7" path="res://scripts/character/monster/wandering_monster.gd" id="1_tbijv"]
+[ext_resource type="SpriteFrames" uid="uid://gtg01oeuhmbp" path="res://sprites/spritesheets/monsters/wandering_monster.tres" id="2_tbijv"]
+[ext_resource type="AudioStream" uid="uid://da17eh0trmqw8" path="res://audio/effects/wandering_demon.ogg" id="3_tbijv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(48, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3wst"]
+size = Vector2(24, 24)
+
+[node name="WanderingMonster" type="Area2D" unique_id=331820355 groups=["wandering_monster"]]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_tbijv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=485845641]
+sprite_frames = ExtResource("2_tbijv")
+animation = &"left"
+frame_progress = 0.5401025
+offset = Vector2(12, -16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1530527018]
+position = Vector2(12, -12)
+shape = SubResource("RectangleShape2D_cea73")
+
+[node name="Timer" type="Timer" parent="." unique_id=11880956]
+one_shot = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2018279799]
+stream = ExtResource("3_tbijv")
+autoplay = true
+max_distance = 256.0
+attenuation = 2.14355
+bus = &"effects"
+
+[node name="wander_point_collider" type="Area2D" parent="." unique_id=449831863]
+collision_layer = 32
+collision_mask = 32
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="wander_point_collider" unique_id=203198204]
+position = Vector2(12, -12)
+shape = SubResource("RectangleShape2D_n3wst")
+debug_color = Color(0.72832674, 0.47490746, 0, 0.41960785)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,3 +1,5 @@
+res://sprites/spritesheets/monsters/
+res://scripts/character/monster/
 res://sprites/spritesheets/effects/
 res://mechanism/
 res://shaders/
@@ -30,9 +32,7 @@ C:/dev/demon_rpg_web_test_4/
 C:/dev/demon_rpg_web_test_3/
 C:/dev/demon_rpg_web_test_2/
 C:/dev/demon_rpg_web_test_1/
-res://sprites/spritesheets/monsters/
 res://scripts/character/player/
 res://
 res://scripts/menu/
 res://sprites/spritesheets/interface/
-res://locations/

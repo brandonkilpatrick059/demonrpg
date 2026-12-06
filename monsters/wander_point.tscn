@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://jpi0mka3uwx7"]
+
+[ext_resource type="Texture2D" uid="uid://fbyxnhv5ufdn" path="res://sprites/interface/arrow_vertical.png" id="1_0ep0o"]
+[ext_resource type="Script" uid="uid://c8uhdklteb7um" path="res://scripts/character/monster/wander_point.gd" id="1_rug0k"]
+[ext_resource type="Script" uid="uid://brgs1kvfm7ojc" path="res://scripts/utility/invisible_on_ready.gd" id="2_3b0c3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(24, 24)
+
+[node name="WanderPoint" type="Area2D" unique_id=1195967833]
+collision_layer = 0
+collision_mask = 32
+script = ExtResource("1_rug0k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1961159528]
+position = Vector2(12, 12)
+shape = SubResource("RectangleShape2D_cea73")
+
+[node name="arrow_up" type="Sprite2D" parent="." unique_id=308987437]
+visible = false
+position = Vector2(12, -12)
+texture = ExtResource("1_0ep0o")
+script = ExtResource("2_3b0c3")
+
+[node name="arrow_down" type="Sprite2D" parent="." unique_id=196680531]
+visible = false
+position = Vector2(12, 36)
+scale = Vector2(1, -1)
+texture = ExtResource("1_0ep0o")
+script = ExtResource("2_3b0c3")
+
+[node name="arrow_right" type="Sprite2D" parent="." unique_id=543451370]
+visible = false
+position = Vector2(36, 12)
+rotation = 1.5707964
+texture = ExtResource("1_0ep0o")
+script = ExtResource("2_3b0c3")
+
+[node name="arrow_left" type="Sprite2D" parent="." unique_id=628005629]
+visible = false
+position = Vector2(-13, 12)
+rotation = 4.712389
+texture = ExtResource("1_0ep0o")
+script = ExtResource("2_3b0c3")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
