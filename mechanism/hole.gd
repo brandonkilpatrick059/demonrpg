@@ -43,6 +43,7 @@ func _physics_process(delta: float) -> void:
 		wait_timer.start(1.0)
 	elif(ready_to_fall && not player_ref.input_is_frozen()):
 		player_ref.freeze_input()
+		player_ref.play_sound(load("res://audio/effects/fall.ogg"))
 		ready_to_fall = false
 		$player_fall.play("fall")
 		$hole_sprite.play("open")

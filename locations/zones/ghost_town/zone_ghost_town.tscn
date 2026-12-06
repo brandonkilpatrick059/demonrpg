@@ -89,7 +89,7 @@ size = Vector2(48, 24)
 [node name="zone_ghost_town" type="Node2D" unique_id=1169712370 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_db5q3")
 zone_name = "Country Road"
-zone_links = [NodePath("ZoneLinkCountryRoad"), NodePath("ZoneLinkHouse1"), NodePath("ZoneLinkHouse2"), NodePath("ZoneLinkHouse3"), NodePath("ZoneLinkHouse4"), NodePath("ZoneLinkHouse5"), NodePath("ZoneLinkHouse6"), NodePath("ZoneLinkHouse7"), NodePath("ZoneLinkHouse8"), NodePath("ZoneLinkHouse9"), NodePath("ZoneLinkHouse10"), NodePath("ZoneLinkSchool"), NodePath("ZoneLinkStore"), NodePath("ZoneLinkChurch"), NodePath("ZoneLinkStables"), NodePath("ZoneLinkManor")]
+zone_links = [NodePath("ZoneLinkCountryRoad"), NodePath("ZoneLinkHouse1"), NodePath("ZoneLinkHouse2"), NodePath("ZoneLinkHouse3"), NodePath("ZoneLinkHouse4"), NodePath("ZoneLinkHouse5"), NodePath("ZoneLinkHouse6"), NodePath("ZoneLinkHouse7"), NodePath("ZoneLinkHouse8"), NodePath("ZoneLinkHouse9"), NodePath("ZoneLinkHouse10"), NodePath("ZoneLinkSchool"), NodePath("ZoneLinkStore"), NodePath("ZoneLinkChurch"), NodePath("ZoneLinkStables"), NodePath("ZoneLinkManor"), NodePath("ZoneLinkBalcony1"), NodePath("ZoneLinkBalcony2")]
 dark_canvas_mod = NodePath("CanvasModulate")
 
 [node name="TileMapLayer_structure" type="TileMapLayer" parent="." unique_id=1069344791]
@@ -1198,6 +1198,46 @@ debug_color = Color(1, 0.836507, 0.421465, 0.713726)
 position = Vector2(792, 2328)
 
 [node name="stop_point" type="Node2D" parent="ZoneLinkStables" unique_id=1604596184]
+position = Vector2(792, 2352)
+
+[node name="ZoneLinkBalcony1" parent="." unique_id=765790275 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("25_tl1pt")]
+position = Vector2(288, -1272)
+link_zone_scene_path = "res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L3.tscn"
+link_name = "BALCONY_1"
+teleport_spot = NodePath("load_in")
+stop_point = NodePath("stop_point")
+to_link_name = "BALCONY_1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZoneLinkBalcony1" unique_id=1232745827]
+z_index = 20
+position = Vector2(804, 2268)
+shape = SubResource("RectangleShape2D_k8f30")
+debug_color = Color(1, 0.836507, 0.421465, 0.713726)
+
+[node name="load_in" type="Node2D" parent="ZoneLinkBalcony1" unique_id=1134788656]
+position = Vector2(792, 2328)
+
+[node name="stop_point" type="Node2D" parent="ZoneLinkBalcony1" unique_id=101216149]
+position = Vector2(792, 2352)
+
+[node name="ZoneLinkBalcony2" parent="." unique_id=1868369552 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("25_tl1pt")]
+position = Vector2(792, -1272)
+link_zone_scene_path = "res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L3.tscn"
+link_name = "BALCONY_2"
+teleport_spot = NodePath("load_in")
+stop_point = NodePath("stop_point")
+to_link_name = "BALCONY_2"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZoneLinkBalcony2" unique_id=1108432898]
+z_index = 20
+position = Vector2(804, 2268)
+shape = SubResource("RectangleShape2D_k8f30")
+debug_color = Color(1, 0.836507, 0.421465, 0.713726)
+
+[node name="load_in" type="Node2D" parent="ZoneLinkBalcony2" unique_id=1620526948]
+position = Vector2(792, 2328)
+
+[node name="stop_point" type="Node2D" parent="ZoneLinkBalcony2" unique_id=1384644841]
 position = Vector2(792, 2352)
 
 [node name="ZoneLinkManor" parent="." unique_id=1977411421 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("25_tl1pt")]

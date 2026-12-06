@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://3ixai5xirk2i"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_1kntj"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_d8kie"]
+[ext_resource type="PackedScene" uid="uid://bx34gtoqoco5k" path="res://familiars/base/L0_worm.tscn" id="3_5an0k"]
+
+[node name="four_worms" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_1kntj")
+opponents = [NodePath("L0Worm"), NodePath("L0Worm2"), NodePath("L0Worm3"), NodePath("L0Worm4")]
+music = ExtResource("2_d8kie")
+can_escape = false
+
+[node name="L0Worm" parent="." unique_id=2025998125 instance=ExtResource("3_5an0k")]
+max_hp = 40
+current_hp = 40
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["FEED", "BITE", "BITE", "BITE"])
+
+[node name="L0Worm2" parent="." unique_id=288957006 instance=ExtResource("3_5an0k")]
+max_hp = 40
+current_hp = 40
+attack = 15
+action_cadence_0 = Array[String](["BITE", "FEED", "BITE", "BITE"])
+
+[node name="L0Worm3" parent="." unique_id=2111182475 instance=ExtResource("3_5an0k")]
+max_hp = 40
+current_hp = 40
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["BITE", "BITE", "FEED", "BITE"])
+
+[node name="L0Worm4" parent="." unique_id=1305806993 instance=ExtResource("3_5an0k")]
+max_hp = 40
+current_hp = 40
+attack = 15
+action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])

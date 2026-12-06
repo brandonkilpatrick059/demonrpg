@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://d0iotlrneckgb"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_l8wnu"]
+[ext_resource type="AudioStream" uid="uid://c30t0kt1pg570" path="res://audio/music/battle_4.ogg" id="2_46g3c"]
+[ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="3_h7cx3"]
+
+[node name="two_wraiths" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_l8wnu")
+opponents = [NodePath("L2wraith"), NodePath("L2wraith2"), NodePath("L2wraith3"), NodePath("L2wraith4")]
+music = ExtResource("2_46g3c")
+
+[node name="L2wraith" parent="." unique_id=1657065563 instance=ExtResource("3_h7cx3")]
+max_hp = 45
+current_hp = 45
+attack = 8
+speed = 4
+action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK"])
+
+[node name="L2wraith2" parent="." unique_id=2021576284 instance=ExtResource("3_h7cx3")]
+max_hp = 45
+current_hp = 45
+attack = 8
+speed = 4
+action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK"])
+
+[node name="L2wraith3" parent="." unique_id=338179847 instance=ExtResource("3_h7cx3")]
+max_hp = 45
+current_hp = 45
+attack = 8
+speed = 4
+action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK"])
+
+[node name="L2wraith4" parent="." unique_id=1718916495 instance=ExtResource("3_h7cx3")]
+max_hp = 45
+current_hp = 45
+attack = 8
+speed = 4
+action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK"])

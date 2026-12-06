@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bairtbl1tl1fe"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_cwktd"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_uyssw"]
+[ext_resource type="PackedScene" uid="uid://bx34gtoqoco5k" path="res://familiars/base/L0_worm.tscn" id="3_mw6fi"]
+[ext_resource type="PackedScene" uid="uid://c2fp2021t2vq8" path="res://familiars/base/L1_gark.tscn" id="4_uyssw"]
+
+[node name="worm_gark" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_cwktd")
+opponents = [NodePath("L0Worm"), NodePath("L0Worm2"), NodePath("L0Worm3"), NodePath("L1gark")]
+music = ExtResource("2_uyssw")
+can_escape = false
+
+[node name="L0Worm" parent="." unique_id=2025998125 instance=ExtResource("3_mw6fi")]
+max_hp = 30
+current_hp = 30
+attack = 15
+
+[node name="L0Worm2" parent="." unique_id=288957006 instance=ExtResource("3_mw6fi")]
+max_hp = 30
+current_hp = 30
+attack = 15
+
+[node name="L0Worm3" parent="." unique_id=2111182475 instance=ExtResource("3_mw6fi")]
+max_hp = 30
+current_hp = 30
+attack = 15
+
+[node name="L1gark" parent="." unique_id=2120251354 instance=ExtResource("4_uyssw")]
+max_hp = 70
+current_hp = 70
+attack = 10
+magic = 10
+action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK", "FEED"])

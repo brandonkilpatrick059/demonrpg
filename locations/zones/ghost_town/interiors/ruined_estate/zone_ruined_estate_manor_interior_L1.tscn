@@ -19,11 +19,16 @@
 [ext_resource type="Texture2D" uid="uid://b53ln4rammyg4" path="res://sprites/props/interior/table_overturned.png" id="17_oviiv"]
 [ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="18_qm42l"]
 [ext_resource type="PackedScene" uid="uid://cam847702142m" path="res://monsters/damned.tscn" id="18_yenrq"]
-[ext_resource type="PackedScene" uid="uid://s6bftvancghb" path="res://battle/encounters/ghost_town/walker_stalf.tscn" id="19_1qaf8"]
+[ext_resource type="PackedScene" uid="uid://3ixai5xirk2i" path="res://battle/encounters/ghost_town/ruined_estate/four_worms.tscn" id="19_oviiv"]
 [ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="20_mn1fo"]
+[ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="21_cwxgc"]
+[ext_resource type="PackedScene" uid="uid://bairtbl1tl1fe" path="res://battle/encounters/ghost_town/ruined_estate/worm_gark.tscn" id="21_vd3xt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(24, 72)
 
 [node name="ZoneCliffsHouseInteriorL1" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_c2tmy")
@@ -49,7 +54,7 @@ z_index = -1
 tile_set = ExtResource("3_lyxo5")
 
 [node name="TileMapLayer_blight" type="TileMapLayer" parent="." unique_id=1933344317]
-tile_map_data = PackedByteArray("AAAAAAQAAAAJAAIAAAAAAAUAAAAIAAIAAAAAAAYAAAAIAAIAACAAAAcAAAAIAAIAAAAAAAgAAAAJAAIAAAABAAQAAAAJAAIAAAABAAUAAAAJAAIAAGABAAYAAAAJAAIAAAABAAcAAAAJAAIAAAABAAgAAAAJAAIAAAACAAQAAAAJAAEAAAACAAUAAAAJAAIAAAACAAYAAAAJAAIAAFACAAcAAAAJAAIAAGACAAgAAAAJAAMAAAADAAQAAAAKAAEAAAADAAUAAAAKAAIAAAADAAYAAAAKAAIAAAADAAcAAAAKAAIAACADAAgAAAAKAAMAAAD//wgAAAAIAAEAAAD//wkAAAAIAAIAAAD//woAAAAIAAMAAAAAAAkAAAAJAAIAAGAAAAoAAAAJAAMAAAABAAkAAAAKAAIAAAABAAoAAAAKAAMAAAD+/wEAAAAJAAEAAAD+/wIAAAAJAAIAAGD+/wQAAAAIAAMAAAD//wEAAAAJAAEAABD//wIAAAAJAAIAAAD//wMAAAAJAAIAAGD//wQAAAAJAAMAAAAAAAEAAAAJAAEAAAAAAAIAAAAJAAIAAGAAAAMAAAAJAAIAAFABAAEAAAAJAAEAAAABAAIAAAAJAAIAAAABAAMAAAAKAAIAAAACAAAAAAAJAAIAAGACAAEAAAAJAAIAAAACAAIAAAAJAAMAAAADAAAAAAAJAAIAAGADAAEAAAAJAAIAAAADAAIAAAAJAAMAAAAEAAEAAAAJAAIAAAAEAAIAAAAJAAMAAAABAP7/AAAIAAEAAAABAP//AAAIAAIAAAABAAAAAAAIAAMAAAACAP7/AAAJAAIAAAACAP//AAAJAAIAAAADAP7/AAAJAAIAAAADAP//AAAJAAIAAAAFAAIAAAAJAAIAAGAGAAIAAAAJAAIAAGAHAAEAAAAJAAIAAAAHAAIAAAAJAAIAAAAIAAAAAAAJAAEAAAAIAAEAAAAJAAIAAFAIAAIAAAAJAAIAAFAIAAMAAAAJAAIAAAAIAAQAAAAJAAIAAGAIAAUAAAAJAAIAAAAIAAYAAAAJAAIAADAIAAcAAAAJAAIAAAAJAAAAAAAJAAEAABAJAAEAAAAJAAIAAGAJAAIAAAAJAAIAAAAJAAMAAAAJAAIAAFAJAAQAAAAJAAIAADAJAAUAAAAJAAIAADAJAAYAAAAJAAIAAAAJAAcAAAAJAAIAADAKAAAAAAAJAAEAAAAKAAEAAAAJAAIAAFAKAAIAAAAJAAIAAGAKAAMAAAAJAAIAAAAKAAQAAAAIAAIAABALAAAAAAAKAAEAAAALAAEAAAAJAAIAAAALAAIAAAAJAAIAAAANAAMAAAAJAAIAAAANAAUAAAAJAAIAAAANAAYAAAAJAAIAAFANAAcAAAAJAAIAAGAOAAMAAAAJAAIAAGAOAAQAAAAJAAIAAGAOAAUAAAAJAAIAAAAOAAYAAAAJAAIAAAAOAAcAAAAJAAIAAAAPAAMAAAAJAAIAAAAPAAQAAAAJAAIAAGAPAAUAAAAJAAIAAAAPAAYAAAAJAAIAAFAPAAcAAAAJAAIAAFAPAAgAAAAJAAIAAAAQAAMAAAAKAAEAAAAQAAQAAAAJAAIAAAAQAAUAAAAJAAIAAFAQAAYAAAAJAAIAAAAQAAcAAAAJAAIAAGAQAAgAAAAJAAIAAAAOAAEAAAAIAAEAAAAOAAIAAAAJAAIAAAAPAAEAAAAKAAEAAAAPAAIAAAAJAAIAAAAJAAgAAAAJAAIAAGAJAAkAAAAJAAIAADAJAAoAAAAJAAIAAGAJAAsAAAAJAAIAAAAKAAgAAAAKAAIAACAKAAkAAAAJAAIAAAAKAAoAAAAJAAIAAGAKAAsAAAAJAAIAAAALAAoAAAAJAAIAAAALAAsAAAAJAAIAAAAMAAsAAAAJAAIAAAANAAsAAAAJAAIAAAAOAAsAAAAJAAIAAAAPAAoAAAAJAAIAAAAPAAsAAAAJAAIAAAAIAAwAAAAIAAMAAAAIAAgAAAAIAAIAAAAIAAkAAAAIAAIAACAIAAoAAAAIAAIAAAAIAAsAAAAIAAIAACAJAAwAAAAJAAMAABAKAAwAAAAJAAMAAAALAAwAAAAJAAMAABAMAAwAAAAJAAMAAAANAAwAAAAJAAMAAAAOAAwAAAAJAAMAAAAPAAwAAAAJAAMAABAQAAwAAAAKAAMAAAAQAAkAAAAKAAIAAAAQAAoAAAAKAAIAAAAQAAsAAAAKAAIAAAAMAAIAAAAJAAEAAAANAAIAAAAJAAEAAAAKAAUAAAAKAAIAACAKAAYAAAAKAAIAAAAKAAcAAAAKAAIAACAMAAUAAAAIAAEAAAALAAMAAAAJAAMAABAMAAMAAAAJAAMAAAAMAAYAAAAIAAIAAAAMAAcAAAAIAAIAACAMAAgAAAAIAAMAAAALAAkAAAAKAAEAAAAMAAoAAAAJAAEAAAAOAAoAAAAJAAEAAAANAAoAAAAJAAEAABANAAgAAAAJAAMAAAAOAAgAAAAJAAMAAAANAAQAAAAIAAIAAAAPAAkAAAAIAAIAAAAFAAEAAAAJAAEAAAAGAAEAAAAJAAEAAAAHAAAAAAAIAAEAAAAEAAAAAAAKAAEAAAAEAP7/AAAKAAIAACAEAP//AAAKAAIAAAAEAAsAAAAIAAIAAAAFAAsAAAAJAAEAAAAEAAwAAAAIAAIAAAAFAAwAAAAJAAIAAAAFAAcAAAAIAAIAAAAFAAgAAAAIAAIAAAAFAAYAAAAIAAEAAAAFAAkAAAAIAAMAAAD9/wwAAAAKAAMAAAD9/wsAAAAKAAIAAAD9/woAAAAKAAIAAAD9/wkAAAAKAAIAAAD9/wgAAAAKAAEAAAD2////AAAIAAEAAAD2/wAAAAAIAAMAAAD2/wIAAAAIAAEAAAD2/wMAAAAIAAIAACD2/wQAAAAIAAIAAAD2/wUAAAAIAAMAAAD3////AAAJAAEAAAD3/wAAAAAJAAIAAAD3/wEAAAAIAAIAAAD3/wIAAAAJAAIAAAD3/wMAAAAJAAIAAFD3/wQAAAAJAAIAAGD3/wUAAAAJAAMAAAD4//7/AAAIAAEAAAD4////AAAJAAIAAAD4/wAAAAAJAAIAAGD4/wEAAAAJAAIAAGD4/wIAAAAJAAIAAAD4/wMAAAAJAAIAAAD4/wQAAAAJAAIAAAD5//7/AAAKAAEAAAD5////AAAJAAIAAAD5/wAAAAAJAAIAAAD5/wEAAAAJAAIAAGD5/wIAAAAJAAIAAAD5/wMAAAAJAAIAAFD5/wQAAAAJAAIAAFD5/wUAAAAJAAIAAAD6/wAAAAAKAAEAAAD6/wEAAAAJAAIAAAD6/wIAAAAJAAIAAFD6/wMAAAAJAAIAAAD6/wQAAAAJAAIAAGD6/wUAAAAJAAIAAAD9/wEAAAAJAAEAAAD9/wIAAAAJAAIAAAD7/wEAAAAJAAEAAAD7/wIAAAAJAAIAAAD8/wEAAAAJAAEAABD8/wIAAAAJAAIAAGD9/wMAAAAIAAMAAAD+/wMAAAAJAAIAAAD4/wYAAAAJAAIAAAD4/wUAAAAJAAIAAFD4/wcAAAAJAAIAADD4/wgAAAAJAAMAAADy/woAAAAJAAIAAADy/wsAAAAJAAIAAGDy/wwAAAAJAAIAAADz/woAAAAKAAEAAADz/wsAAAAJAAIAAADz/wwAAAAJAAIAAFD0/wsAAAAJAAEAAAD0/wwAAAAJAAIAAAD1/wsAAAAJAAEAABD1/wwAAAAJAAIAAGD2/wsAAAAJAAEAAAD2/wwAAAAJAAIAAAD3/wsAAAAJAAEAAAD3/wwAAAAJAAIAAGD4/wsAAAAJAAEAABD4/wwAAAAJAAIAAAA=")
+tile_map_data = PackedByteArray("AAAAAAQAAAAJAAIAAAAAAAUAAAAIAAIAAAAAAAYAAAAIAAIAACAAAAcAAAAIAAIAAAAAAAgAAAAJAAIAAAABAAQAAAAJAAIAAAABAAUAAAAJAAIAAGABAAYAAAAJAAIAAAABAAcAAAAJAAIAAAABAAgAAAAJAAIAAAACAAQAAAAJAAEAAAACAAUAAAAJAAIAAAACAAYAAAAJAAIAAFACAAcAAAAJAAIAAGACAAgAAAAJAAMAAAADAAQAAAAKAAEAAAADAAUAAAAKAAIAAAADAAYAAAAKAAIAAAADAAcAAAAKAAIAACADAAgAAAAKAAMAAAD//wgAAAAIAAEAAAD//wkAAAAIAAIAAAD//woAAAAIAAMAAAAAAAkAAAAJAAIAAGAAAAoAAAAJAAMAAAABAAkAAAAKAAIAAAABAAoAAAAKAAMAAAD+/wEAAAAJAAEAAAD+/wIAAAAJAAIAAGD+/wQAAAAIAAMAAAD//wEAAAAJAAEAABD//wIAAAAJAAIAAAD//wMAAAAJAAIAAGD//wQAAAAJAAMAAAAAAAEAAAAJAAEAAAAAAAIAAAAJAAIAAGAAAAMAAAAJAAIAAFABAAEAAAAJAAEAAAABAAIAAAAJAAIAAAABAAMAAAAKAAIAAAACAAAAAAAJAAIAAGACAAEAAAAJAAIAAAACAAIAAAAJAAMAAAADAAAAAAAJAAIAAGADAAEAAAAJAAIAAAADAAIAAAAJAAMAAAAEAAEAAAAJAAIAAAAEAAIAAAAJAAMAAAABAP7/AAAIAAEAAAABAP//AAAIAAIAAAABAAAAAAAIAAMAAAACAP7/AAAJAAIAAAACAP//AAAJAAIAAAADAP7/AAAJAAIAAAADAP//AAAJAAIAAAAFAAIAAAAJAAIAAGAGAAIAAAAJAAIAAGAHAAEAAAAJAAIAAAAHAAIAAAAJAAIAAAAIAAAAAAAJAAEAAAAIAAEAAAAJAAIAAFAIAAIAAAAJAAIAAFAIAAMAAAAJAAIAAAAIAAQAAAAJAAIAAGAIAAUAAAAJAAIAAAAIAAYAAAAJAAIAADAIAAcAAAAJAAIAAAAJAAAAAAAJAAEAABAJAAEAAAAJAAIAAGAJAAIAAAAJAAIAAAAJAAMAAAAJAAIAAFAJAAQAAAAJAAIAADAJAAUAAAAJAAIAADAJAAYAAAAJAAIAAAAJAAcAAAAJAAIAADAKAAAAAAAJAAEAAAAKAAEAAAAJAAIAAFAKAAIAAAAJAAIAAGAKAAMAAAAJAAIAAAAKAAQAAAAIAAIAABALAAAAAAAKAAEAAAALAAEAAAAJAAIAAAALAAIAAAAJAAIAAAANAAMAAAAJAAIAAAANAAUAAAAJAAIAAAANAAYAAAAJAAIAAFANAAcAAAAJAAIAAGAOAAMAAAAJAAIAAGAOAAQAAAAJAAIAAGAOAAUAAAAJAAIAAAAOAAYAAAAJAAIAAAAOAAcAAAAJAAIAAAAPAAMAAAAJAAIAAAAPAAQAAAAJAAIAAGAPAAUAAAAJAAIAAAAPAAYAAAAJAAIAAFAPAAcAAAAJAAIAAFAPAAgAAAAJAAIAAAAQAAMAAAAKAAEAAAAQAAQAAAAJAAIAAAAQAAUAAAAJAAIAAFAQAAYAAAAJAAIAAAAQAAcAAAAJAAIAAGAQAAgAAAAJAAIAAAAOAAEAAAAIAAEAAAAOAAIAAAAJAAIAAAAPAAEAAAAKAAEAAAAPAAIAAAAJAAIAAAAJAAgAAAAJAAIAAGAJAAkAAAAJAAIAADAJAAoAAAAJAAIAAGAJAAsAAAAJAAIAAAAKAAgAAAAKAAIAACAKAAkAAAAJAAIAAAAKAAoAAAAJAAIAAGAKAAsAAAAJAAIAAAALAAoAAAAJAAIAAAALAAsAAAAJAAIAAAAMAAsAAAAJAAIAAAANAAsAAAAJAAIAAAAOAAsAAAAJAAIAAAAPAAoAAAAJAAIAAAAPAAsAAAAJAAIAAAAIAAwAAAAIAAMAAAAIAAgAAAAIAAIAAAAIAAkAAAAIAAIAACAIAAoAAAAIAAIAAAAIAAsAAAAIAAIAACAJAAwAAAAJAAMAABAKAAwAAAAJAAMAAAALAAwAAAAJAAMAABAMAAwAAAAJAAMAAAANAAwAAAAJAAMAAAAOAAwAAAAJAAMAAAAPAAwAAAAJAAMAABAQAAwAAAAKAAMAAAAQAAkAAAAKAAIAAAAQAAoAAAAKAAIAAAAQAAsAAAAKAAIAAAAMAAIAAAAJAAEAAAANAAIAAAAJAAEAAAAKAAUAAAAKAAIAACAKAAYAAAAKAAIAAAAKAAcAAAAKAAIAACAMAAUAAAAIAAEAAAALAAMAAAAJAAMAABAMAAMAAAAJAAMAAAAMAAYAAAAIAAIAAAAMAAcAAAAIAAIAACAMAAgAAAAIAAMAAAALAAkAAAAKAAEAAAAMAAoAAAAJAAEAAAAOAAoAAAAJAAEAAAANAAoAAAAJAAEAABANAAgAAAAJAAMAAAAOAAgAAAAJAAMAAAANAAQAAAAIAAIAAAAPAAkAAAAIAAIAAAAFAAEAAAAJAAEAAAAGAAEAAAAJAAEAAAAHAAAAAAAIAAEAAAAEAAAAAAAKAAIAAAAEAP7/AAAKAAIAACAEAP//AAAKAAIAAAAEAAsAAAAIAAIAAAAFAAsAAAAJAAEAAAAEAAwAAAAIAAIAAAAFAAwAAAAJAAIAAAAFAAcAAAAIAAIAAAAFAAgAAAAIAAIAAAAFAAYAAAAIAAEAAAAFAAkAAAAIAAMAAAD9/wwAAAAKAAMAAAD9/wsAAAAKAAIAAAD9/woAAAAKAAIAAAD9/wkAAAAKAAIAAAD9/wgAAAAKAAEAAAD2////AAAIAAEAAAD2/wAAAAAIAAMAAAD2/wIAAAAIAAEAAAD2/wMAAAAIAAIAACD2/wQAAAAIAAIAAAD2/wUAAAAIAAMAAAD3////AAAJAAEAAAD3/wAAAAAJAAIAAAD3/wEAAAAIAAIAAAD3/wIAAAAJAAIAAAD3/wMAAAAJAAIAAFD3/wQAAAAJAAIAAGD3/wUAAAAJAAMAAAD4//7/AAAIAAEAAAD4////AAAJAAIAAAD4/wAAAAAJAAIAAGD4/wEAAAAJAAIAAGD4/wIAAAAJAAIAAAD4/wMAAAAJAAIAAAD4/wQAAAAJAAIAAAD5//7/AAAKAAEAAAD5////AAAKAAIAAAD5/wAAAAAJAAIAAAD5/wEAAAAJAAIAAGD5/wIAAAAJAAIAAAD5/wMAAAAJAAIAAFD5/wQAAAAJAAIAAFD5/wUAAAAJAAIAAAD6/wAAAAAKAAEAAAD6/wEAAAAJAAIAAAD6/wIAAAAJAAIAAFD6/wMAAAAJAAIAAAD6/wQAAAAJAAIAAGD6/wUAAAAJAAIAAAD9/wEAAAAJAAEAAAD9/wIAAAAJAAIAAAD7/wEAAAAJAAEAAAD7/wIAAAAJAAIAAAD8/wEAAAAJAAEAABD8/wIAAAAJAAIAAGD9/wMAAAAIAAMAAAD+/wMAAAAJAAIAAAD4/wYAAAAJAAIAAAD4/wUAAAAJAAIAAFD4/wcAAAAJAAIAADD4/wgAAAAJAAMAAADy/woAAAAJAAIAAADy/wsAAAAJAAIAAGDy/wwAAAAJAAIAAADz/woAAAAKAAEAAADz/wsAAAAJAAIAAADz/wwAAAAJAAIAAFD0/wsAAAAJAAEAAAD0/wwAAAAJAAIAAAD1/wsAAAAJAAEAABD1/wwAAAAJAAIAAGD2/wsAAAAJAAEAAAD2/wwAAAAJAAIAAAD3/wsAAAAJAAEAAAD3/wwAAAAJAAIAAGD4/wsAAAAJAAEAABD4/wwAAAAJAAIAAAAFAAMAAAAIAAMAAAA=")
 tile_set = ExtResource("2_3swv5")
 
 [node name="TileMapLayer_gray" type="TileMapLayer" parent="." unique_id=1130986326]
@@ -60,7 +65,6 @@ tile_set = ExtResource("2_3swv5")
 
 [node name="TileMapLayer_brown" type="TileMapLayer" parent="." unique_id=1265215159]
 modulate = Color(0.5043808, 0.31160784, 0.51238745, 1)
-z_index = 1
 tile_map_data = PackedByteArray("AADz/wMAAQACAAYAAADz/wIAAQACAAYAAAA=")
 tile_set = ExtResource("3_s41jh")
 
@@ -77,7 +81,7 @@ tile_set = ExtResource("3_s41jh")
 [node name="TileMapLayer_effect" type="TileMapLayer" parent="." unique_id=1312739034]
 modulate = Color(0.24840015, 0.24840018, 0.24840015, 0.25882354)
 z_index = 1
-tile_map_data = PackedByteArray("AADy//7/AAAAAAEAAADy////AAAAAAEAACD6//7/AAAAAAEAABD9//7/AAAAAAEAAAAFAP7/AAAAAAEAABAQAP7/AAAAAAEAABAIAP7/AAAAAAEAAAAIAAwAAAAAAAEAACAQAAwAAAAAAAEAADAFAAwAAAAAAAEAADD9/wwAAAAAAAEAACDy/wwAAAAAAAEAACDy/wkAAAAAAAEAAED6/wwAAAAAAAEAADD6/wkAAAAAAAEAABDz/wkAAAAAAAIAAFD0/wkAAAAAAAIAAFD1/wkAAAAAAAIAAFD2/wkAAAAAAAIAAFD3/wkAAAAAAAIAAFD5/wkAAAAAAAIAAFDy/woAAAAAAAIAAADy/wsAAAAAAAIAAAD6/woAAAAAAAIAABD6/wsAAAAAAAIAABD5/wwAAAAAAAIAAHD4/wwAAAAAAAIAAHD3/wwAAAAAAAIAAHD2/wwAAAAAAAIAAHD1/wwAAAAAAAIAAHD0/wwAAAAAAAIAAHDz/wwAAAAAAAIAAHDy/wQAAAAAAAEAAADy/wUAAAAAAAEAAGDz/wQAAAAAAAIAAFD0/wQAAAAAAAIAAFDz/wUAAAAAAAIAAGD0/wUAAAAAAAIAAGD1/wUAAAAAAAIAAGD2/wUAAAAAAAIAAGD3/wUAAAAAAAIAAGD5/wUAAAAAAAIAAGD6/wUAAAAAAAEAADD6/wQAAAAAAAIAABD6/wMAAAAAAAIAABD1/wMAAAAAAAIAAAD1/wIAAAAAAAIAAAD1/wEAAAAAAAIAAAD1/wAAAAAAAAIAAADz//7/AAAAAAIAAFD0//7/AAAAAAIAAFD1//7/AAAAAAIAAFD2//7/AAAAAAIAAFD3//7/AAAAAAIAAFD5//7/AAAAAAIAAFD4//7/AAAAAAIAAFD0////AAAAAAIAAHDz////AAAAAAIAAHD6////AAAAAAIAABD7/wAAAAAAAAIAAED8/wAAAAAAAAIAAED9////AAAAAAIAACD+//7/AAAAAAIAAED///7/AAAAAAIAAEAAAP7/AAAAAAIAAEABAP7/AAAAAAIAAEACAP7/AAAAAAIAAEADAP7/AAAAAAIAAEAEAP7/AAAAAAIAAEAGAAAAAAAAAAIAAEAHAAAAAAAAAAIAAEAFAP//AAAAAAIAABAIAP//AAAAAAIAAAAJAP7/AAAAAAIAAFAKAP7/AAAAAAIAAFALAP7/AAAAAAIAAFAMAP7/AAAAAAIAAFANAP7/AAAAAAIAAFAOAP7/AAAAAAIAAFAPAP7/AAAAAAIAAFAQAP//AAAAAAIAADAQAAAAAAAAAAIAADAQAAEAAAAAAAIAADAQAAIAAAAAAAIAADAQAAMAAAAAAAIAADAQAAQAAAAAAAIAADAQAAUAAAAAAAIAADAQAAYAAAAAAAIAADAQAAcAAAAAAAIAADAQAAgAAAAAAAIAADAQAAkAAAAAAAIAADAQAAoAAAAAAAIAADAQAAsAAAAAAAIAADAJAAwAAAAAAAIAAGAKAAwAAAAAAAIAAGALAAwAAAAAAAIAAGAMAAwAAAAAAAIAAGANAAwAAAAAAAIAAGAOAAwAAAAAAAIAAGAIAAsAAAAAAAIAAAAIAAoAAAAAAAIAAAAIAAkAAAAAAAIAAAAIAAgAAAAAAAIAAAAIAAcAAAAAAAIAAAAIAAYAAAAAAAIAAAAIAAUAAAAAAAIAAAAIAAQAAAAAAAIAAAAIAAMAAAAAAAIAAAAHAAIAAAAAAAIAAGAGAAIAAAAAAAIAAGAFAAMAAAAAAAIAADAFAAQAAAAAAAIAADAFAAUAAAAAAAIAADAFAAYAAAAAAAIAADAFAAcAAAAAAAIAADAFAAgAAAAAAAIAADAFAAkAAAAAAAIAADAFAAoAAAAAAAIAADAFAAsAAAAAAAIAADAEAAwAAAAAAAIAAGADAAwAAAAAAAIAAGACAAwAAAAAAAIAAGABAAwAAAAAAAIAAGAAAAwAAAAAAAIAAGD//wwAAAAAAAIAAGD+/wwAAAAAAAIAAGD9/wsAAAAAAAIAAAD9/woAAAAAAAIAAAD9/wkAAAAAAAIAAAD9/wgAAAAAAAIAAAD9/wcAAAAAAAIAAAD9/wYAAAAAAAIAAAD9/wUAAAAAAAIAAAD9/wQAAAAAAAIAAAD9/wMAAAAAAAIAAAD7/wIAAAAAAAIAAGD8/wIAAAAAAAIAAGA=")
+tile_map_data = PackedByteArray("AADy//7/AAAAAAEAAADy////AAAAAAEAACD6//7/AAAAAAEAABD9//7/AAAAAAEAAAAFAP7/AAAAAAEAABAQAP7/AAAAAAEAABAIAP7/AAAAAAEAAAAIAAwAAAAAAAEAACAQAAwAAAAAAAEAADAFAAwAAAAAAAEAADD9/wwAAAAAAAEAACDy/wwAAAAAAAEAACD6/wwAAAAAAAEAADD3/wkAAAAAAAIAAFD5/wkAAAAAAAIAAFDy/woAAAAAAAIAAADy/wsAAAAAAAIAAAD6/woAAAAAAAIAABD6/wsAAAAAAAIAABD5/wwAAAAAAAIAAHD4/wwAAAAAAAIAAHD3/wwAAAAAAAIAAHD2/wwAAAAAAAIAAHD1/wwAAAAAAAIAAHD0/wwAAAAAAAIAAHDz/wwAAAAAAAIAAHDy/wQAAAAAAAEAAADy/wUAAAAAAAEAAGDz/wQAAAAAAAIAAFD0/wQAAAAAAAIAAFDz/wUAAAAAAAIAAGD0/wUAAAAAAAIAAGD1/wUAAAAAAAIAAGD2/wUAAAAAAAIAAGD3/wUAAAAAAAIAAGD5/wUAAAAAAAIAAGD6/wUAAAAAAAEAADD6/wQAAAAAAAIAABD6/wMAAAAAAAIAABD1/wMAAAAAAAIAAAD1/wIAAAAAAAIAAAD1/wEAAAAAAAIAAAD1/wAAAAAAAAIAAADz//7/AAAAAAIAAFD0//7/AAAAAAIAAFD1//7/AAAAAAIAAFD2//7/AAAAAAIAAFD3//7/AAAAAAIAAFD5//7/AAAAAAIAAFD4//7/AAAAAAIAAFD0////AAAAAAIAAHDz////AAAAAAIAAHD6////AAAAAAIAABD7/wAAAAAAAAIAAED8/wAAAAAAAAIAAED9////AAAAAAIAACD+//7/AAAAAAIAAED///7/AAAAAAIAAEAAAP7/AAAAAAIAAEABAP7/AAAAAAIAAEACAP7/AAAAAAIAAEADAP7/AAAAAAIAAEAEAP7/AAAAAAIAAEAGAAAAAAAAAAIAAEAHAAAAAAAAAAIAAEAFAP//AAAAAAIAABAIAP//AAAAAAIAAAAJAP7/AAAAAAIAAFAKAP7/AAAAAAIAAFALAP7/AAAAAAIAAFAMAP7/AAAAAAIAAFANAP7/AAAAAAIAAFAOAP7/AAAAAAIAAFAPAP7/AAAAAAIAAFAQAP//AAAAAAIAADAQAAAAAAAAAAIAADAQAAEAAAAAAAIAADAQAAIAAAAAAAIAADAQAAMAAAAAAAIAADAQAAQAAAAAAAIAADAQAAUAAAAAAAIAADAQAAYAAAAAAAIAADAQAAcAAAAAAAIAADAQAAgAAAAAAAIAADAQAAkAAAAAAAIAADAQAAoAAAAAAAIAADAQAAsAAAAAAAIAADAJAAwAAAAAAAIAAGAKAAwAAAAAAAIAAGALAAwAAAAAAAIAAGAMAAwAAAAAAAIAAGANAAwAAAAAAAIAAGAOAAwAAAAAAAIAAGAIAAsAAAAAAAIAAAAIAAoAAAAAAAIAAAAIAAkAAAAAAAIAAAAIAAgAAAAAAAIAAAAIAAcAAAAAAAIAAAAIAAYAAAAAAAIAAAAIAAUAAAAAAAIAAAAIAAQAAAAAAAIAAAAIAAMAAAAAAAIAAAAHAAIAAAAAAAIAAGAGAAIAAAAAAAIAAGAFAAMAAAAAAAIAADAFAAQAAAAAAAIAADAFAAUAAAAAAAIAADAFAAYAAAAAAAIAADAFAAcAAAAAAAIAADAFAAgAAAAAAAIAADAFAAkAAAAAAAIAADAFAAoAAAAAAAIAADAFAAsAAAAAAAIAADAEAAwAAAAAAAIAAGADAAwAAAAAAAIAAGACAAwAAAAAAAIAAGABAAwAAAAAAAIAAGAAAAwAAAAAAAIAAGD//wwAAAAAAAIAAGD+/wwAAAAAAAIAAGD9/wsAAAAAAAIAAAD9/woAAAAAAAIAAAD9/wkAAAAAAAIAAAD9/wgAAAAAAAIAAAD9/wcAAAAAAAIAAAD9/wYAAAAAAAIAAAD9/wUAAAAAAAIAAAD9/wQAAAAAAAIAAAD9/wMAAAAAAAIAAAD7/wIAAAAAAAIAAGD8/wIAAAAAAAIAAGDz/wMAAAAEAAAAAADz/wIAAAAEAAAAAAA=")
 tile_set = ExtResource("4_lyxo5")
 
 [node name="TileMapLayer_trees" type="TileMapLayer" parent="." unique_id=1560070205]
@@ -216,7 +220,7 @@ text = Array[String](["(I only see my reflection when I lift the lantern up to t
 [node name="eye" type="AnimatedSprite2D" parent="props" unique_id=1601876281]
 position = Vector2(0, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.020107219
+frame_progress = 0.6119247
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -224,7 +228,7 @@ random_frame = true
 [node name="eye2" type="AnimatedSprite2D" parent="props" unique_id=32391463]
 position = Vector2(48, 144)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.6498902
+frame_progress = 0.105886385
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -232,7 +236,7 @@ random_frame = true
 [node name="eye3" type="AnimatedSprite2D" parent="props" unique_id=1438958802]
 position = Vector2(-216, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5896511
+frame_progress = 0.9724009
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -240,7 +244,7 @@ random_frame = true
 [node name="eye8" type="AnimatedSprite2D" parent="props" unique_id=1522027086]
 position = Vector2(-336, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.96535856
+frame_progress = 0.59998256
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -248,7 +252,7 @@ random_frame = true
 [node name="eye9" type="AnimatedSprite2D" parent="props" unique_id=469780004]
 position = Vector2(-288, 288)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.27324292
+frame_progress = 0.6162077
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -256,7 +260,7 @@ random_frame = true
 [node name="eye37" type="AnimatedSprite2D" parent="props" unique_id=1612542019]
 position = Vector2(-240, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.16210406
+frame_progress = 0.68661904
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -264,7 +268,7 @@ random_frame = true
 [node name="eye4" type="AnimatedSprite2D" parent="props" unique_id=1768466064]
 position = Vector2(-168, 24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.0095741665
+frame_progress = 0.6862364
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -272,7 +276,7 @@ random_frame = true
 [node name="eye5" type="AnimatedSprite2D" parent="props" unique_id=789806033]
 position = Vector2(72, 0)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.14629455
+frame_progress = 0.26728323
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -280,7 +284,7 @@ random_frame = true
 [node name="eye6" type="AnimatedSprite2D" parent="props" unique_id=1045197608]
 position = Vector2(216, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.113659814
+frame_progress = 0.018440135
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -288,7 +292,7 @@ random_frame = true
 [node name="eye21" type="AnimatedSprite2D" parent="props" unique_id=345550327]
 position = Vector2(0, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.25329763
+frame_progress = 0.1305513
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -296,7 +300,7 @@ random_frame = true
 [node name="eye22" type="AnimatedSprite2D" parent="props" unique_id=1427640357]
 position = Vector2(72, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.14618166
+frame_progress = 0.5304573
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -304,7 +308,7 @@ random_frame = true
 [node name="eye23" type="AnimatedSprite2D" parent="props" unique_id=2057623001]
 position = Vector2(96, 24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.6498902
+frame_progress = 0.105886385
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -312,7 +316,7 @@ random_frame = true
 [node name="eye24" type="AnimatedSprite2D" parent="props" unique_id=1703471312]
 position = Vector2(-72, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5896511
+frame_progress = 0.9724009
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -320,7 +324,7 @@ random_frame = true
 [node name="eye25" type="AnimatedSprite2D" parent="props" unique_id=738384806]
 position = Vector2(-192, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.113659814
+frame_progress = 0.018440135
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -328,7 +332,7 @@ random_frame = true
 [node name="eye26" type="AnimatedSprite2D" parent="props" unique_id=149241933]
 position = Vector2(192, 120)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.25329763
+frame_progress = 0.1305513
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -336,7 +340,7 @@ random_frame = true
 [node name="eye27" type="AnimatedSprite2D" parent="props" unique_id=403771623]
 position = Vector2(336, 144)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.020107219
+frame_progress = 0.6119247
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -344,7 +348,7 @@ random_frame = true
 [node name="eye28" type="AnimatedSprite2D" parent="props" unique_id=1246444813]
 position = Vector2(384, 192)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.107582316
+frame_progress = 0.65913844
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -352,7 +356,7 @@ random_frame = true
 [node name="eye29" type="AnimatedSprite2D" parent="props" unique_id=860169733]
 position = Vector2(240, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.0095741665
+frame_progress = 0.6862364
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -360,7 +364,7 @@ random_frame = true
 [node name="eye30" type="AnimatedSprite2D" parent="props" unique_id=164235186]
 position = Vector2(264, 24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.1461552
+frame_progress = 0.0008337563
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -368,7 +372,7 @@ random_frame = true
 [node name="eye31" type="AnimatedSprite2D" parent="props" unique_id=1167916698]
 position = Vector2(192, 0)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.113659814
+frame_progress = 0.018440135
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -376,7 +380,7 @@ random_frame = true
 [node name="eye7" type="AnimatedSprite2D" parent="props" unique_id=1231314925]
 position = Vector2(-168, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.21934421
+frame_progress = 0.69883466
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -384,7 +388,7 @@ random_frame = true
 [node name="eye11" type="AnimatedSprite2D" parent="props" unique_id=1215692323]
 position = Vector2(-48, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.113659814
+frame_progress = 0.018440135
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -392,7 +396,7 @@ random_frame = true
 [node name="eye12" type="AnimatedSprite2D" parent="props" unique_id=1641636442]
 position = Vector2(48, -24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.25329763
+frame_progress = 0.1305513
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -400,7 +404,7 @@ random_frame = true
 [node name="eye19" type="AnimatedSprite2D" parent="props" unique_id=158444746]
 position = Vector2(0, 216)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.020107219
+frame_progress = 0.6119247
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -408,7 +412,7 @@ random_frame = true
 [node name="eye20" type="AnimatedSprite2D" parent="props" unique_id=915581316]
 position = Vector2(144, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.7126037
+frame_progress = 0.37019044
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -416,7 +420,7 @@ random_frame = true
 [node name="eye13" type="AnimatedSprite2D" parent="props" unique_id=1606881324]
 position = Vector2(216, 168)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.14618166
+frame_progress = 0.5304573
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -424,7 +428,7 @@ random_frame = true
 [node name="eye14" type="AnimatedSprite2D" parent="props" unique_id=1458081935]
 position = Vector2(-72, 216)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5896511
+frame_progress = 0.9724009
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -432,7 +436,7 @@ random_frame = true
 [node name="eye32" type="AnimatedSprite2D" parent="props" unique_id=976325508]
 position = Vector2(120, 288)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.6498902
+frame_progress = 0.105886385
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -440,7 +444,7 @@ random_frame = true
 [node name="eye33" type="AnimatedSprite2D" parent="props" unique_id=118257875]
 position = Vector2(240, 240)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.1461552
+frame_progress = 0.0008337563
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -448,7 +452,7 @@ random_frame = true
 [node name="eye34" type="AnimatedSprite2D" parent="props" unique_id=2084123429]
 position = Vector2(192, 288)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.14618166
+frame_progress = 0.5304573
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -456,7 +460,7 @@ random_frame = true
 [node name="eye35" type="AnimatedSprite2D" parent="props" unique_id=188495665]
 position = Vector2(-168, 120)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.107582316
+frame_progress = 0.65913844
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -464,7 +468,7 @@ random_frame = true
 [node name="eye36" type="AnimatedSprite2D" parent="props" unique_id=1894529472]
 position = Vector2(-240, -24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.107582316
+frame_progress = 0.65913844
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -472,7 +476,7 @@ random_frame = true
 [node name="eye15" type="AnimatedSprite2D" parent="props" unique_id=185325556]
 position = Vector2(360, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.97615904
+frame_progress = 0.018508561
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -480,7 +484,7 @@ random_frame = true
 [node name="eye16" type="AnimatedSprite2D" parent="props" unique_id=1217886162]
 position = Vector2(288, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.0095741665
+frame_progress = 0.6862364
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -488,7 +492,7 @@ random_frame = true
 [node name="eye17" type="AnimatedSprite2D" parent="props" unique_id=2017236148]
 position = Vector2(360, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.14618166
+frame_progress = 0.5304573
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -496,7 +500,7 @@ random_frame = true
 [node name="eye18" type="AnimatedSprite2D" parent="props" unique_id=420951519]
 position = Vector2(336, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.9665411
+frame_progress = 0.97252226
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -504,7 +508,7 @@ random_frame = true
 [node name="eye10" type="AnimatedSprite2D" parent="props" unique_id=1726313994]
 position = Vector2(336, 144)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.020107219
+frame_progress = 0.6119247
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -530,40 +534,68 @@ offset = Vector2(24, 0)
 
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 
-[node name="ShadeMonster_walker_stalf" parent="encounters" unique_id=331820355 instance=ExtResource("18_qm42l")]
+[node name="ShadeMonster_four_worms" parent="encounters" unique_id=331820355 instance=ExtResource("18_qm42l")]
 z_index = 2
-position = Vector2(504, 648)
-encounter = ExtResource("19_1qaf8")
+position = Vector2(-72, -24)
+encounter = ExtResource("19_oviiv")
 sprite_frames = ExtResource("20_mn1fo")
 
-[node name="Damned" parent="encounters" unique_id=1590593699 instance=ExtResource("18_yenrq")]
+[node name="ShadeMonster_four_worms2" parent="encounters" unique_id=1237024442 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(120, 312)
+encounter = ExtResource("19_oviiv")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="ShadeMonster_four_wraiths" parent="encounters" unique_id=1663910273 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(-144, 144)
+encounter = ExtResource("21_cwxgc")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="ShadeMonster_four_worms4" parent="encounters" unique_id=841723094 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(192, -24)
+encounter = ExtResource("19_oviiv")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="ShadeMonster_four_wraiths2" parent="encounters" unique_id=1994552429 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(384, 312)
+encounter = ExtResource("21_cwxgc")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="ShadeMonster_worm_gark2" parent="encounters" unique_id=1419126967 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(-336, -24)
+encounter = ExtResource("21_vd3xt")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="ShadeMonster_worm_gark3" parent="encounters" unique_id=991855305 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(384, -24)
+encounter = ExtResource("21_vd3xt")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="Damned2" parent="encounters" unique_id=893604710 instance=ExtResource("18_yenrq")]
 modulate = Color(1, 0.6346371, 0.58097345, 1)
-position = Vector2(48, 24)
+position = Vector2(-336, 312)
 damned_name = "BASEMENT_1"
 familiar_path = "res://familiars/base/L0_damned.tscn"
 random_wait_to_play_sound = true
 volume_db = -12.0
 
-[node name="Damned2" parent="encounters" unique_id=893604710 instance=ExtResource("18_yenrq")]
+[node name="Damned3" parent="encounters" unique_id=1590593699 instance=ExtResource("18_yenrq")]
 modulate = Color(1, 0.6346371, 0.58097345, 1)
-position = Vector2(240, 264)
+position = Vector2(336, 168)
 damned_name = "BASEMENT_2"
 familiar_path = "res://familiars/base/L0_damned.tscn"
 random_wait_to_play_sound = true
 volume_db = -12.0
 
-[node name="Damned3" parent="encounters" unique_id=976641929 instance=ExtResource("18_yenrq")]
+[node name="Damned4" parent="encounters" unique_id=1099744793 instance=ExtResource("18_yenrq")]
 modulate = Color(1, 0.6346371, 0.58097345, 1)
-position = Vector2(360, 120)
+position = Vector2(240, 264)
 damned_name = "BASEMENT_3"
-familiar_path = "res://familiars/base/L0_damned.tscn"
-random_wait_to_play_sound = true
-volume_db = -12.0
-
-[node name="Damned4" parent="encounters" unique_id=470601948 instance=ExtResource("18_yenrq")]
-modulate = Color(1, 0.6346371, 0.58097345, 1)
-position = Vector2(-192, 24)
-damned_name = "BASEMENT_4"
 familiar_path = "res://familiars/base/L0_damned.tscn"
 random_wait_to_play_sound = true
 volume_db = -12.0
@@ -571,3 +603,11 @@ volume_db = -12.0
 [node name="npc_fence" type="StaticBody2D" parent="." unique_id=113849474]
 collision_layer = 4
 collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="npc_fence" unique_id=1699087886]
+position = Vector2(-180, 180)
+shape = SubResource("RectangleShape2D_cea73")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="npc_fence" unique_id=1249000133]
+position = Vector2(-276, 120)
+shape = SubResource("RectangleShape2D_cea73")

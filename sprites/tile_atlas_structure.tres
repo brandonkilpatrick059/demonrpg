@@ -175,6 +175,8 @@ texture_region_size = Vector2i(24, 24)
 10:19/0 = 0
 10:20/0 = 0
 10:21/0 = 0
+1:16/0 = 0
+0:16/0 = 0
 
 [resource]
 tile_size = Vector2i(24, 24)

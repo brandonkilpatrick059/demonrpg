@@ -92,3 +92,8 @@ res://mechanism/hole.gd
 res://sprites/spritesheets/effects/player_fall.tres
 res://scripts/character/player/player.gd
 res://scripts/locations/zone_manager.gd
+res://battle/encounters/ghost_town/ruined_estate/four_worms.tscn
+res://battle/encounters/ghost_town/ruined_estate/worm_gark.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L3.tscn
+res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn
+res://locations/zones/country_road/zone_country_road.tscn
