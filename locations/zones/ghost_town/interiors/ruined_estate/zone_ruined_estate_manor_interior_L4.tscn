@@ -31,10 +31,10 @@ size = Vector2(24, 24)
 blend_mode = 1
 light_mode = 1
 
-[node name="ZoneCliffsHouseInteriorL4" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
+[node name="ZoneManorL4" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_amiir")
 zone_name = "Homestead Interior"
-zone_links = [NodePath("ZoneLink_balcony_2"), NodePath("ZoneLink_balcony_1"), NodePath("ZoneLink_L3"), null]
+zone_links = [NodePath("ZoneLink_balcony_2"), NodePath("ZoneLink_balcony_1"), NodePath("ZoneLink_L3"), NodePath("ZoneLink_L5")]
 dark = true
 dark_canvas_mod = NodePath("CanvasModulate")
 
@@ -156,6 +156,25 @@ position = Vector2(264, 264)
 
 [node name="stop_point" type="Node2D" parent="ZoneLink_balcony_1" unique_id=1433970494]
 position = Vector2(264, 240)
+
+[node name="ZoneLink_L5" parent="." unique_id=2093416700 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("7_dnss4")]
+position = Vector2(120, -360)
+link_zone_scene_path = "res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L5.tscn"
+link_name = "ENTRANCE_L5"
+teleport_spot = NodePath("load_in")
+stop_point = NodePath("stop_point")
+to_link_name = "ENTRANCE_L4"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZoneLink_L5" unique_id=2099754979]
+position = Vector2(276, 324)
+shape = SubResource("RectangleShape2D_0qpjh")
+debug_color = Color(1, 0.836507, 0.421465, 0.713726)
+
+[node name="load_in" type="Node2D" parent="ZoneLink_L5" unique_id=220247106]
+position = Vector2(264, 384)
+
+[node name="stop_point" type="Node2D" parent="ZoneLink_L5" unique_id=1072416126]
+position = Vector2(264, 384)
 
 [node name="walls" type="StaticBody2D" parent="." unique_id=567641062]
 
@@ -505,7 +524,6 @@ polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
 polygon = PackedVector2Array(528, -960, 528, -936, 552, -936, 552, -960)
 
 [node name="WanderingMonster" parent="." unique_id=331820355 instance=ExtResource("15_e0ld4")]
-position = Vector2(216, 288)
 encounter = ExtResource("16_po6r6")
 
 [node name="wander_points" type="Node2D" parent="." unique_id=400446298]

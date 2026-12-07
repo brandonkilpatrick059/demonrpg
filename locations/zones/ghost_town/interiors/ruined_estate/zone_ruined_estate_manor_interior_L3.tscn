@@ -16,8 +16,11 @@
 [ext_resource type="Texture2D" uid="uid://bscbdlp6wgqmp" path="res://sprites/props/effects/window_light_thin_2.png" id="14_ycsho"]
 [ext_resource type="Texture2D" uid="uid://c4uv3gsqh22yj" path="res://sprites/props/effects/window_light_2.png" id="15_vhgfv"]
 [ext_resource type="Texture2D" uid="uid://b05hw6bxku7lq" path="res://sprites/props/effects/window_light.png" id="16_diwhs"]
+[ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="17_dpptv"]
 [ext_resource type="Texture2D" uid="uid://c6jnntedi6fe4" path="res://sprites/props/effects/window_light_thin.png" id="17_ffyr7"]
-[ext_resource type="PackedScene" uid="uid://dgqwt6wvryvk2" path="res://monsters/wandering_monster.tscn" id="18_86vw7"]
+[ext_resource type="PackedScene" uid="uid://dytdodqvv1pso" path="res://battle/encounters/ghost_town/ruined_estate/two_wraiths_45hp.tscn" id="18_05uvy"]
+[ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="19_wyv6e"]
+[ext_resource type="PackedScene" uid="uid://s6bftvancghb" path="res://battle/encounters/ghost_town/walker_stalf.tscn" id="20_wn7qq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86vw7"]
 size = Vector2(24, 24)
@@ -32,7 +35,7 @@ size = Vector2(24, 24)
 blend_mode = 1
 light_mode = 1
 
-[node name="ZoneCliffsHouseInteriorL3" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
+[node name="ZoneManorInteriorL3" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_dpptv")
 zone_name = "Homestead Interior"
 zone_links = [NodePath("ZoneLink_balcony_2"), NodePath("ZoneLink_balcony_1"), NodePath("ZoneLink_L2"), NodePath("ZoneLink_L4")]
@@ -473,37 +476,65 @@ texture = ExtResource("16_diwhs")
 
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 
+[node name="ShadeMonster_two_wraiths_45" parent="encounters" unique_id=331820355 instance=ExtResource("17_dpptv")]
+z_index = 2
+position = Vector2(192, 216)
+encounter = ExtResource("18_05uvy")
+sprite_frames = ExtResource("19_wyv6e")
+
+[node name="ShadeMonster_two_wraiths_46" parent="encounters" unique_id=1135409395 instance=ExtResource("17_dpptv")]
+z_index = 2
+position = Vector2(-264, 216)
+encounter = ExtResource("18_05uvy")
+sprite_frames = ExtResource("19_wyv6e")
+
+[node name="ShadeMonster_walker_stalf" parent="encounters" unique_id=1161107267 instance=ExtResource("17_dpptv")]
+z_index = 2
+position = Vector2(264, -24)
+encounter = ExtResource("20_wn7qq")
+sprite_frames = ExtResource("19_wyv6e")
+
+[node name="ShadeMonster_walker_stalf2" parent="encounters" unique_id=1694512633 instance=ExtResource("17_dpptv")]
+z_index = 2
+position = Vector2(-24, 240)
+encounter = ExtResource("20_wn7qq")
+sprite_frames = ExtResource("19_wyv6e")
+
 [node name="npc_fence" type="StaticBody2D" parent="." unique_id=113849474]
-visible = false
 collision_layer = 4
 collision_mask = 0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="npc_fence" unique_id=1563028113]
-position = Vector2(-288, 576)
-polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
-
-[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="npc_fence" unique_id=1819689151]
-position = Vector2(-48, 792)
-polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
-
-[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="npc_fence" unique_id=1468199646]
-position = Vector2(-288, 792)
-polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
-
 [node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="npc_fence" unique_id=721778592]
 position = Vector2(-192, 696)
-polygon = PackedVector2Array(192, -552, 264, -552, 264, -528, 192, -528)
+polygon = PackedVector2Array(168, -600, 168, -624, 192, -624, 192, -600)
 
-[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="npc_fence" unique_id=767360445]
-position = Vector2(-504, 552)
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="npc_fence" unique_id=37134760]
+position = Vector2(-96, 696)
+polygon = PackedVector2Array(168, -600, 168, -624, 192, -624, 192, -600)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="npc_fence" unique_id=1819689151]
+position = Vector2(-36, 576)
 polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
 
-[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="npc_fence" unique_id=437398007]
-position = Vector2(672, -1152)
-polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="npc_fence" unique_id=16357359]
+position = Vector2(144, 624)
+polygon = PackedVector2Array(192, -576, 216, -576, 264, -576, 264, -552, 216, -552, 216, -528, 192, -528)
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="npc_fence" unique_id=2142293931]
-polygon = PackedVector2Array(528, -960, 528, -936, 552, -936, 552, -960)
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="npc_fence" unique_id=2110305400]
+position = Vector2(-384, 840)
+polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="npc_fence" unique_id=1415866343]
+position = Vector2(-432, 576)
+polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="npc_fence" unique_id=1489735526]
+position = Vector2(-480, 648)
+polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="npc_fence" unique_id=735164949]
+position = Vector2(-336, 648)
+polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1328635741]
 z_index = -3
@@ -559,6 +590,3 @@ z_index = -3
 material = ExtResource("13_g2f0m")
 position = Vector2(35, -12)
 texture = ExtResource("15_vhgfv")
-
-[node name="WanderingMonster" parent="." unique_id=331820355 instance=ExtResource("18_86vw7")]
-position = Vector2(-240, 0)

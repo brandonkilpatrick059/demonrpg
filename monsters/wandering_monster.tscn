@@ -4,8 +4,8 @@
 [ext_resource type="SpriteFrames" uid="uid://gtg01oeuhmbp" path="res://sprites/spritesheets/monsters/wandering_monster.tres" id="2_tbijv"]
 [ext_resource type="AudioStream" uid="uid://da17eh0trmqw8" path="res://audio/effects/wandering_demon.ogg" id="3_tbijv"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
-size = Vector2(48, 48)
+[sub_resource type="CircleShape2D" id="CircleShape2D_l3p1m"]
+radius = 30.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n3wst"]
 size = Vector2(24, 24)
@@ -18,12 +18,12 @@ script = ExtResource("1_tbijv")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=485845641]
 sprite_frames = ExtResource("2_tbijv")
 animation = &"left"
-frame_progress = 0.5401025
+frame_progress = 0.87430185
 offset = Vector2(12, -16)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1530527018]
 position = Vector2(12, -12)
-shape = SubResource("RectangleShape2D_cea73")
+shape = SubResource("CircleShape2D_l3p1m")
 
 [node name="Timer" type="Timer" parent="." unique_id=11880956]
 one_shot = true

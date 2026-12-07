@@ -21,7 +21,6 @@
 [ext_resource type="PackedScene" uid="uid://s6bftvancghb" path="res://battle/encounters/ghost_town/walker_stalf.tscn" id="19_1qaf8"]
 [ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="20_mn1fo"]
 [ext_resource type="PackedScene" uid="uid://b48rgwlctb6jg" path="res://mechanism/hole.tscn" id="21_1qaf8"]
-[ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="21_mn1fo"]
 [ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="23_l3p1m"]
 [ext_resource type="PackedScene" uid="uid://5p4stnatam7k" path="res://equip_items/equip_item_cloudy_cross.tscn" id="24_682j7"]
 
@@ -38,7 +37,7 @@ size = Vector2(24, 24)
 blend_mode = 1
 light_mode = 1
 
-[node name="ZoneCliffsHouseInteriorL2" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
+[node name="ZoneManorInteriorL2" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_c2tmy")
 zone_name = "Homestead Interior"
 zone_links = [NodePath("ZoneLink_L2_entrance"), NodePath("ZoneLink_L1_entrance"), NodePath("ZoneLink_L3_entrance")]
@@ -433,21 +432,21 @@ texture = ExtResource("12_c2tmy")
 
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 
-[node name="ShadeMonster_four_wraiths" parent="encounters" unique_id=331820355 instance=ExtResource("18_qm42l")]
-z_index = 2
-position = Vector2(360, 288)
-encounter = ExtResource("21_mn1fo")
-sprite_frames = ExtResource("20_mn1fo")
-
-[node name="ShadeMonster_four_wraiths2" parent="encounters" unique_id=428843361 instance=ExtResource("18_qm42l")]
-z_index = 2
-position = Vector2(-312, 240)
-encounter = ExtResource("21_mn1fo")
-sprite_frames = ExtResource("20_mn1fo")
-
-[node name="ShadeMonster_four_wraiths3" parent="encounters" unique_id=952055617 instance=ExtResource("18_qm42l")]
+[node name="ShadeMonster_walker_stalf" parent="encounters" unique_id=952055617 instance=ExtResource("18_qm42l")]
 z_index = 2
 position = Vector2(240, 0)
+encounter = ExtResource("19_1qaf8")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="ShadeMonster_walker_stalf2" parent="encounters" unique_id=331820355 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(-288, 288)
+encounter = ExtResource("19_1qaf8")
+sprite_frames = ExtResource("20_mn1fo")
+
+[node name="ShadeMonster_walker_stalf3" parent="encounters" unique_id=1580444656 instance=ExtResource("18_qm42l")]
+z_index = 2
+position = Vector2(360, 312)
 encounter = ExtResource("19_1qaf8")
 sprite_frames = ExtResource("20_mn1fo")
 

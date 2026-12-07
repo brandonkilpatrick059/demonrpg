@@ -77,3 +77,9 @@ res://sprites/spritesheets/effects/player_fall.tres
 res://scripts/character/monster/monster.gd
 res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L4.tscn
 res://locations/zone_manager_test.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L3.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L1.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior.tscn
+res://battle/encounters/ghost_town/two_wraiths.tscn
+res://battle/encounters/ghost_town/ruined_estate/two_wraiths_45hp.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L5.tscn
