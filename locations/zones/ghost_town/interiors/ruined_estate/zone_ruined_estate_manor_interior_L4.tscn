@@ -15,6 +15,7 @@
 [ext_resource type="Material" uid="uid://b114oh3fvdtx8" path="res://shaders/window_rain_material.tres" id="13_g8k0l"]
 [ext_resource type="Texture2D" uid="uid://dere1g0qquung" path="res://sprites/props/effects/window_light_square_2.png" id="14_in1gq"]
 [ext_resource type="PackedScene" uid="uid://dgqwt6wvryvk2" path="res://monsters/wandering_monster.tscn" id="15_e0ld4"]
+[ext_resource type="Texture2D" uid="uid://cicmq4ty7hb55" path="res://sprites/props/interior/open_book.png" id="15_po6r6"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="16_amiir"]
 [ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="16_po6r6"]
 
@@ -31,6 +32,9 @@ size = Vector2(24, 24)
 blend_mode = 1
 light_mode = 1
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ciavx"]
+size = Vector2(24, 24)
+
 [node name="ZoneManorL4" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_amiir")
 zone_name = "Homestead Interior"
@@ -46,13 +50,13 @@ tile_set = ExtResource("2_po6r6")
 [node name="TileMapLayer_furniture" type="TileMapLayer" parent="." unique_id=817401735]
 modulate = Color(0.41960785, 0.39607844, 0.38039216, 1)
 z_index = 1
-tile_map_data = PackedByteArray("AAD5/woAAAAAAAQAAAD6/woAAAABAAQAAAD5/wkAAAAAAAQAAAD6/wkAAAABAAQAAAD5/wgAAAAAAAQAAAD6/wgAAAABAAQAAAAKAAgAAAAAAAYAAAAJAAgAAAAAAAYAAAAIAAgAAAAAAAYAAAAHAAgAAAAAAAYAAAAKAAcAAAAAAAUAAAAJAAcAAAAAAAUAAAAIAAcAAAAAAAUAAAAHAAcAAAAAAAUAAAANAAgAAAAAAAYAAAAMAAgAAAAAAAYAAAANAAcAAAAAAAUAAAAMAAcAAAAAAAUAAAADAAIAAAAAAAUAAAADAAMAAAAAAAYAAAAEAAIAAAAAAAUAAAAEAAMAAAAAAAYAAAAFAAIAAAAAAAUAAAAFAAMAAAAAAAYAAAAGAAIAAAAAAAUAAAAGAAMAAAAAAAYAAAAHAAIAAAAAAAUAAAAHAAMAAAAAAAYAAAAIAAIAAAAAAAUAAAAIAAMAAAAAAAYAAAD//wIAAAAAAAUAAAD//wMAAAAAAAYAAAAAAAIAAAAAAAUAAAAAAAMAAAAAAAYAAAABAAIAAAAAAAUAAAABAAMAAAAAAAYAAAD3/wIAAAAAAAUAAAD3/wMAAAAAAAYAAAD4/wIAAAAAAAUAAAD4/wMAAAAAAAYAAAD5/wIAAAAAAAUAAAD5/wMAAAAAAAYAAAD6/wIAAAAAAAUAAAD6/wMAAAAAAAYAAAD7/wIAAAAAAAUAAAD7/wMAAAAAAAYAAADy/wIAAAAAAAUAAADy/wMAAAAAAAYAAADz/wIAAAAAAAUAAADz/wMAAAAAAAYAAAD0/wIAAAAAAAUAAAD0/wMAAAAAAAYAAAD1/wIAAAAAAAUAAAD1/wMAAAAAAAYAAAAKAAIAAAAAAAUAAAAKAAMAAAAAAAYAAAALAAIAAAAAAAUAAAALAAMAAAAAAAYAAAAMAAIAAAAAAAUAAAAMAAMAAAAAAAYAAAANAAIAAAAAAAUAAAANAAMAAAAAAAYAAAAOAAIAAAAAAAUAAAAOAAMAAAAAAAYAAAAQAAIAAAAAAAUAAAAQAAMAAAAAAAYAAAARAAIAAAAAAAUAAAARAAMAAAAAAAYAAAASAAIAAAAAAAUAAAASAAMAAAAAAAYAAAAQAP//AAAAAAQAAAAQAP7/AAAAAAQAAAAQAP3/AAAAAAQAAAAQAPz/AAAAAAQAAAA=")
+tile_map_data = PackedByteArray("AAD5/woAAAAAAAQAAAD6/woAAAABAAQAAAD5/wkAAAAAAAQAAAD6/wkAAAABAAQAAAD5/wgAAAAAAAQAAAD6/wgAAAABAAQAAAAKAAgAAAAAAAYAAAAJAAgAAAAAAAYAAAAIAAgAAAAAAAYAAAAHAAgAAAAAAAYAAAAKAAcAAAAAAAUAAAAJAAcAAAAAAAUAAAAIAAcAAAAAAAUAAAAHAAcAAAAAAAUAAAANAAgAAAAAAAYAAAAMAAgAAAAAAAYAAAANAAcAAAAAAAUAAAAMAAcAAAAAAAUAAAADAAIAAAAAAAUAAAADAAMAAAAAAAYAAAAEAAIAAAAAAAUAAAAEAAMAAAAAAAYAAAAFAAIAAAAAAAUAAAAFAAMAAAAAAAYAAAAGAAIAAAAAAAUAAAAGAAMAAAAAAAYAAAAHAAIAAAAAAAUAAAAHAAMAAAAAAAYAAAAIAAIAAAAAAAUAAAAIAAMAAAAAAAYAAAD//wIAAAAAAAUAAAD//wMAAAAAAAYAAAAAAAIAAAAAAAUAAAAAAAMAAAAAAAYAAAABAAIAAAAAAAUAAAABAAMAAAAAAAYAAAD3/wIAAAAAAAUAAAD3/wMAAAAAAAYAAAD4/wIAAAAAAAUAAAD4/wMAAAAAAAYAAAD5/wIAAAAAAAUAAAD5/wMAAAAAAAYAAAD6/wIAAAAAAAUAAAD6/wMAAAAAAAYAAAD7/wIAAAAAAAUAAAD7/wMAAAAAAAYAAADy/wIAAAAAAAUAAADy/wMAAAAAAAYAAADz/wIAAAAAAAUAAADz/wMAAAAAAAYAAAD0/wIAAAAAAAUAAAD0/wMAAAAAAAYAAAD1/wIAAAAAAAUAAAD1/wMAAAAAAAYAAAAKAAIAAAAAAAUAAAAKAAMAAAAAAAYAAAALAAIAAAAAAAUAAAALAAMAAAAAAAYAAAAMAAIAAAAAAAUAAAAMAAMAAAAAAAYAAAANAAIAAAAAAAUAAAANAAMAAAAAAAYAAAAOAAIAAAAAAAUAAAAOAAMAAAAAAAYAAAAQAAIAAAAAAAUAAAAQAAMAAAAAAAYAAAAQAP//AAAAAAQAAAAQAP7/AAAAAAQAAAAQAP3/AAAAAAQAAAAQAPz/AAAAAAQAAAAIAAkAAAADAAIAAAAJAAkAAAADAAIAABA=")
 tile_set = ExtResource("2_po6r6")
 
 [node name="TileMapLayer_furniture_above" type="TileMapLayer" parent="." unique_id=604856080]
 modulate = Color(0.41960785, 0.39607844, 0.38039216, 1)
 z_index = 5
-tile_map_data = PackedByteArray("AAAKAAgAAAAAAAYAAAAJAAgAAAAAAAYAAAAIAAgAAAAAAAYAAAAHAAgAAAAAAAYAAAAKAAcAAAAAAAUAAAAJAAcAAAAAAAUAAAAIAAcAAAAAAAUAAAAHAAcAAAAAAAUAAAANAAgAAAAAAAYAAAAMAAgAAAAAAAYAAAANAAcAAAAAAAUAAAAMAAcAAAAAAAUAAAADAAIAAAAAAAUAAAADAAMAAAAAAAYAAAAEAAIAAAAAAAUAAAAEAAMAAAAAAAYAAAAFAAIAAAAAAAUAAAAFAAMAAAAAAAYAAAAGAAIAAAAAAAUAAAAGAAMAAAAAAAYAAAAHAAIAAAAAAAUAAAAHAAMAAAAAAAYAAAAIAAIAAAAAAAUAAAAIAAMAAAAAAAYAAAD//wIAAAAAAAUAAAD//wMAAAAAAAYAAAAAAAIAAAAAAAUAAAAAAAMAAAAAAAYAAAABAAIAAAAAAAUAAAABAAMAAAAAAAYAAAD3/wIAAAAAAAUAAAD3/wMAAAAAAAYAAAD4/wIAAAAAAAUAAAD4/wMAAAAAAAYAAAD5/wIAAAAAAAUAAAD5/wMAAAAAAAYAAAD6/wIAAAAAAAUAAAD6/wMAAAAAAAYAAAD7/wIAAAAAAAUAAAD7/wMAAAAAAAYAAADy/wIAAAAAAAUAAADy/wMAAAAAAAYAAADz/wIAAAAAAAUAAADz/wMAAAAAAAYAAAD0/wIAAAAAAAUAAAD0/wMAAAAAAAYAAAD1/wIAAAAAAAUAAAD1/wMAAAAAAAYAAAAKAAIAAAAAAAUAAAAKAAMAAAAAAAYAAAALAAIAAAAAAAUAAAALAAMAAAAAAAYAAAAMAAIAAAAAAAUAAAAMAAMAAAAAAAYAAAANAAIAAAAAAAUAAAANAAMAAAAAAAYAAAAOAAIAAAAAAAUAAAAOAAMAAAAAAAYAAAAQAAIAAAAAAAUAAAAQAAMAAAAAAAYAAAARAAIAAAAAAAUAAAARAAMAAAAAAAYAAAASAAIAAAAAAAUAAAASAAMAAAAAAAYAAAAPAAIAAAAAAAUAAAD8/wMAAAAAAAYAAAD9/wMAAAAAAAYAAAD+/wMAAAAAAAYAAAD+/wIAAAAAAAUAAAD9/wIAAAAAAAUAAAD8/wIAAAAAAAUAAAA=")
+tile_map_data = PackedByteArray("AAAKAAgAAAAAAAYAAAAJAAgAAAAAAAYAAAAIAAgAAAAAAAYAAAAHAAgAAAAAAAYAAAAKAAcAAAAAAAUAAAAJAAcAAAAAAAUAAAAIAAcAAAAAAAUAAAAHAAcAAAAAAAUAAAANAAgAAAAAAAYAAAAMAAgAAAAAAAYAAAANAAcAAAAAAAUAAAAMAAcAAAAAAAUAAAADAAIAAAAAAAUAAAADAAMAAAAAAAYAAAAEAAIAAAAAAAUAAAAEAAMAAAAAAAYAAAAFAAIAAAAAAAUAAAAFAAMAAAAAAAYAAAAGAAIAAAAAAAUAAAAGAAMAAAAAAAYAAAAHAAIAAAAAAAUAAAAHAAMAAAAAAAYAAAAIAAIAAAAAAAUAAAAIAAMAAAAAAAYAAAD//wIAAAAAAAUAAAD//wMAAAAAAAYAAAAAAAIAAAAAAAUAAAAAAAMAAAAAAAYAAAABAAIAAAAAAAUAAAABAAMAAAAAAAYAAAD3/wIAAAAAAAUAAAD3/wMAAAAAAAYAAAD4/wIAAAAAAAUAAAD4/wMAAAAAAAYAAAD5/wIAAAAAAAUAAAD5/wMAAAAAAAYAAAD6/wIAAAAAAAUAAAD6/wMAAAAAAAYAAAD7/wIAAAAAAAUAAAD7/wMAAAAAAAYAAADy/wIAAAAAAAUAAADy/wMAAAAAAAYAAADz/wIAAAAAAAUAAADz/wMAAAAAAAYAAAD0/wIAAAAAAAUAAAD0/wMAAAAAAAYAAAD1/wIAAAAAAAUAAAD1/wMAAAAAAAYAAAAKAAIAAAAAAAUAAAAKAAMAAAAAAAYAAAALAAIAAAAAAAUAAAALAAMAAAAAAAYAAAAMAAIAAAAAAAUAAAAMAAMAAAAAAAYAAAANAAIAAAAAAAUAAAANAAMAAAAAAAYAAAAOAAIAAAAAAAUAAAAOAAMAAAAAAAYAAAAQAAIAAAAAAAUAAAAQAAMAAAAAAAYAAAAPAAIAAAAAAAUAAAD8/wMAAAAAAAYAAAD9/wMAAAAAAAYAAAD+/wMAAAAAAAYAAAD+/wIAAAAAAAUAAAD9/wIAAAAAAAUAAAD8/wIAAAAAAAUAAAA=")
 tile_set = ExtResource("2_po6r6")
 
 [node name="TileMapLayer_structure" type="TileMapLayer" parent="." unique_id=1445700568]
@@ -179,7 +183,7 @@ position = Vector2(264, 384)
 [node name="walls" type="StaticBody2D" parent="." unique_id=567641062]
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="walls" unique_id=486418305]
-polygon = PackedVector2Array(-336, 24, -240, 24, -240, 96, -336, 96, -336, 144, -264, 144, -264, 312, -120, 312, -120, 288.0198, -192, 288, -192, 264, -192, 168, -168, 168, -168, 264, -120, 263.84622, -120, 144, -72, 144, -72, 192, -72, 264, -48, 264, -48, 144, 0, 144, 0, 96, -216, 96, -216, 24, 0, 24, 48, 24, 48, 144, 120, 144, 120, 264, 143.98347, 264, 144, 144, 168, 144, 264, 144, 264, 216, 168, 216, 168, 264, 168, 312, 336, 312, 336, 216, 288, 216, 288, 144, 384, 144, 384, 312, 384, 360, 336, 360, 168, 360, 48, 360, -48, 360, -72, 360, -120, 360, -264, 360, -384, 360, -384, 312, -384, 24, -384, -96, -96, -96, 0, -96, 312, -96, 336, -96, 360, -96, 360, -144, 384, -144, 432, -144, 432, -120, 432, 24, 432, 96, 432, 144, 432, 240, 408, 240, 384, 240, 384, 144, 408, 144, 408, 96, 384, 96, 384, 24, 408, 24, 408, -120, 384, -120, 384, -96, 384, -72, 384, 0, 360, 0, 360, -48, 336, -48, 336, 24, 360, 24, 360, 96, 336, 96, 312, 96, 240, 96, 240, 24, 288, 24, 288, -48, 0, -48, -25.195969, -48, -96, -48, -120, -48, -336, -48)
+polygon = PackedVector2Array(-336, 24, -240, 24, -240, 96, -336, 96, -336, 144, -264, 144, -264, 312, -120, 312, -120, 288.0198, -192, 288, -192, 264, -192, 168, -168, 168, -168, 264, -120, 263.84622, -120, 144, -72, 144, -72, 192, -72, 264, -48, 264, -48, 144, 0, 144, 0, 96, -216, 96, -216, 24, 0, 24, 48, 24, 48, 144, 120, 144, 120, 264, 143.98347, 264, 144, 144, 168, 144, 264, 144, 264, 216, 240.07841, 216, 240, 240, 192, 240, 190.8831, 216, 168, 216, 168, 264, 168, 312, 336, 312, 336, 216, 288, 216, 288, 144, 384, 144, 384, 312, 384, 360, 336, 360, 168, 360, 48, 360, -48, 360, -72, 360, -120, 360, -264, 360, -384, 360, -384, 312, -384, 24, -384, -96, -96, -96, 0, -96, 312, -96, 336, -96, 360, -96, 360, -144, 384, -144, 432, -144, 432, -120, 432, 24, 432, 96, 432, 144, 432, 240, 408, 240, 384, 240, 384, 144, 408, 144, 408, 96, 384, 96, 384, 24, 408, 24, 408, -120, 384, -120, 384, -96, 384, -72, 384, 0, 360, 0, 360, -48, 336, -48, 336, 24, 360, 24, 360, 96, 336, 96, 312, 96, 240, 96, 240, 24, 288, 24, 288, -48, 0, -48, -25.195969, -48, -96, -48, -120, -48, -336, -48)
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="walls" unique_id=495966837]
 polygon = PackedVector2Array(72, 24, 216, 24, 216, 96, 72, 96)
@@ -488,6 +492,65 @@ texture = ExtResource("14_in1gq")
 offset = Vector2(12, 0)
 
 [node name="props" type="Node2D" parent="." unique_id=50303566]
+
+[node name="interactable_area_book_bedroom" type="StaticBody2D" parent="props" unique_id=671020372 node_paths=PackedStringArray("scripts")]
+z_index = 2
+position = Vector2(168, 216)
+script = ExtResource("10_qe5vw")
+scripts = [NodePath("play_texts2")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="props/interactable_area_book_bedroom" unique_id=78502649]
+position = Vector2(36, 12)
+shape = SubResource("RectangleShape2D_ciavx")
+
+[node name="play_texts2" type="Node" parent="props/interactable_area_book_bedroom" unique_id=1769141039 node_paths=PackedStringArray("texts")]
+script = ExtResource("11_naywy")
+texts = [NodePath("text"), NodePath("text2"), NodePath("text4"), NodePath("text6"), NodePath("text3"), NodePath("text5"), NodePath("text7"), NodePath("text8")]
+
+[node name="text" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=184606731]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["(The paper is yellow and faded)"])
+
+[node name="text2" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=1670613902]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["(It looks like pages from an old journal)"])
+
+[node name="text4" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=192088519]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["\"There's rumors that my father will 'negotiate' with those filthy miners.\""])
+
+[node name="text6" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=896904058]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["\"He seemed like he was actually considering it!\""])
+
+[node name="text3" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=1181568307]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["\"I told him I would never forgive him if he 'negotiated' with Daisy's murderers!!\""])
+
+[node name="text5" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=134743815]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["\"He assured me tomorrow the guards will kick those cretins out of their shacks-\""])
+
+[node name="text7" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=417964392]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["\"And drive them by rifle point all the way down the mountain.\""])
+
+[node name="text8" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=1252881942]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["(I can't make out the rest)"])
+
+[node name="open_book" type="Sprite2D" parent="props/interactable_area_book_bedroom" unique_id=1696513382]
+position = Vector2(24, 0)
+texture = ExtResource("15_po6r6")
+offset = Vector2(12, 4)
 
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 

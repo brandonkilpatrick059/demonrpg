@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://bscbdlp6wgqmp" path="res://sprites/props/effects/window_light_thin_2.png" id="14_ycsho"]
 [ext_resource type="Texture2D" uid="uid://c4uv3gsqh22yj" path="res://sprites/props/effects/window_light_2.png" id="15_vhgfv"]
 [ext_resource type="Texture2D" uid="uid://b05hw6bxku7lq" path="res://sprites/props/effects/window_light.png" id="16_diwhs"]
+[ext_resource type="Texture2D" uid="uid://cicmq4ty7hb55" path="res://sprites/props/interior/open_book.png" id="17_05uvy"]
 [ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="17_dpptv"]
 [ext_resource type="Texture2D" uid="uid://c6jnntedi6fe4" path="res://sprites/props/effects/window_light_thin.png" id="17_ffyr7"]
 [ext_resource type="PackedScene" uid="uid://dytdodqvv1pso" path="res://battle/encounters/ghost_town/ruined_estate/two_wraiths_45hp.tscn" id="18_05uvy"]
@@ -34,6 +35,9 @@ size = Vector2(24, 24)
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_nuh74"]
 blend_mode = 1
 light_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wyv6e"]
+size = Vector2(24, 24)
 
 [node name="ZoneManorInteriorL3" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_dpptv")
@@ -473,6 +477,139 @@ energy = 0.8
 texture = ExtResource("16_diwhs")
 
 [node name="props" type="Node2D" parent="." unique_id=50303566]
+
+[node name="interactable_area_book_office_1" type="StaticBody2D" parent="props" unique_id=524943519 node_paths=PackedStringArray("scripts")]
+z_index = 2
+position = Vector2(-288, -48)
+script = ExtResource("10_37dgj")
+scripts = [NodePath("play_texts2")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="props/interactable_area_book_office_1" unique_id=859281352]
+position = Vector2(36, 12)
+shape = SubResource("RectangleShape2D_wyv6e")
+
+[node name="play_texts2" type="Node" parent="props/interactable_area_book_office_1" unique_id=1134830150 node_paths=PackedStringArray("texts")]
+script = ExtResource("11_5j55s")
+texts = [NodePath("text"), NodePath("text2"), NodePath("text4"), NodePath("text6"), NodePath("text3"), NodePath("text5"), NodePath("text7"), NodePath("text8"), NodePath("text9")]
+
+[node name="text" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=292694360]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["(The paper is yellow and covered in dirt)"])
+
+[node name="text2" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=1259900233]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["(It looks like pages from an old journal)"])
+
+[node name="text4" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=972248202]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"The unthinkable happened today.\""])
+
+[node name="text6" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=834817021]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"I would never have believed it if I didn't see it with my own eyes.\""])
+
+[node name="text3" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=201584704]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"Those infernal miners have been digging tunnels between their houses-\""])
+
+[node name="text5" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=1543070996]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"No doubt trying to escape the watchful eyes of my guards.\""])
+
+[node name="text7" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=1579797136]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"But that's not the worst of it...\""])
+
+[node name="text8" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=105739710]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["(it cuts off)"])
+
+[node name="text9" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=415725299]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["(the next part is missing)"])
+
+[node name="open_book" type="Sprite2D" parent="props/interactable_area_book_office_1" unique_id=1991086916]
+position = Vector2(24, 0)
+texture = ExtResource("17_05uvy")
+offset = Vector2(12, 4)
+
+[node name="interactable_area_book_office_2" type="StaticBody2D" parent="props" unique_id=392687304 node_paths=PackedStringArray("scripts")]
+z_index = 2
+position = Vector2(-168, -48)
+script = ExtResource("10_37dgj")
+scripts = [NodePath("play_texts2")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="props/interactable_area_book_office_2" unique_id=1382115939]
+position = Vector2(36, 12)
+shape = SubResource("RectangleShape2D_wyv6e")
+
+[node name="play_texts2" type="Node" parent="props/interactable_area_book_office_2" unique_id=1745625107 node_paths=PackedStringArray("texts")]
+script = ExtResource("11_5j55s")
+texts = [NodePath("text"), NodePath("text2"), NodePath("text4"), NodePath("text6"), NodePath("text3"), NodePath("text5"), NodePath("text7"), NodePath("text8"), NodePath("text9"), NodePath("text10")]
+
+[node name="text" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=2007638015]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["(The paper is yellow and faded)"])
+
+[node name="text2" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=1453518820]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["(It looks like pages from an old journal)"])
+
+[node name="text4" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=1985337583]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"The miners dug a tunnel into the stables during last night's snowstorm-\""])
+
+[node name="text6" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=262120282]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"And slaughtered my horses.\""])
+
+[node name="text3" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=846761083]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"The lowlifes [color=red]ATE[/color] every single one of them.\""])
+
+[node name="text5" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=652799539]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"Even [color=red]My Daughter's[/color] precious Daisy.\""])
+
+[node name="text7" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=116669552]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"The butchered carcasses were dumped by the front door to rot in the snow.\""])
+
+[node name="text8" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=1712914955]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"I tried to warn [color=red]My Daughter[/color] before she saw Daisy like that-\""])
+
+[node name="text9" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=466597186]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["\"But I was too late.\""])
+
+[node name="text10" type="Node" parent="props/interactable_area_book_office_2/play_texts2" unique_id=1980780994]
+script = ExtResource("12_tq3q0")
+language_map = Array[String](["english"])
+text = Array[String](["(I can't make out the rest)"])
+
+[node name="open_book" type="Sprite2D" parent="props/interactable_area_book_office_2" unique_id=361245835]
+position = Vector2(24, 0)
+texture = ExtResource("17_05uvy")
+offset = Vector2(12, 4)
 
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 
