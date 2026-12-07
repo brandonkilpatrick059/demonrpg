@@ -84,3 +84,13 @@ res://scripts/battle_system/buffs/battle_buff.gd
 res://locations/zones/ghost_town/zone_ghost_town.tscn
 res://sprites/spritesheets/equip_items/iron_cross.tres
 res://equip_items/equip_item_iron_cross.tscn
+res://npc/npc_old_man.tscn
+res://locations/zone_manager_test.tscn
+res://scripts/character/monster/monster.gd
+res://familiars/base/L3_geist.tscn
+res://sprites/spritesheets/familiars/L3_geist.tres
+res://battle/encounters/ghost_town/ruined_estate/geist_encounter.tscn
+res://grimoire/familiar_roster.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L4.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L5.tscn
+res://scripts/battle_system/battle_system_manager.gd

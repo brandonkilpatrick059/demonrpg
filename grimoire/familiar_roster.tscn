@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="19_q1kid"]
 [ext_resource type="PackedScene" uid="uid://d3i3ig2xho7fb" path="res://familiars/base/unknown.tscn" id="20_hsxns"]
 [ext_resource type="Script" uid="uid://dp20msu5qynda" path="res://scripts/utility/save_load_manager.gd" id="21_aoko8"]
+[ext_resource type="PackedScene" uid="uid://nguc05nbr7sn" path="res://familiars/base/L3_geist.tscn" id="24_1dgur"]
 
 [node name="FamiliarRoster" type="Node2D" unique_id=584300725 groups=["familiar_roster"]]
 visible = false
@@ -83,3 +84,5 @@ magic = 1
 [node name="L1ghost" parent="roster" unique_id=528598057 instance=ExtResource("18_rydoc")]
 
 [node name="L2wraith" parent="roster" unique_id=674971119 instance=ExtResource("19_q1kid")]
+
+[node name="L3geist" parent="roster" unique_id=1856982998 instance=ExtResource("24_1dgur")]

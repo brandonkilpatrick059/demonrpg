@@ -17,10 +17,10 @@
 [ext_resource type="PackedScene" uid="uid://dgqwt6wvryvk2" path="res://monsters/wandering_monster.tscn" id="15_e0ld4"]
 [ext_resource type="Texture2D" uid="uid://cicmq4ty7hb55" path="res://sprites/props/interior/open_book.png" id="15_po6r6"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="16_amiir"]
-[ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="16_po6r6"]
 [ext_resource type="PackedScene" uid="uid://byavvlpqosaqa" path="res://item/state_item.tscn" id="16_ru8wh"]
 [ext_resource type="Texture2D" uid="uid://82x7n3b00e03" path="res://sprites/items/key.png" id="17_hfeh4"]
 [ext_resource type="Texture2D" uid="uid://iuuvryq1e1qm" path="res://sprites/items/photograph.png" id="18_qe5vw"]
+[ext_resource type="PackedScene" uid="uid://bpwckup813qhn" path="res://battle/encounters/ghost_town/ruined_estate/geist_encounter.tscn" id="20_qe5vw"]
 [ext_resource type="PackedScene" uid="uid://e2i2meuppwbb" path="res://mechanism/locked_door.tscn" id="21_hfeh4"]
 [ext_resource type="Script" uid="uid://b688cwvrpugwh" path="res://scripts/utility/script_area.gd" id="22_3b0cd"]
 [ext_resource type="Script" uid="uid://d226twibnsv4w" path="res://scripts/utility/run_scripts/run_gate.gd" id="23_qe5vw"]
@@ -637,7 +637,7 @@ polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
 polygon = PackedVector2Array(528, -960, 528, -936, 552, -936, 552, -960)
 
 [node name="WanderingMonster" parent="." unique_id=331820355 instance=ExtResource("15_e0ld4")]
-encounter = ExtResource("16_po6r6")
+encounter = ExtResource("20_qe5vw")
 
 [node name="wander_points" type="Node2D" parent="." unique_id=400446298]
 

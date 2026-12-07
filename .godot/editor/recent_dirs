@@ -1,3 +1,4 @@
+res://sprites/spritesheets/familiars/
 res://sprites/spritesheets/equip_items/
 res://sprites/spritesheets/props/interior/
 res://sprites/spritesheets/monsters/
@@ -8,7 +9,6 @@ res://shaders/
 res://scripts/utility/
 res://sprites/spritesheets/props/structure/
 res://sprites/
-res://sprites/spritesheets/familiars/
 res://scripts/interface/
 res://interface/
 res://scripts/grimoire/

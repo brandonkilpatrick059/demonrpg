@@ -12,8 +12,8 @@
 [ext_resource type="Script" uid="uid://vwa6870wpx2h" path="res://scripts/utility/interactable_script_area.gd" id="10_slqmk"]
 [ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="11_mkaxp"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="12_b8b4n"]
+[ext_resource type="PackedScene" uid="uid://bpwckup813qhn" path="res://battle/encounters/ghost_town/ruined_estate/geist_encounter.tscn" id="14_pu0t7"]
 [ext_resource type="PackedScene" uid="uid://dgqwt6wvryvk2" path="res://monsters/wandering_monster.tscn" id="15_a8inn"]
-[ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="16_c8qe3"]
 [ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="16_tweu7"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="17_ayxl6"]
 [ext_resource type="PackedScene" uid="uid://blrg20t21xa27" path="res://equip_items/equip_item_ghost_blade.tscn" id="17_pu0t7"]
@@ -195,7 +195,7 @@ text = Array[String](["(I only see my reflection when I lift the lantern up to t
 
 [node name="WanderingMonster" parent="." unique_id=331820355 instance=ExtResource("15_a8inn")]
 position = Vector2(-24, 312)
-encounter = ExtResource("16_c8qe3")
+encounter = ExtResource("14_pu0t7")
 
 [node name="wander_points" type="Node2D" parent="." unique_id=2126146597]
 

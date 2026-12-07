@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bpwckup813qhn"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_ftasd"]
+[ext_resource type="AudioStream" uid="uid://dca1kypkrmcab" path="res://audio/music/battle_3.ogg" id="2_5k1ib"]
+[ext_resource type="PackedScene" uid="uid://nguc05nbr7sn" path="res://familiars/base/L3_geist.tscn" id="3_3xhfs"]
+
+[node name="GeistEncounter" type="Node2D" unique_id=1613970360 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_ftasd")
+opponents = [NodePath("L3geist")]
+music = ExtResource("2_5k1ib")
+can_escape = false
+
+[node name="L3geist" parent="." unique_id=1657065563 instance=ExtResource("3_3xhfs")]
+max_hp = 200
+current_hp = 200
+attack = 20
+speed = 10
+level = 3
+action_cadence_0 = Array[String](["MAGEYE", "LIGHT", "SLICE", "SLICE", "SLICE", "SLICE"])

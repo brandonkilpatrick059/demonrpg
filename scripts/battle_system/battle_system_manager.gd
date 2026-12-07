@@ -1204,7 +1204,7 @@ func opponent_select_two_adjacent_targets(potential_targets : Array[Familiar]) -
 	if(preferred_target_indexes.size() > 0):
 		target_index = preferred_target_indexes[randi_range(0,preferred_target_indexes.size()-1)]
 	else:
-		target_index = randi_range(0,potential_targets.size())
+		target_index = randi_range(0,potential_targets.size()-1)
 	var ret_array : Array[Familiar] = []
 	var root_target : Familiar = potential_targets[target_index]
 	ret_array.append(root_target)

@@ -213,7 +213,7 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="queue_3" type="Node" parent="dialog" unique_id=349656126 node_paths=PackedStringArray("texts")]
 script = ExtResource("5_wvddu")
-texts = [NodePath("Text"), NodePath("Text2"), NodePath("Text3"), NodePath("Text4"), NodePath("Text5"), NodePath("Text6")]
+texts = [NodePath("Text"), NodePath("Text2"), NodePath("Text3"), NodePath("Text4"), NodePath("Text5"), NodePath("Text6"), NodePath("Text7")]
 
 [node name="Text" type="Node" parent="dialog/queue_3" unique_id=143133061]
 script = ExtResource("6_o8uqu")
@@ -253,7 +253,13 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text6" type="Node" parent="dialog/queue_3" unique_id=220261849]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["Back before the mines dried up and it became a [color=blue]Ghost Town[/color]."])
+text = Array[String](["Back before the winter of '22."])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="Text7" type="Node" parent="dialog/queue_3" unique_id=1159264132]
+script = ExtResource("6_o8uqu")
+language_map = Array[String](["english"])
+text = Array[String](["It's been a [color=blue]Ghost Town[/color] since then..."])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="queue_4" type="Node" parent="dialog" unique_id=923039004 node_paths=PackedStringArray("texts")]
