@@ -16,4 +16,4 @@ current_hp = 200
 attack = 20
 speed = 10
 level = 3
-action_cadence_0 = Array[String](["MAGEYE", "LIGHT", "SLICE", "SLICE", "SLICE", "SLICE"])
+action_cadence_0 = Array[String](["LIGHT", "LIGHT", "SLICE", "SLICE", "SLICE", "SLICE"])

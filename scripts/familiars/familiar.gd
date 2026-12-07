@@ -557,10 +557,16 @@ func kill(return_sigil : bool = true):
 	if(battle_sys_ref != null):
 		battle_sys_ref.shake_camera_ratio(0.6)
 
+func clean_energy_buffs():
+	while(energy_buffs.has(null)):
+		energy_buffs.erase(null)
+
 func add_energy(energy : int) -> int:
+	clean_energy_buffs()
 	var add_amount = energy
 	for buff in energy_buffs:
-		add_amount = buff.apply_buff_energy(add_amount,self)
+		if(buff != null):
+			add_amount = buff.apply_buff_energy(add_amount,self)
 	current_energy = current_energy + add_amount
 	if(current_energy > max_energy):
 		current_energy = max_energy

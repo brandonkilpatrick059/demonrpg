@@ -3,12 +3,15 @@ extends BattleAction
 var announced_magic : bool = false
 var cast_magic : bool = false
 
-var announcment_english : String = "[TEAM][ACTOR] favors [TEAM2][TARGET]"
+var announcment_english : String = "[TEAM][ACTOR] prepares [TEAM][TARGET]"
+var announcment_english_reflexive : String = "[TEAM][ACTOR] prepares itself"
 
 var battle_sys_ref : BattleSystemManager
 
 func get_announcement(actor : Familiar, target : Familiar) -> String:
 	var announcement : String = announcment_english
+	if(actor == target):
+		announcement = announcment_english_reflexive
 	var ret_string = announcement.replace("[ACTOR]",actor.get_familiar_name())
 	ret_string = ret_string.replace("[TARGET]",target.get_familiar_name())
 	var team : String = ""

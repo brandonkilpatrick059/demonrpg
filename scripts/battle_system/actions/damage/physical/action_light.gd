@@ -6,11 +6,15 @@ var made_heal : bool = false
 var battle_sys_ref : BattleSystemManager
 
 var announcment_english : String = "[TEAM][ACTOR] illuminates [TEAM][TARGET]"
+var announcment_english_reflexive : String = "[TEAM][ACTOR] illuminates itself"
 
 var energy_add : int = 2
 
 func get_announcement(actor : Familiar, target : Familiar) -> String:
-	var ret_string = announcment_english.replace("[ACTOR]",actor.get_familiar_name())
+	var announcement = announcment_english
+	if(actor == target):
+		announcement = announcment_english_reflexive
+	var ret_string = announcement.replace("[ACTOR]",actor.get_familiar_name())
 	ret_string = ret_string.replace("[TARGET]",target.get_familiar_name())
 	var team : String = ""
 	if (actor.is_hostile()):

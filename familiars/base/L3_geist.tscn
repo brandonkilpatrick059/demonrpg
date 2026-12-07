@@ -4,7 +4,6 @@
 [ext_resource type="SpriteFrames" uid="uid://cy1mjnjd6jfh2" path="res://sprites/spritesheets/familiars/L3_geist.tres" id="2_2iso8"]
 [ext_resource type="PackedScene" uid="uid://dp3w8es7pgt6h" path="res://battle/actions/action_attack.tscn" id="3_2iso8"]
 [ext_resource type="PackedScene" uid="uid://crvk28vjomaix" path="res://battle/actions/action_slice.tscn" id="4_2iso8"]
-[ext_resource type="PackedScene" uid="uid://dgsqlocll80sk" path="res://battle/actions/action_mageye.tscn" id="5_bnmdd"]
 [ext_resource type="PackedScene" uid="uid://dm5gdxe8vvhiq" path="res://familiars/familiar_types/type_incorporeal.tscn" id="5_oj481"]
 [ext_resource type="PackedScene" uid="uid://ce14xia2u1tso" path="res://battle/actions/action_light.tscn" id="6_oj481"]
 
@@ -26,7 +25,7 @@ level = 2
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1445148604]
 sprite_frames = ExtResource("2_2iso8")
 animation = &"attack"
-frame_progress = 0.85564953
+frame_progress = 0.41120675
 
 [node name="actions" type="Node" parent="." unique_id=81841734]
 
@@ -34,8 +33,6 @@ frame_progress = 0.85564953
 opponent_choice_weight = 0.5
 
 [node name="ActionSlice" parent="actions" unique_id=226196442 instance=ExtResource("4_2iso8")]
-
-[node name="MagEye" parent="actions" unique_id=440088239 instance=ExtResource("5_bnmdd")]
 
 [node name="Light" parent="actions" unique_id=1680301395 instance=ExtResource("6_oj481")]
 
