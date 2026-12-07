@@ -17,8 +17,10 @@
 [ext_resource type="Texture2D" uid="uid://iphi2v0othgh" path="res://sprites/props/interior/bed.png" id="15_ix46m"]
 [ext_resource type="Texture2D" uid="uid://brsidydfchj4s" path="res://sprites/props/interior/shelf.png" id="16_oviiv"]
 [ext_resource type="Texture2D" uid="uid://b53ln4rammyg4" path="res://sprites/props/interior/table_overturned.png" id="17_oviiv"]
+[ext_resource type="PackedScene" uid="uid://byavvlpqosaqa" path="res://item/state_item.tscn" id="18_fhpdt"]
 [ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="18_qm42l"]
 [ext_resource type="PackedScene" uid="uid://cam847702142m" path="res://monsters/damned.tscn" id="18_yenrq"]
+[ext_resource type="Texture2D" uid="uid://82x7n3b00e03" path="res://sprites/items/key.png" id="19_mt2aa"]
 [ext_resource type="PackedScene" uid="uid://3ixai5xirk2i" path="res://battle/encounters/ghost_town/ruined_estate/four_worms.tscn" id="19_oviiv"]
 [ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="20_mn1fo"]
 [ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="21_cwxgc"]
@@ -220,7 +222,7 @@ text = Array[String](["(I only see my reflection when I lift the lantern up to t
 [node name="eye" type="AnimatedSprite2D" parent="props" unique_id=1601876281]
 position = Vector2(0, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5136023
+frame_progress = 0.20514163
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -228,7 +230,7 @@ random_frame = true
 [node name="eye2" type="AnimatedSprite2D" parent="props" unique_id=32391463]
 position = Vector2(48, 144)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.37559825
+frame_progress = 0.64862543
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -236,7 +238,7 @@ random_frame = true
 [node name="eye3" type="AnimatedSprite2D" parent="props" unique_id=1438958802]
 position = Vector2(-216, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.3713827
+frame_progress = 0.94148386
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -244,7 +246,7 @@ random_frame = true
 [node name="eye8" type="AnimatedSprite2D" parent="props" unique_id=1522027086]
 position = Vector2(-336, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.24304788
+frame_progress = 0.17396209
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -252,7 +254,7 @@ random_frame = true
 [node name="eye9" type="AnimatedSprite2D" parent="props" unique_id=469780004]
 position = Vector2(-288, 288)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.3713827
+frame_progress = 0.94148386
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -260,7 +262,7 @@ random_frame = true
 [node name="eye37" type="AnimatedSprite2D" parent="props" unique_id=1612542019]
 position = Vector2(-240, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.7997759
+frame_progress = 0.13776311
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -268,7 +270,7 @@ random_frame = true
 [node name="eye4" type="AnimatedSprite2D" parent="props" unique_id=1768466064]
 position = Vector2(-168, 24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.37559825
+frame_progress = 0.64862543
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -276,7 +278,7 @@ random_frame = true
 [node name="eye5" type="AnimatedSprite2D" parent="props" unique_id=789806033]
 position = Vector2(72, 0)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.6069035
+frame_progress = 0.45093897
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -284,7 +286,7 @@ random_frame = true
 [node name="eye6" type="AnimatedSprite2D" parent="props" unique_id=1045197608]
 position = Vector2(216, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.891973
+frame_progress = 0.91187346
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -292,7 +294,7 @@ random_frame = true
 [node name="eye21" type="AnimatedSprite2D" parent="props" unique_id=345550327]
 position = Vector2(0, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.38446045
+frame_progress = 0.8561926
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -300,7 +302,7 @@ random_frame = true
 [node name="eye22" type="AnimatedSprite2D" parent="props" unique_id=1427640357]
 position = Vector2(72, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.9920819
+frame_progress = 0.86712813
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -308,7 +310,7 @@ random_frame = true
 [node name="eye23" type="AnimatedSprite2D" parent="props" unique_id=2057623001]
 position = Vector2(96, 24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.24304788
+frame_progress = 0.17396209
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -316,7 +318,7 @@ random_frame = true
 [node name="eye24" type="AnimatedSprite2D" parent="props" unique_id=1703471312]
 position = Vector2(-72, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5542207
+frame_progress = 0.17368081
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -324,7 +326,7 @@ random_frame = true
 [node name="eye25" type="AnimatedSprite2D" parent="props" unique_id=738384806]
 position = Vector2(-192, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.3713827
+frame_progress = 0.94148386
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -332,7 +334,7 @@ random_frame = true
 [node name="eye26" type="AnimatedSprite2D" parent="props" unique_id=149241933]
 position = Vector2(192, 120)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5542207
+frame_progress = 0.17368081
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -340,7 +342,7 @@ random_frame = true
 [node name="eye27" type="AnimatedSprite2D" parent="props" unique_id=403771623]
 position = Vector2(336, 144)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.24709047
+frame_progress = 0.111870535
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -348,7 +350,7 @@ random_frame = true
 [node name="eye28" type="AnimatedSprite2D" parent="props" unique_id=1246444813]
 position = Vector2(384, 192)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.67481756
+frame_progress = 0.92775184
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -356,7 +358,7 @@ random_frame = true
 [node name="eye29" type="AnimatedSprite2D" parent="props" unique_id=860169733]
 position = Vector2(240, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.38446045
+frame_progress = 0.8561926
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -364,7 +366,7 @@ random_frame = true
 [node name="eye30" type="AnimatedSprite2D" parent="props" unique_id=164235186]
 position = Vector2(264, 24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.67481756
+frame_progress = 0.92775184
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -372,7 +374,7 @@ random_frame = true
 [node name="eye31" type="AnimatedSprite2D" parent="props" unique_id=1167916698]
 position = Vector2(192, 0)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.891973
+frame_progress = 0.91187346
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -380,7 +382,7 @@ random_frame = true
 [node name="eye7" type="AnimatedSprite2D" parent="props" unique_id=1231314925]
 position = Vector2(-168, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.6494927
+frame_progress = 0.21850604
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -388,7 +390,7 @@ random_frame = true
 [node name="eye11" type="AnimatedSprite2D" parent="props" unique_id=1215692323]
 position = Vector2(-48, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.7997759
+frame_progress = 0.13776311
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -396,7 +398,7 @@ random_frame = true
 [node name="eye12" type="AnimatedSprite2D" parent="props" unique_id=1641636442]
 position = Vector2(48, -24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.38446045
+frame_progress = 0.8561926
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -404,7 +406,7 @@ random_frame = true
 [node name="eye19" type="AnimatedSprite2D" parent="props" unique_id=158444746]
 position = Vector2(0, 216)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.37559825
+frame_progress = 0.64862543
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -412,7 +414,7 @@ random_frame = true
 [node name="eye20" type="AnimatedSprite2D" parent="props" unique_id=915581316]
 position = Vector2(144, 48)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.2305132
+frame_progress = 0.17366275
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -420,7 +422,7 @@ random_frame = true
 [node name="eye13" type="AnimatedSprite2D" parent="props" unique_id=1606881324]
 position = Vector2(216, 168)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5542207
+frame_progress = 0.17368081
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -428,7 +430,7 @@ random_frame = true
 [node name="eye14" type="AnimatedSprite2D" parent="props" unique_id=1458081935]
 position = Vector2(-72, 216)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.891973
+frame_progress = 0.91187346
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -436,7 +438,7 @@ random_frame = true
 [node name="eye32" type="AnimatedSprite2D" parent="props" unique_id=976325508]
 position = Vector2(120, 288)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.37559825
+frame_progress = 0.64862543
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -444,7 +446,7 @@ random_frame = true
 [node name="eye33" type="AnimatedSprite2D" parent="props" unique_id=118257875]
 position = Vector2(240, 240)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.38446045
+frame_progress = 0.8561926
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -452,7 +454,7 @@ random_frame = true
 [node name="eye34" type="AnimatedSprite2D" parent="props" unique_id=2084123429]
 position = Vector2(192, 288)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5542207
+frame_progress = 0.17368081
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -460,7 +462,7 @@ random_frame = true
 [node name="eye35" type="AnimatedSprite2D" parent="props" unique_id=188495665]
 position = Vector2(-168, 120)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.6069035
+frame_progress = 0.45093897
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -468,7 +470,7 @@ random_frame = true
 [node name="eye36" type="AnimatedSprite2D" parent="props" unique_id=1894529472]
 position = Vector2(-240, -24)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.38446045
+frame_progress = 0.8561926
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -476,7 +478,7 @@ random_frame = true
 [node name="eye15" type="AnimatedSprite2D" parent="props" unique_id=185325556]
 position = Vector2(360, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.6069035
+frame_progress = 0.45093897
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -484,7 +486,7 @@ random_frame = true
 [node name="eye16" type="AnimatedSprite2D" parent="props" unique_id=1217886162]
 position = Vector2(288, 264)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.9920819
+frame_progress = 0.86712813
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -492,7 +494,7 @@ random_frame = true
 [node name="eye17" type="AnimatedSprite2D" parent="props" unique_id=2017236148]
 position = Vector2(360, 72)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.38446045
+frame_progress = 0.8561926
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -500,7 +502,7 @@ random_frame = true
 [node name="eye18" type="AnimatedSprite2D" parent="props" unique_id=420951519]
 position = Vector2(336, 96)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.5136023
+frame_progress = 0.20514163
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -508,7 +510,7 @@ random_frame = true
 [node name="eye10" type="AnimatedSprite2D" parent="props" unique_id=1726313994]
 position = Vector2(336, 144)
 sprite_frames = ExtResource("13_qrmxa")
-frame_progress = 0.9920819
+frame_progress = 0.86712813
 offset = Vector2(12, 12)
 script = ExtResource("14_ng5b0")
 random_frame = true
@@ -531,6 +533,21 @@ offset = Vector2(12, 0)
 position = Vector2(-192, 288)
 texture = ExtResource("17_oviiv")
 offset = Vector2(24, 0)
+
+[node name="StateItemPickup_attic_key" parent="props" unique_id=1226598247 node_paths=PackedStringArray("pickup_texts") instance=ExtResource("18_fhpdt")]
+position = Vector2(-312, 240)
+gamestate_name = "MANOR_ATTIC"
+pickup_texts = [NodePath("Text")]
+
+[node name="key" type="Sprite2D" parent="props/StateItemPickup_attic_key" unique_id=216165796]
+texture = ExtResource("19_mt2aa")
+offset = Vector2(12, -16)
+
+[node name="Text" type="Node" parent="props/StateItemPickup_attic_key" unique_id=818764821]
+script = ExtResource("10_1qaf8")
+language_map = Array[String](["english"])
+text = Array[String](["(The key is labeled: \"Attic\")"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 

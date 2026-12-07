@@ -83,3 +83,9 @@ res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_mano
 res://battle/encounters/ghost_town/two_wraiths.tscn
 res://battle/encounters/ghost_town/ruined_estate/two_wraiths_45hp.tscn
 res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L5.tscn
+res://equip_items/equip_item_ghost_blade.tscn
+res://sprites/spritesheets/equip_items/dark_blade.tres
+res://item/state_item.tscn
+res://scripts/item/state_item_pickup.gd
+res://locations/zones/ghost_town/zone_ghost_town.tscn
+res://scripts/utility/script_area.gd

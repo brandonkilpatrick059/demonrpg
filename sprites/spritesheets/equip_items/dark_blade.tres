@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b4bhji73xtn3f"]
+
+[ext_resource type="Texture2D" uid="uid://v82cdxdnu38d" path="res://sprites/spritesheets/equip_items/dark_blade.png" id="1_l000c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_22em3"]
+atlas = ExtResource("1_l000c")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fa842"]
+atlas = ExtResource("1_l000c")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hsbl4"]
+atlas = ExtResource("1_l000c")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2d0u"]
+atlas = ExtResource("1_l000c")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxvw0"]
+atlas = ExtResource("1_l000c")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wfoa"]
+atlas = ExtResource("1_l000c")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_caw78"]
+atlas = ExtResource("1_l000c")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utyj6"]
+atlas = ExtResource("1_l000c")
+region = Rect2(224, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_22em3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fa842")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hsbl4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u2d0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kxvw0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wfoa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_caw78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utyj6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

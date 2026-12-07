@@ -14,7 +14,9 @@
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="12_b8b4n"]
 [ext_resource type="PackedScene" uid="uid://dgqwt6wvryvk2" path="res://monsters/wandering_monster.tscn" id="15_a8inn"]
 [ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="16_c8qe3"]
+[ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="16_tweu7"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="17_ayxl6"]
+[ext_resource type="PackedScene" uid="uid://blrg20t21xa27" path="res://equip_items/equip_item_ghost_blade.tscn" id="17_pu0t7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1qaf8"]
 size = Vector2(24, 24)
@@ -216,3 +218,11 @@ right = true
 position = Vector2(264, 24)
 down = true
 left = true
+
+[node name="EquipItemPickup_ghost_blade" parent="." unique_id=1226598247 node_paths=PackedStringArray("item") instance=ExtResource("16_tweu7")]
+position = Vector2(-144, 240)
+gamestate_name = "ITEM_MANOR_L5_1"
+item = NodePath("EquipItemGhostBlade")
+
+[node name="EquipItemGhostBlade" parent="EquipItemPickup_ghost_blade" unique_id=979938698 instance=ExtResource("17_pu0t7")]
+position = Vector2(336, -288)
