@@ -259,6 +259,11 @@ func actor_apply_type_item_buffs(pkg : BattlePkg) -> BattlePkg:
 							#add status buff
 							var add_buff = load(path).instantiate()
 							add_buff.set_source_and_target(pkg.actor,target)
+							var dmg_scale = buff.get_buff_phys_dmg_scale() 
+							if(dmg_scale > 0.0):
+								var target_index = pkg.get_targets().find(target)
+								var dmg = dmg_scale*new_final_damages[target_index]
+								add_buff.set_damage(dmg)
 							target.add_battle_buff(add_buff)
 			elif(pkg.get_damage_type() == BattleAction.DamageType.MAGIC):
 				if(buff.add_buff_magic_dmg() != ""):
@@ -268,6 +273,11 @@ func actor_apply_type_item_buffs(pkg : BattlePkg) -> BattlePkg:
 							#add status buff
 							var add_buff = load(path).instantiate()
 							add_buff.set_source_and_target(pkg.actor,target)
+							var dmg_scale = buff.get_buff_phys_dmg_scale() 
+							if(dmg_scale > 0.0):
+								var target_index = pkg.get_targets().find(target)
+								var dmg = dmg_scale*new_final_damages[target_index]
+								add_buff.set_damage(dmg)
 							target.add_battle_buff(add_buff)
 		pkg.set_final_damages(new_final_damages)
 	return pkg
@@ -451,6 +461,7 @@ func add_battle_buff(new_buff : BattleBuff):
 	if(not is_dead()):
 		clean_buffs_list()
 		var stacked : bool = false
+		var replace_buffs : Array[BattleBuff] = []
 		for buff in battle_buffs:
 			if buff != null:
 				if buff.get_type() == new_buff.get_type():

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d0hosismj2vbn" path="res://scripts/familiars/equip_item.gd" id="1_us76v"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="2_fsrny"]
-[ext_resource type="SpriteFrames" uid="uid://b7wadll2wh0m1" path="res://sprites/spritesheets/equip_items/sickly_fang.tres" id="2_wru6y"]
+[ext_resource type="SpriteFrames" uid="uid://cyxm4i8ax4j5h" path="res://sprites/spritesheets/equip_items/orange_fang.tres" id="2_wru6y"]
 [ext_resource type="Script" uid="uid://cuq15w51x46sv" path="res://scripts/familiars/type_item_sys/post_battle_buff.gd" id="3_wru6y"]
 
 [node name="EquipItemDevilFang" type="Node2D" unique_id=979938698 node_paths=PackedStringArray("name_text", "description_text", "post_battle_buffs")]
@@ -21,8 +21,9 @@ text = Array[String](["DEVIL FANG"])
 [node name="description" type="Node" parent="." unique_id=1495079430]
 script = ExtResource("2_fsrny")
 language_map = Array[String](["english"])
-text = Array[String](["[color=darkred]PHYSICAL DAMAGE[/color] ADDS [color=yellow] 3[/color][color=darkred] BLEED[/color]"])
+text = Array[String](["[color=darkred]PHYSICAL DAMAGE[/color] ADDS [color=yellow] 25%[/color][color=darkred] BLEED[/color]"])
 
 [node name="bleed_buff" type="Node" parent="." unique_id=1300610730]
 script = ExtResource("3_wru6y")
-add_buff_on_dealt_phys_dmg = "res://battle/actions/buffs/bleed_buff_effect_3.tscn"
+add_buff_on_dealt_phys_dmg = "res://battle/actions/buffs/bleed_buff_effect_blank.tscn"
+add_buff_phys_dmg_scale = 0.25

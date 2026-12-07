@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://e2i2meuppwbb"]
+
+[ext_resource type="Script" uid="uid://dp5wqjdvpnvqx" path="res://scripts/mechanism/gate.gd" id="1_ximkh"]
+[ext_resource type="SpriteFrames" uid="uid://cel4wb3fbypmt" path="res://sprites/spritesheets/props/structure/locked_door_gate.tres" id="2_ximkh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(24, 24)
+
+[node name="LockedDoor" type="Node2D" unique_id=1985675524]
+script = ExtResource("1_ximkh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1482740844]
+sprite_frames = ExtResource("2_ximkh")
+animation = &"closed"
+offset = Vector2(12, -12)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=968609869]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=575774807]
+position = Vector2(12, -12)
+shape = SubResource("RectangleShape2D_cea73")

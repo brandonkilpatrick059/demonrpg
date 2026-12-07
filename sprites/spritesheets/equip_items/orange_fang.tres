@@ -1,0 +1,53 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cyxm4i8ax4j5h"]
+
+[ext_resource type="Texture2D" uid="uid://cmh3ys0gth7p0" path="res://sprites/spritesheets/equip_items/orange_fang.png" id="1_hb4l7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_skasu"]
+atlas = ExtResource("1_hb4l7")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g3mbl"]
+atlas = ExtResource("1_hb4l7")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_50x7e"]
+atlas = ExtResource("1_hb4l7")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jid7c"]
+atlas = ExtResource("1_hb4l7")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rddp5"]
+atlas = ExtResource("1_hb4l7")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cqsco"]
+atlas = ExtResource("1_hb4l7")
+region = Rect2(160, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_skasu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g3mbl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_50x7e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jid7c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rddp5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cqsco")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

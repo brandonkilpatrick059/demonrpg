@@ -13,7 +13,7 @@ max_hp = 40
 current_hp = 40
 type = NodePath("TypeExcretion")
 level = 0
-experience = 2500
+experience = 1000
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=845359863]
 sprite_frames = ExtResource("2_my125")

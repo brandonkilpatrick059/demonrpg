@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d07g0nh8847ow"]
+
+[ext_resource type="Texture2D" uid="uid://c36d16apo1168" path="res://sprites/spritesheets/equip_items/iron_cross.png" id="1_qsxbl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5e1ti"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5x5mx"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ggwji"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_csvat"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0taf"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0jpb"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6d726"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgmna"]
+atlas = ExtResource("1_qsxbl")
+region = Rect2(96, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5e1ti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5x5mx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ggwji")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_csvat")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s0taf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0jpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6d726")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pgmna")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

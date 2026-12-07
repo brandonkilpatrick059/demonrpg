@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b5k1bk13hyfrl"]
+
+[ext_resource type="Script" uid="uid://d0hosismj2vbn" path="res://scripts/familiars/equip_item.gd" id="1_oy0u3"]
+[ext_resource type="SpriteFrames" uid="uid://b7wadll2wh0m1" path="res://sprites/spritesheets/equip_items/sickly_fang.tres" id="2_oy0u3"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="3_sd6tb"]
+[ext_resource type="Script" uid="uid://cuq15w51x46sv" path="res://scripts/familiars/type_item_sys/post_battle_buff.gd" id="4_xw5vg"]
+
+[node name="EquipItemSharpFang" type="Node2D" unique_id=979938698 node_paths=PackedStringArray("name_text", "description_text", "post_battle_buffs")]
+script = ExtResource("1_oy0u3")
+name_text = NodePath("name")
+description_text = NodePath("description")
+sprite_frames = ExtResource("2_oy0u3")
+post_battle_buffs = [NodePath("bleed_buff")]
+path_to_self = "res://equip_items/equip_item_sharp_fang.tscnfang"
+
+[node name="name" type="Node" parent="." unique_id=284124591]
+script = ExtResource("3_sd6tb")
+language_map = Array[String](["english"])
+text = Array[String](["SHARP FANG"])
+
+[node name="description" type="Node" parent="." unique_id=1495079430]
+script = ExtResource("3_sd6tb")
+language_map = Array[String](["english"])
+text = Array[String](["[color=darkred]PHYSICAL DAMAGE[/color] ADDS [color=yellow] 6[/color][color=darkred] BLEED[/color]"])
+
+[node name="bleed_buff" type="Node" parent="." unique_id=1300610730]
+script = ExtResource("4_xw5vg")
+add_buff_on_dealt_phys_dmg = "res://battle/actions/buffs/bleed_buff_effect_6.tscn"

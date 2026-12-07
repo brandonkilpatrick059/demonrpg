@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://k801nabskh5q"]
+
+[ext_resource type="Script" uid="uid://d0hosismj2vbn" path="res://scripts/familiars/equip_item.gd" id="1_l4wfx"]
+[ext_resource type="SpriteFrames" uid="uid://1bc7qphgj6xr" path="res://sprites/spritesheets/equip_items/teal_cross.tres" id="2_ql7dl"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="3_ybhxm"]
+[ext_resource type="Script" uid="uid://cuq15w51x46sv" path="res://scripts/familiars/type_item_sys/post_battle_buff.gd" id="4_l4wfx"]
+
+[node name="EquipItemIronCross" type="Node2D" unique_id=979938698 node_paths=PackedStringArray("name_text", "description_text", "post_battle_buffs", "post_heal_buffs")]
+script = ExtResource("1_l4wfx")
+name_text = NodePath("name")
+description_text = NodePath("description")
+sprite_frames = ExtResource("2_ql7dl")
+post_battle_buffs = [NodePath("ReduceMagicDmg")]
+post_heal_buffs = [NodePath("")]
+path_to_self = "res://equip_items/equip_item_iron_cross.tscn"
+
+[node name="name" type="Node" parent="." unique_id=284124591]
+script = ExtResource("3_ybhxm")
+language_map = Array[String](["english"])
+text = Array[String](["IRON CROSS"])
+
+[node name="description" type="Node" parent="." unique_id=1495079430]
+script = ExtResource("3_ybhxm")
+language_map = Array[String](["english"])
+text = Array[String](["[color=green]-30%[/color] [color=darkblue] MAGIC DAMAGE[/color]"])
+
+[node name="ReduceMagicDmg" type="Node" parent="." unique_id=704485485]
+script = ExtResource("4_l4wfx")
+magic_dmg_scale_add = -0.3
+metadata/_custom_type_script = "uid://cuq15w51x46sv"

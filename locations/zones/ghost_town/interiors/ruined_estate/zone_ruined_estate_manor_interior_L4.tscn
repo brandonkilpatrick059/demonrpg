@@ -20,6 +20,12 @@
 [ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="16_po6r6"]
 [ext_resource type="PackedScene" uid="uid://byavvlpqosaqa" path="res://item/state_item.tscn" id="16_ru8wh"]
 [ext_resource type="Texture2D" uid="uid://82x7n3b00e03" path="res://sprites/items/key.png" id="17_hfeh4"]
+[ext_resource type="Texture2D" uid="uid://iuuvryq1e1qm" path="res://sprites/items/photograph.png" id="18_qe5vw"]
+[ext_resource type="PackedScene" uid="uid://e2i2meuppwbb" path="res://mechanism/locked_door.tscn" id="21_hfeh4"]
+[ext_resource type="Script" uid="uid://b688cwvrpugwh" path="res://scripts/utility/script_area.gd" id="22_3b0cd"]
+[ext_resource type="Script" uid="uid://d226twibnsv4w" path="res://scripts/utility/run_scripts/run_gate.gd" id="23_qe5vw"]
+[ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="24_naywy"]
+[ext_resource type="AudioStream" uid="uid://kwmqoixr8qe" path="res://audio/effects/hit_1.ogg" id="25_qhva2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1qaf8"]
 size = Vector2(48, 24)
@@ -94,7 +100,7 @@ tile_set = ExtResource("4_ru8wh")
 [node name="TileMapLayer_effect" type="TileMapLayer" parent="." unique_id=1312739034]
 modulate = Color(0.24840015, 0.24840018, 0.24840015, 0.25882354)
 z_index = 1
-tile_map_data = PackedByteArray("AAAPAAMAAAAEAAAAAAA=")
+tile_map_data = PackedByteArray("AAAPAAMAAAAEAAAAAADy//7/AAAAAAEAAAALAP7/AAAAAAEAABALAAAAAAAAAAEAADDy/wAAAAAAAAEAACDy////AAAAAAIAAAALAP//AAAAAAIAABAKAP7/AAAAAAIAAEAJAP7/AAAAAAIAAEAIAP7/AAAAAAIAAEAHAP7/AAAAAAIAAEAGAP7/AAAAAAIAAEAFAP7/AAAAAAIAAEAEAP7/AAAAAAIAAEADAP7/AAAAAAIAAEACAP7/AAAAAAIAAEABAP7/AAAAAAIAAEAAAP7/AAAAAAIAAED///7/AAAAAAIAAED+//7/AAAAAAIAAED9//7/AAAAAAIAAED8//7/AAAAAAIAAED7//7/AAAAAAIAAED6//7/AAAAAAIAAED5//7/AAAAAAIAAED4//7/AAAAAAIAAED3//7/AAAAAAIAAED2//7/AAAAAAIAAED1//7/AAAAAAIAAED0//7/AAAAAAIAAEDz//7/AAAAAAIAAEDz/wAAAAAAAAIAAGD0/wAAAAAAAAIAAGD1/wAAAAAAAAIAAGD3/wAAAAAAAAIAAGD4/wAAAAAAAAIAAGD5/wAAAAAAAAIAAGD6/wAAAAAAAAIAAGD7/wAAAAAAAAIAAGD8/wAAAAAAAAIAAGD9/wAAAAAAAAIAAGD+/wAAAAAAAAIAAGD//wAAAAAAAAIAAGAAAAAAAAAAAAIAAGABAAAAAAAAAAIAAGADAAAAAAAAAAIAAGAEAAAAAAAAAAIAAGAFAAAAAAAAAAIAAGAGAAAAAAAAAAIAAGAHAAAAAAAAAAIAAGAIAAAAAAAAAAIAAGAKAAAAAAAAAAIAAGAIAAQAAAAAAAIAAEAHAAQAAAAAAAIAAEAGAAQAAAAAAAIAAEAFAAQAAAAAAAIAAEAEAAQAAAAAAAIAAEADAAQAAAAAAAIAAED//wQAAAAAAAIAAED+/wQAAAAAAAIAAED9/wQAAAAAAAIAAED8/wQAAAAAAAIAAED7/wQAAAAAAAIAAED6/wQAAAAAAAIAAED5/wQAAAAAAAIAAED4/wQAAAAAAAIAAED3/wQAAAAAAAIAAED1/wQAAAAAAAIAAED0/wQAAAAAAAIAAEDz/wQAAAAAAAIAAEDy/wQAAAAAAAEAAADy/wUAAAAAAAEAACDz/wUAAAAAAAIAAGD0/wUAAAAAAAIAAGD1/wYAAAAAAAIAAAD1/wcAAAAAAAIAAAD1/wgAAAAAAAIAAAD1/wkAAAAAAAIAAAD1/woAAAAAAAIAAAD1/wsAAAAAAAIAAAD1/wwAAAAAAAEAAGD2/wwAAAAAAAIAAGD3/wwAAAAAAAIAAGD4/wwAAAAAAAIAAGD5/wwAAAAAAAIAAGD6/wwAAAAAAAEAADD7/wUAAAAAAAIAAGD8/wUAAAAAAAIAAGD+/wUAAAAAAAIAAGD//wUAAAAAAAIAAGACAAUAAAAAAAIAAGADAAUAAAAAAAIAAGAEAAUAAAAAAAIAAGAFAAUAAAAAAAIAAGAGAAUAAAAAAAIAAGAHAAUAAAAAAAIAAGAIAAUAAAAAAAIAAGAJAAUAAAAAAAIAAGAKAAUAAAAAAAIAAGAMAAUAAAAAAAIAAGANAAUAAAAAAAIAAGAOAAUAAAAAAAIAAGAPAAUAAAAAAAIAAGAQAAUAAAAAAAEAADAQAAQAAAAAAAEAABAOAAQAAAAAAAIAAFANAAQAAAAAAAIAAFAMAAQAAAAAAAIAAFALAAQAAAAAAAIAAFAKAAQAAAAAAAIAAFAOAP7/AAAAAAIAAFAPAAAAAAAAAAIAAFAHAAkAAAAAAAEAAAANAAkAAAAAAAEAABANAAwAAAAAAAEAADAHAAwAAAAAAAEAACAHAAsAAAAAAAIAAAAHAAoAAAAAAAIAAAANAAsAAAAAAAIAABANAAoAAAAAAAIAABAKAAkAAAAAAAIAAEAJAAoAAAAAAAIAAEAIAAoAAAAAAAIAAEAIAAwAAAAAAAIAAGAJAAwAAAAAAAIAAGAKAAwAAAAAAAIAAGALAAwAAAAAAAIAAGAMAAwAAAAAAAIAAGA=")
 tile_set = ExtResource("5_hfeh4")
 
 [node name="TileMapLayer_trees" type="TileMapLayer" parent="." unique_id=1560070205]
@@ -468,6 +474,11 @@ position = Vector2(-228, 276)
 energy = 0.8
 texture = ExtResource("14_in1gq")
 
+[node name="PointLight2D28" type="PointLight2D" parent="window_effects" unique_id=1743679973]
+position = Vector2(96, 120)
+energy = 0.8
+texture = ExtResource("14_in1gq")
+
 [node name="PointLight2D44" type="PointLight2D" parent="window_effects" unique_id=620818388]
 position = Vector2(336, -83)
 texture = ExtResource("14_in1gq")
@@ -562,6 +573,35 @@ language_map = Array[String](["english"])
 text = Array[String](["(The key is labeled: \"Gate\")"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
+[node name="StateItemPickup_heiress_photo" parent="props" unique_id=77872960 node_paths=PackedStringArray("pickup_texts") instance=ExtResource("16_ru8wh")]
+z_index = 1
+position = Vector2(240, 216)
+gamestate_name = "PHOTOGRAPH"
+pickup_texts = [NodePath("Text"), NodePath("Text2"), NodePath("Text3")]
+
+[node name="photo" type="Sprite2D" parent="props/StateItemPickup_heiress_photo" unique_id=1045939870]
+z_index = 4
+texture = ExtResource("18_qe5vw")
+offset = Vector2(12, -16)
+
+[node name="Text" type="Node" parent="props/StateItemPickup_heiress_photo" unique_id=1765881441]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["(This must be an old photograph of [color=red]The Heiress[/color]...)"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="Text2" type="Node" parent="props/StateItemPickup_heiress_photo" unique_id=1892445865]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["(Despite the decay surrounding it, her image is perfectly preserved)"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="Text3" type="Node" parent="props/StateItemPickup_heiress_photo" unique_id=1131785966]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["(I feel strangely compelled to take it with me)"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 
 [node name="npc_fence" type="StaticBody2D" parent="." unique_id=113849474]
@@ -609,12 +649,7 @@ right = true
 [node name="WanderPoint3" parent="wander_points" unique_id=1310745731 instance=ExtResource("16_amiir")]
 position = Vector2(-240, 120)
 up = true
-down = true
 right = true
-
-[node name="WanderPoint9" parent="wander_points" unique_id=397654984 instance=ExtResource("16_amiir")]
-position = Vector2(-240, 264)
-up = true
 
 [node name="WanderPoint4" parent="wander_points" unique_id=1061669723 instance=ExtResource("16_amiir")]
 position = Vector2(-240, -24)
@@ -636,3 +671,41 @@ left = true
 position = Vector2(216, 120)
 up = true
 left = true
+
+[node name="LockedDoor" parent="." unique_id=1985675524 instance=ExtResource("21_hfeh4")]
+position = Vector2(360, 96)
+
+[node name="interactable_area_locked_door" type="Area2D" parent="." unique_id=339736708 node_paths=PackedStringArray("run_scripts") groups=["interactable"]]
+z_index = 3
+position = Vector2(3192, -2568)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("22_3b0cd")
+gamestate_key = "MANOR_ATTIC"
+run_if_state = "GATHERED"
+default_state = "FALSE"
+run_scripts = [NodePath("open_gate"), NodePath("play_sound"), NodePath("play_text")]
+
+[node name="open_gate" type="Node" parent="interactable_area_locked_door" unique_id=197349954 node_paths=PackedStringArray("gate")]
+script = ExtResource("23_qe5vw")
+gate = NodePath("../../LockedDoor")
+
+[node name="play_sound" type="Node" parent="interactable_area_locked_door" unique_id=1106643801]
+script = ExtResource("24_naywy")
+sound_stream = ExtResource("25_qhva2")
+
+[node name="play_text" type="Node" parent="interactable_area_locked_door" unique_id=484361392 node_paths=PackedStringArray("texts")]
+script = ExtResource("11_naywy")
+texts = [NodePath("Text")]
+
+[node name="Text" type="Node" parent="interactable_area_locked_door/play_text" unique_id=1793085701]
+script = ExtResource("12_qhva2")
+language_map = Array[String](["english"])
+text = Array[String](["(I open the door with the key from the manor basement)"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="interactable_area_locked_door" unique_id=1408976884]
+position = Vector2(-768, -1296)
+polygon = PackedVector2Array(-2064, 3912, -2040, 3912, -2040, 3960, -2064, 3960)
+
+[connection signal="body_entered" from="interactable_area_locked_door" to="interactable_area_locked_door" method="_on_body_entered"]

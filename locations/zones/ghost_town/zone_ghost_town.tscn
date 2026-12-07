@@ -50,6 +50,9 @@
 [ext_resource type="AudioStream" uid="uid://bxhoci7lrm6uh" path="res://audio/effects/sluice_gate_close.ogg" id="48_a27kt"]
 [ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="49_ptxhe"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="50_a27kt"]
+[ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="51_umej4"]
+[ext_resource type="PackedScene" uid="uid://b5k1bk13hyfrl" path="res://equip_items/equip_item_sharp_fang.tscn" id="52_r3xvr"]
+[ext_resource type="PackedScene" uid="uid://k801nabskh5q" path="res://equip_items/equip_item_iron_cross.tscn" id="53_r3xvr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
 size = Vector2(48, 48)
@@ -1440,14 +1443,6 @@ wobble_distance = 72
 speed = 1
 step_time_secs = 0.3
 
-[node name="PentacleSeal" parent="." unique_id=1226598247 instance=ExtResource("35_vmkf8")]
-position = Vector2(1608, 1488)
-seal_name = "GHOST_TOWN_1"
-
-[node name="PentacleSeal2" parent="." unique_id=1426901051 instance=ExtResource("35_vmkf8")]
-position = Vector2(1032, 1008)
-seal_name = "GHOST_TOWN_2"
-
 [node name="encounters" type="Node2D" parent="." unique_id=2101505560]
 
 [node name="ShadeMonster_wraiths6" parent="encounters" unique_id=1771857361 instance=ExtResource("37_h3wx6")]
@@ -1517,5 +1512,37 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="interactable_area_gate" unique_id=689061316]
 polygon = PackedVector2Array(-2088, 3912, -2040, 3912, -2040, 3984, -2088, 3984)
+
+[node name="item_pickups" type="Node2D" parent="." unique_id=1451720964]
+
+[node name="PentacleSeal" parent="item_pickups" unique_id=1226598247 instance=ExtResource("35_vmkf8")]
+position = Vector2(1608, 1488)
+seal_name = "GHOST_TOWN_1"
+
+[node name="PentacleSeal2" parent="item_pickups" unique_id=1426901051 instance=ExtResource("35_vmkf8")]
+position = Vector2(1032, 1008)
+seal_name = "GHOST_TOWN_2"
+
+[node name="PentacleSeal3" parent="item_pickups" unique_id=1037369730 instance=ExtResource("35_vmkf8")]
+z_index = 2
+position = Vector2(1392, 1032)
+seal_name = "GHOST_TOWN_2"
+
+[node name="EquipItemPickup_sharp_fang" parent="item_pickups" unique_id=1284871677 node_paths=PackedStringArray("item") instance=ExtResource("51_umej4")]
+z_index = 2
+position = Vector2(1584, 1128)
+gamestate_name = "SHARP_FANG_BALCONY"
+item = NodePath("EquipItemSharpFang")
+
+[node name="EquipItemSharpFang" parent="item_pickups/EquipItemPickup_sharp_fang" unique_id=979938698 instance=ExtResource("52_r3xvr")]
+path_to_self = "res://equip_items/equip_item_sharp_fang.tscn"
+
+[node name="EquipItemPickup_iron_cross" parent="item_pickups" unique_id=2068209125 node_paths=PackedStringArray("item") instance=ExtResource("51_umej4")]
+z_index = 2
+position = Vector2(1080, 1128)
+gamestate_name = "IRON_CROSS_BALCONY"
+item = NodePath("EquipItemIronCross")
+
+[node name="EquipItemIronCross" parent="item_pickups/EquipItemPickup_iron_cross" unique_id=322696328 instance=ExtResource("53_r3xvr")]
 
 [connection signal="body_entered" from="interactable_area_gate" to="interactable_area_gate" method="_on_body_entered"]

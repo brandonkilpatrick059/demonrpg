@@ -21,7 +21,7 @@ text = Array[String](["BEAST BLADE"])
 [node name="description" type="Node" parent="." unique_id=1495079430]
 script = ExtResource("3_jp210")
 language_map = Array[String](["english"])
-text = Array[String](["DEAL [color=green]+20%[/color][color=darkred] PHYSICAL DAMAGE[/color] TO [color=red]BEASTS[/color]"])
+text = Array[String](["[color=green]+20%[/color][color=darkred] PHYSICAL DAMAGE[/color] TO [color=red]BEASTS[/color]"])
 
 [node name="beast_buff" type="Node" parent="." unique_id=1300610730]
 script = ExtResource("4_d6ys1")

@@ -23,9 +23,11 @@ class_name PostBattleBuff extends TypeItemBuff
 
 #add buff on phys dmg
 @export var add_buff_on_dealt_phys_dmg : String = ""
+@export var add_buff_phys_dmg_scale : float = 0.0
 
 #add buff on magic dmg
 @export var add_buff_on_dealt_magic_dmg : String = ""
+@export var add_buff_magic_dmg_scale : float = 0.0
 
 #flat buff on dealt phys dmg
 @export var add_dealt_phys_dmg : int = 0
@@ -45,8 +47,14 @@ func get_defense_scale_add() -> float:
 func add_buff_phys_dmg() -> String:
 	return add_buff_on_dealt_phys_dmg
 
+func get_buff_phys_dmg_scale() -> float:
+	return add_buff_phys_dmg_scale
+
 func add_buff_magic_dmg() -> String:
 	return add_buff_on_dealt_magic_dmg
+
+func get_buff_magic_dmg_scale() -> float:
+	return add_buff_magic_dmg_scale
 
 func get_type_phys() -> String:
 	return add_buff_on_dealt_phys_dmg

@@ -8,7 +8,7 @@ var battle_sys_ref : BattleSystemManager
 var announcment_english : String = "[TEAM2][TARGET] bleeds"
 
 @export var scale_damage : bool = false
-@export var damage_scale: int = 0.0
+@export var damage_scale: float = 0.0
 @export var set_damage : int = 0
 
 func get_announcement(actor : Familiar, target : Familiar) -> String:
@@ -49,6 +49,9 @@ func clean_up():
 	announced_attack = false
 	made_attack = false
 
+func set_new_damage(new_damage : int):
+	set_damage = new_damage
+
 func visual_effects(pkg : BattlePkg):
 	var final_damage : int = pkg.get_final_damages()[0]
 	var actor : Familiar = pkg.get_actor()
@@ -68,7 +71,7 @@ func visual_effects(pkg : BattlePkg):
 func get_battle_pkg(actor : Familiar, targets: Array[Familiar]) -> BattlePkg:
 	var target : Familiar = targets[0]
 	var final_damage = 0
-	if(damage_scale):
+	if(scale_damage):
 		final_damage = actor.get_attack() * damage_scale
 	else:
 		final_damage = set_damage

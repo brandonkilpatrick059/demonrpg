@@ -11,7 +11,7 @@ name_text = NodePath("name")
 description_text = NodePath("description")
 sprite_frames = ExtResource("2_t2qel")
 post_battle_buffs = [NodePath("incorporeal_buff")]
-path_to_self = "res://equip_items/equip_item_beast_blade.tscn"
+path_to_self = "res://equip_items/equip_item_ghost_blade.tscn"
 
 [node name="name" type="Node" parent="." unique_id=284124591]
 script = ExtResource("3_x6gfk")
@@ -21,7 +21,7 @@ text = Array[String](["GHOST BLADE"])
 [node name="description" type="Node" parent="." unique_id=1495079430]
 script = ExtResource("3_x6gfk")
 language_map = Array[String](["english"])
-text = Array[String](["DEAL [color=green]+30%[/color][color=darkred] PHYSICAL DAMAGE[/color] TO [color=red]INCORPOREALS[/color]"])
+text = Array[String](["[color=green]+30%[/color][color=darkred] PHYSICAL DAMAGE[/color] TO [color=red]INCORPOREALS[/color]"])
 
 [node name="incorporeal_buff" type="Node" parent="." unique_id=1300610730]
 script = ExtResource("4_e0o01")

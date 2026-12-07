@@ -3,6 +3,12 @@ class_name BattleBuff extends Node2D
 var source_familiar : Familiar
 var target_familiar : Familiar
 
+#TODO: not fully implemented
+var replaces_when_stacked : bool = false 
+
+func get_replaces_when_stacked() -> bool:
+	return replaces_when_stacked
+
 func set_source_and_target(familiar : Familiar, target: Familiar):
 	source_familiar = familiar
 	target_familiar = target

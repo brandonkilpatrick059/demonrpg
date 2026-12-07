@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cel4wb3fbypmt"]
+
+[ext_resource type="Texture2D" uid="uid://yr53htp1vxqc" path="res://sprites/spritesheets/props/interior/locked_door.png" id="1_pbdrj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w44ah"]
+atlas = ExtResource("1_pbdrj")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkix3"]
+atlas = ExtResource("1_pbdrj")
+region = Rect2(24, 0, 24, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w44ah")
+}],
+"loop": 1,
+"name": &"closed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pkix3")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}]

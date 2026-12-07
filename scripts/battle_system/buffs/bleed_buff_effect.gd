@@ -4,12 +4,16 @@ extends BattleBuff
 #var target_familiar : Familiar
 
 @onready var bleed_action : BattleAction = $ActionBleed
+var damage : int = 0
 
 func set_source_and_target(familiar : Familiar, target: Familiar):
 	source_familiar = familiar
 	target_familiar = target
 	if(target.is_incorporeal()):
 		queue_free()
+
+func get_damage() -> int:
+	return damage
 
 func _ready():
 	modulate = Color(1,1,1,0)
@@ -18,8 +22,9 @@ func _ready():
 	add_child(fade_node)
 	status_effect = true
 	cured_by_heal = true
+	replaces_when_stacked = true
 	inactive_after_rounds = randi_range(3,6)
-	if(not target_familiar.is_incorporeal()):
+	if(not target_familiar.is_incorporeal()): 
 		append_effect_action(source_familiar,target_familiar)
 
 #func set_lifetime(rounds : int):
@@ -36,9 +41,14 @@ func apply_status_effect():
 	else:
 		queue_free()
 
+func set_damage(new_damage : int):
+	damage = new_damage
+
 func add_effect_action(source : Familiar, target: Familiar):
 	var action_item : BattleSystemManager.ActionQueueItem
 	var act = bleed_action.duplicate()
+	if(damage != 0):
+		bleed_action.set_new_damage(damage)
 	var battle_system_ref : BattleSystemManager
 	battle_system_ref = get_tree().get_first_node_in_group("battle_system")
 	battle_system_ref.add_child(act)
@@ -48,6 +58,8 @@ func add_effect_action(source : Familiar, target: Familiar):
 func append_effect_action(source : Familiar, target: Familiar):
 	var action_item : BattleSystemManager.ActionQueueItem
 	var act = bleed_action.duplicate()
+	if(damage != 0):
+		bleed_action.set_new_damage(damage)
 	var battle_system_ref : BattleSystemManager
 	battle_system_ref = get_tree().get_first_node_in_group("battle_system")
 	battle_system_ref.add_child(act)
