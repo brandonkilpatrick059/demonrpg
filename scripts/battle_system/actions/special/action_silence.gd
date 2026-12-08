@@ -29,7 +29,7 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 func _ready() -> void:
 	action_name = "SILENCE"
 	target_type = TargetType.ANY_OPPONENT
-	energy_cost = 2
+	#energy_cost = 2
 
 func clean_up():
 	cast_magic = false
@@ -68,7 +68,8 @@ func action_process(actor : Familiar, targets : Array[Familiar]):
 			var battle_sys_ref : BattleSystemManager
 			battle_sys_ref = get_tree().get_first_node_in_group("battle_system")
 			battle_sys_ref.play_sound(load("res://audio/effects/silence.ogg"))
-			#TODO: how tf does this work exactly
+			var silence_action : BattleAction = get_tree().get_first_node_in_group("action_silence")
+			battle_sys_ref.queue_forced_action(target,silence_action)
 			cast_magic = true
 		else:
 			exit_action()

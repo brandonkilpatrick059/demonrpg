@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dqdwomfakhxk2"]
+
+[ext_resource type="Script" uid="uid://bsnymer27u4ma" path="res://scripts/battle_system/actions/special/action_silence.gd" id="1_v2bxh"]
+
+[node name="Silence" type="Node" unique_id=901077138]
+script = ExtResource("1_v2bxh")

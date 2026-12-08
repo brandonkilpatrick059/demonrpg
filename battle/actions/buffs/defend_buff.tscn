@@ -3,22 +3,28 @@
 [ext_resource type="Script" uid="uid://chowowcieepxr" path="res://scripts/battle_system/buffs/defend_buff.gd" id="1_vi3dl"]
 [ext_resource type="Texture2D" uid="uid://b5itq2bbe8xam" path="res://sprites/battle/interface/buff_symbols/shield_symbol.png" id="2_p8a4a"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="3_dvs57"]
+[ext_resource type="Texture2D" uid="uid://b8jm3lhojwdxf" path="res://sprites/battle/interface/buff_symbols/broken_shield_symbol.png" id="3_genpg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cea73"]
 font = ExtResource("3_dvs57")
+font_size = 8
 font_color = Color(1, 0, 0, 1)
 
 [node name="DefendBuff" type="Node2D" unique_id=585400337]
 script = ExtResource("1_vi3dl")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=958656790]
+[node name="intact" type="Sprite2D" parent="." unique_id=958656790]
 texture = ExtResource("2_p8a4a")
 
+[node name="broken" type="Sprite2D" parent="." unique_id=1253380023]
+visible = false
+texture = ExtResource("3_genpg")
+
 [node name="Label" type="Label" parent="." unique_id=356126701]
-offset_left = -19.0
-offset_top = -11.0
-offset_right = 21.0
-offset_bottom = 12.0
+offset_left = -20.0
+offset_top = -12.0
+offset_right = 20.0
+offset_bottom = 11.0
 text = "500"
 label_settings = SubResource("LabelSettings_cea73")
 horizontal_alignment = 1

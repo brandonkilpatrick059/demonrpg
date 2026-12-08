@@ -21,6 +21,7 @@
 [ext_resource type="PackedScene" uid="uid://clwvu1po4lp86" path="res://battle/actions/action_capture.tscn" id="18_p0q2p"]
 [ext_resource type="PackedScene" uid="uid://be35ujtdjuaob" path="res://battle/actions/action_pass.tscn" id="19_fak6n"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="20_j1qn7"]
+[ext_resource type="Script" uid="uid://b4hwj64sx05gb" path="res://scripts/battle_system/actions/special/action_silenced.gd" id="21_lfcpv"]
 [ext_resource type="Script" uid="uid://ljej72q7bulv" path="res://scripts/utility/throttle_volume.gd" id="22_qpbop"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cea73"]
@@ -89,7 +90,7 @@ visible = false
 z_index = 5
 position = Vector2(-107, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.047096442
+frame_progress = 0.13467658
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow2" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=1886551892]
@@ -97,7 +98,7 @@ visible = false
 z_index = 5
 position = Vector2(-35, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.23918296
+frame_progress = 0.32676747
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow3" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=1162962541]
@@ -105,7 +106,7 @@ visible = false
 z_index = 5
 position = Vector2(36, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.23918296
+frame_progress = 0.32676747
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow4" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=477634836]
@@ -113,7 +114,7 @@ visible = false
 z_index = 5
 position = Vector2(108, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.23918296
+frame_progress = 0.32676747
 script = ExtResource("7_213sk")
 
 [node name="upgrade_label1" type="Label" parent="familiars/opponent" unique_id=450660838]
@@ -216,7 +217,7 @@ visible = false
 z_index = 5
 position = Vector2(-107, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.92286193
+frame_progress = 0.010440576
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow2" type="AnimatedSprite2D" parent="familiars/player" unique_id=962630628]
@@ -224,7 +225,7 @@ visible = false
 z_index = 5
 position = Vector2(-35, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.23918296
+frame_progress = 0.32676747
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow3" type="AnimatedSprite2D" parent="familiars/player" unique_id=529547038]
@@ -232,7 +233,7 @@ visible = false
 z_index = 5
 position = Vector2(36, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.23918296
+frame_progress = 0.32676747
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow4" type="AnimatedSprite2D" parent="familiars/player" unique_id=1867950404]
@@ -240,7 +241,7 @@ visible = false
 z_index = 5
 position = Vector2(108, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.23918296
+frame_progress = 0.32676747
 script = ExtResource("7_213sk")
 
 [node name="upgrade_label1" type="Label" parent="familiars/player" unique_id=1761104360]
@@ -348,6 +349,9 @@ script = ExtResource("16_tv3fy")
 [node name="ActionCapture" parent="." unique_id=1686264748 instance=ExtResource("18_p0q2p")]
 
 [node name="ActionPass" parent="." unique_id=183086136 instance=ExtResource("19_fak6n")]
+
+[node name="ActionSilenced" parent="." unique_id=816434597 groups=["action_silence"] instance=ExtResource("19_fak6n")]
+script = ExtResource("21_lfcpv")
 
 [node name="ActionFeed" parent="." unique_id=1322979069 instance=ExtResource("20_j1qn7")]
 

@@ -124,3 +124,6 @@ res://battle/actions/buffs/defend_buff.tscn
 res://scripts/battle_system/buffs/defend_buff.gd
 res://scripts/battle_system/actions/special/action_silence.gd
 res://scripts/battle_system/actions/special/action_silenced.gd
+res://battle/actions/buffs/burn_buff_effect.tscn
+res://battle/battle_system.tscn
+res://battle/actions/action_silence.tscn

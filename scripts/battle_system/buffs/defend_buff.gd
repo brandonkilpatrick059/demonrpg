@@ -3,10 +3,17 @@ extends BattleBuff
 var damage_reduction : int = 0
 
 func set_damage_reduction(reduction : int):
-	if(reduction > 999):
-		damage_reduction = 999
+	var max_reduction : int = 999
+	if(reduction > max_reduction):
+		damage_reduction = max_reduction
 	else:
 		damage_reduction = reduction
+	if(damage_reduction == 0):
+		$intact.visible = false
+		$broken.visible = true
+	else:
+		$intact.visible = true
+		$broken.visible = false
 	$Label.text = str(damage_reduction)
 
 func _ready():
@@ -51,7 +58,6 @@ func apply_to_pkg(buff_holder : Familiar, pkg : BattlePkg) -> BattlePkg:
 	return pkg
 
 func _physics_process(delta: float) -> void:
-	
 	if(not active):
 		queue_free()
 	else:

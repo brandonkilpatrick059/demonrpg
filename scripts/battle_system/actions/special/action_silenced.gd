@@ -7,10 +7,9 @@ var announcment_english : String = "[TEAM][ACTOR] is silenced."
 
 var battle_sys_ref : BattleSystemManager
 
-func get_announcement(actor : Familiar, target : Familiar) -> String:
+func get_announcement(actor : Familiar) -> String:
 	var announcement : String = announcment_english
 	var ret_string = announcement.replace("[ACTOR]",actor.get_familiar_name())
-	ret_string = ret_string.replace("[TARGET]",target.get_familiar_name())
 	var team : String = ""
 	if (actor.is_hostile()):
 		team = hostile_english
@@ -40,8 +39,9 @@ func visual_effects(actor : Familiar, target : Familiar):
 func action_process(actor : Familiar, targets : Array[Familiar]):
 	battle_sys_ref = get_tree().get_first_node_in_group("battle_system")
 	if(not announced_magic):
-		var announcement : String = get_announcement(actor,targets[0])
+		var announcement : String = get_announcement(actor)
 		battle_sys_ref.play_messages([announcement])
+		announced_magic = true
 	else:
 		var full_action_executed : bool = true
 		exit_action(full_action_executed)

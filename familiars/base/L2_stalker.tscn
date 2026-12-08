@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://8nyeb5nrtlxi" path="res://battle/actions/action_blight.tscn" id="3_ntyca"]
 [ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="4_bl6wj"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="5_3ydla"]
+[ext_resource type="PackedScene" uid="uid://dqdwomfakhxk2" path="res://battle/actions/action_silence.tscn" id="5_m8xfn"]
 [ext_resource type="PackedScene" uid="uid://c00bxwkmmfi4m" path="res://familiars/familiar_types/type_beast.tscn" id="6_fxeih"]
 
 [node name="L2stalker" type="Node2D" unique_id=2120251354 node_paths=PackedStringArray("type")]
@@ -24,7 +25,7 @@ evol_tree_path = "res://grimoire/evol_trees/worm_evol_tree.tscn"
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1615893862]
 sprite_frames = ExtResource("2_ntyca")
 animation = &"die"
-frame_progress = 0.6915607
+frame_progress = 0.22353719
 
 [node name="actions" type="Node" parent="." unique_id=671533593]
 
@@ -32,6 +33,8 @@ frame_progress = 0.6915607
 
 [node name="EvilEye" parent="actions" unique_id=931603606 instance=ExtResource("4_bl6wj")]
 opponent_choice_weight = 0.4
+
+[node name="Silence" parent="actions" unique_id=901077138 instance=ExtResource("5_m8xfn")]
 
 [node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_3ydla")]
 

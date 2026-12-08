@@ -973,6 +973,13 @@ func get_next_action():
 		var current_action : ActionQueueItem = combined_action_queue.pop_front()
 		if(current_action != null):
 			if(current_action.get_action() != null):
+				#check if there is a forced action set to replace the next action
+				#by this actor
+				var actor = current_action.get_actor()
+				var forced_action : ActionQueueItem = check_forced_action_queue(actor)
+				if(forced_action != null):
+					#if so, set up that action instead
+					current_action = forced_action
 				current_battle_action = current_action.get_action()
 				current_actor = current_action.get_actor()
 				current_targets = current_action.get_targets()
@@ -1060,13 +1067,32 @@ func increment_all_energies():
 	increment_energies(opponent_familiars)
 
 func increment_energies(familiars : Array[Familiar]):
+	var max_energy : int = 4
 	for familiar in familiars:
 		if(familiar != null && not familiar.is_dead()):
 			var energy = familiar.get_current_energy()
 			if(familiar.energy_is_depleted()):
 				familiar.reset_energy()
-			elif(energy < 4):
+			elif(energy < max_energy):
 				familiar.set_current_energy(energy + 1)
+
+func check_forced_action_queue(actor : Familiar) -> ActionQueueItem:
+	var index = 0
+	var found_item : bool = false
+	for action_item : ActionQueueItem in forced_action_queue:
+		if(actor == action_item.get_actor()):
+			found_item = true
+			break
+		index = index + 1
+	var ret_action : ActionQueueItem = null
+	if(found_item):
+		ret_action = forced_action_queue.get(index)
+		forced_action_queue.erase(ret_action)
+	return ret_action
+
+func queue_forced_action(actor : Familiar, action : BattleAction):
+	var new_action_queue_item : ActionQueueItem = ActionQueueItem.new(actor,action,[])
+	forced_action_queue.append(new_action_queue_item)
 
 func get_combined_action_queue():
 	combined_action_queue.clear()
@@ -1304,8 +1330,6 @@ func log_battle_state(action : ActionQueueItem):
 		print("current_targets: ",current_targets)
 		print("-------------")
 		log_combined_action_queue()
-	
-
 
 func log_combined_action_queue():
 	for action : ActionQueueItem in combined_action_queue:
