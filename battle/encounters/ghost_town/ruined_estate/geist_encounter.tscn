@@ -11,9 +11,8 @@ music = ExtResource("2_5k1ib")
 can_escape = false
 
 [node name="L3geist" parent="." unique_id=1657065563 instance=ExtResource("3_3xhfs")]
-max_hp = 200
-current_hp = 200
+max_hp = 180
+current_hp = 180
 attack = 20
 speed = 10
-level = 3
 action_cadence_0 = Array[String](["LIGHT", "LIGHT", "SLICE", "SLICE", "SLICE", "SLICE"])

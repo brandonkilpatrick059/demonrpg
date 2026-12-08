@@ -1,17 +1,16 @@
 [gd_scene format=3 uid="uid://k801nabskh5q"]
 
 [ext_resource type="Script" uid="uid://d0hosismj2vbn" path="res://scripts/familiars/equip_item.gd" id="1_l4wfx"]
-[ext_resource type="SpriteFrames" uid="uid://1bc7qphgj6xr" path="res://sprites/spritesheets/equip_items/teal_cross.tres" id="2_ql7dl"]
+[ext_resource type="SpriteFrames" uid="uid://d07g0nh8847ow" path="res://sprites/spritesheets/equip_items/iron_cross.tres" id="2_l4wfx"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="3_ybhxm"]
 [ext_resource type="Script" uid="uid://cuq15w51x46sv" path="res://scripts/familiars/type_item_sys/post_battle_buff.gd" id="4_l4wfx"]
 
-[node name="EquipItemIronCross" type="Node2D" unique_id=979938698 node_paths=PackedStringArray("name_text", "description_text", "post_battle_buffs", "post_heal_buffs")]
+[node name="EquipItemIronCross" type="Node2D" unique_id=979938698 node_paths=PackedStringArray("name_text", "description_text", "post_battle_buffs")]
 script = ExtResource("1_l4wfx")
 name_text = NodePath("name")
 description_text = NodePath("description")
-sprite_frames = ExtResource("2_ql7dl")
+sprite_frames = ExtResource("2_l4wfx")
 post_battle_buffs = [NodePath("ReduceMagicDmg")]
-post_heal_buffs = [NodePath("")]
 path_to_self = "res://equip_items/equip_item_iron_cross.tscn"
 
 [node name="name" type="Node" parent="." unique_id=284124591]

@@ -4,6 +4,8 @@ var initialized : bool = false
 
 var callback_node : Node = null
 
+@export var debug_mode : bool = false
+
 func set_callback(node : Node):
 	callback_node = node
 
@@ -13,6 +15,8 @@ func summary_callback():
 
 func _ready() -> void:
 	visible = false
+	if(debug_mode):
+		position = position + Vector2(168,96)
 
 func _physics_process(delta: float) -> void:
 	if(not initialized):

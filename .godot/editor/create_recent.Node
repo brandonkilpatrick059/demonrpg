@@ -1,3 +1,4 @@
+Camera2D
 PostBattleBuff
 Node2D
 Area2D
@@ -12,4 +13,3 @@ Parallax2D
 AnimatedSprite2D
 PointLight2D
 Polygon2D
-TileMapLayer

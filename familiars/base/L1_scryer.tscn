@@ -7,7 +7,9 @@
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="5_yp56t"]
 [ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="6_cmkxy"]
 [ext_resource type="PackedScene" uid="uid://mqwwndfj3sls" path="res://battle/actions/action_run.tscn" id="7_a04mw"]
+[ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="8_n16xl"]
 [ext_resource type="PackedScene" uid="uid://bobdl11adi3wh" path="res://familiars/familiar_types/type_faerie.tscn" id="8_s67f8"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="9_7u07w"]
 
 [node name="L1scryer" type="Node2D" unique_id=2120251354 node_paths=PackedStringArray("type")]
 script = ExtResource("1_p7q66")
@@ -41,5 +43,17 @@ opponent_choice_weight = 0.4
 [node name="ActionRun" parent="actions" unique_id=469350760 instance=ExtResource("7_a04mw")]
 
 [node name="evolutions" type="Node" parent="." unique_id=1074968313]
+
+[node name="maleye" type="Node" parent="evolutions" unique_id=758619581 node_paths=PackedStringArray("path_text")]
+script = ExtResource("8_n16xl")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L2_maleye.tscn"
+plus_magic = 8
+plus_num_acts = 1
+
+[node name="path_text" type="Node" parent="evolutions/maleye" unique_id=59344723]
+script = ExtResource("9_7u07w")
+language_map = Array[String](["english"])
+text = Array[String](["Path of the Scrying Eye"])
 
 [node name="TypeFaerie" parent="." unique_id=696639826 instance=ExtResource("8_s67f8")]

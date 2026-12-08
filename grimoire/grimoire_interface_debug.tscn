@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://xhj7nnc7cm2r"]
+
+[ext_resource type="Script" uid="uid://cgq0in6ytnppd" path="res://scripts/grimoire/grimoire_interface.gd" id="1_gj3dy"]
+[ext_resource type="PackedScene" uid="uid://c1lfqegt2qsda" path="res://interface/familiar_summary.tscn" id="2_41muj"]
+[ext_resource type="PackedScene" uid="uid://86lg1suye1x" path="res://grimoire/familiar_roster.tscn" id="3_udw4n"]
+
+[node name="GrimoireInterface" type="Node2D" unique_id=549372982]
+process_mode = 3
+z_index = 6
+script = ExtResource("1_gj3dy")
+debug_mode = true
+
+[node name="FamiliarSummary" parent="." unique_id=1432410905 instance=ExtResource("2_41muj")]
+
+[node name="FamiliarRoster" parent="." unique_id=584300725 instance=ExtResource("3_udw4n")]
+process_mode = 3
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1723557360 groups=["camera"]]

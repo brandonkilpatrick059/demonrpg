@@ -97,3 +97,14 @@ res://scripts/battle_system/battle_system_manager.gd
 res://scripts/battle_system/actions/damage/physical/action_heal.gd
 res://scripts/battle_system/actions/buff/action_mageye.gd
 res://scripts/battle_system/actions/damage/physical/action_light.gd
+res://scripts/battle_system/actions/damage/physical/action_bleed.gd
+res://grimoire/grimoire_interface.tscn
+res://scripts/grimoire/grimoire_interface.gd
+res://scripts/grimoire/familiar_roster.gd
+res://grimoire/grimoire_interface_debug.tscn
+res://familiars/base/L2_maleye.tscn
+res://sprites/spritesheets/familiars/L2_maleye.tres
+res://grimoire/evol_trees/worm_evol_tree.tscn
+res://scripts/item/state_item_pickup.gd
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L1.tscn
+res://familiars/base/L1_scryer.tscn

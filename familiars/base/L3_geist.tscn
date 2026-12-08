@@ -20,12 +20,12 @@ magic = 5
 num_actions = 2
 incorporeal = true
 type = NodePath("TypeIncorporeal")
-level = 2
+level = 3
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1445148604]
 sprite_frames = ExtResource("2_2iso8")
 animation = &"attack"
-frame_progress = 0.41120675
+frame_progress = 0.5325181
 
 [node name="actions" type="Node" parent="." unique_id=81841734]
 

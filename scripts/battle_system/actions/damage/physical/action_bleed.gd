@@ -5,28 +5,24 @@ var made_attack : bool = false
 
 var battle_sys_ref : BattleSystemManager
 
-var announcment_english : String = "[TEAM2][TARGET] bleeds"
+var announcment_english : String = "[TEAM][TARGET] bleeds"
 
 @export var scale_damage : bool = false
 @export var damage_scale: float = 0.0
 @export var set_damage : int = 0
 
 func get_announcement(actor : Familiar, target : Familiar) -> String:
-	var ret_string = announcment_english.replace("[ACTOR]",actor.get_familiar_name())
+	var ret_string = announcment_english
 	ret_string = ret_string.replace("[TARGET]",target.get_familiar_name())
 	var team : String = ""
-	var team2 : String = ""
 	if (actor.is_hostile()):
 		team = hostile_english
-		team2 = friendly_english
 	else:
 		team = friendly_english
-		team2 = hostile_english
-	ret_string = ret_string.replace("[TEAM]",team)
 	if(not target.is_in_group("player_familiar")):
-		ret_string = ret_string.replace("[TEAM2]",team2)
+		ret_string = ret_string.replace("[TEAM]",team)
 	else:
-		ret_string = ret_string.replace("[TEAM2]","")
+		ret_string = ret_string.replace("[TEAM]","")
 	return ret_string
 
 func get_slain_message(actor : Familiar, target : Familiar) -> String:
