@@ -1,7 +1,7 @@
 class_name BattleAction extends Node
 
 @export var opponent_choice_weight : float = 0.0
-@export var summary : Text
+@export var is_status_effect : bool = false
 
 enum TargetType {NO_TARGET,SELF,ANY_ALLY,ANY_OPPONENT,TWO_ADJACENT_OPPONENT,
 ALL_ALLIES,ALL_OPPONENTS,ALL,ANY,ANY_BUT_SELF,ANY_DEAD}
@@ -67,6 +67,8 @@ func get_target_type() -> TargetType:
 func get_action_name() -> String:
 	return action_name
 
+func get_is_status_Effect() -> bool:
+	return is_status_effect
 
 func kill_target(actor: Familiar, target : Familiar):
 	target.kill()

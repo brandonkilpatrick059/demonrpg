@@ -3,8 +3,11 @@ extends BattleBuff
 var damage_reduction : int = 0
 
 func set_damage_reduction(reduction : int):
-	damage_reduction = reduction
-	$Label.text = str(reduction)
+	if(reduction > 999):
+		damage_reduction = 999
+	else:
+		damage_reduction = reduction
+	$Label.text = str(damage_reduction)
 
 func _ready():
 	modulate = Color(1,1,1,0)

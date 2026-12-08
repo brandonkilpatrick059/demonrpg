@@ -21,6 +21,7 @@ path_names = Array[String](["Dog", "Withering", "Scrying Eye"])
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(96, 96)
 down_arrow = true
+path_names = Array[String](["Silence"])
 
 [node name="Scryer" parent="." unique_id=480627777 instance=ExtResource("2_rbkib")]
 material = SubResource("CanvasItemMaterial_3iwel")
@@ -31,6 +32,10 @@ path_names = Array[String](["Scrying Eye"])
 [node name="Maleye" parent="." unique_id=628842390 instance=ExtResource("2_rbkib")]
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-96, 192)
+
+[node name="Stalker" parent="." unique_id=1579035918 instance=ExtResource("2_rbkib")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(96, 192)
 
 [node name="Cur" parent="." unique_id=1807203687 instance=ExtResource("2_rbkib")]
 material = SubResource("CanvasItemMaterial_3iwel")

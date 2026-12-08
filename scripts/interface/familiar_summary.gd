@@ -74,6 +74,7 @@ func enable_grimoire_mode():
 	$equip_item_interface.visible = false
 	grimoire_mode = true
 	$seal_counter.visible = false
+	$stored_label.horizontal_alignment = HorizontalAlignment.HORIZONTAL_ALIGNMENT_RIGHT
 
 func set_familiars(new_familiars : Array[Familiar]):
 	if(new_familiars.size() > 0):

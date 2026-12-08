@@ -15,7 +15,7 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 	var ret_string = announcment_english
 	ret_string = ret_string.replace("[TARGET]",target.get_familiar_name())
 	var team : String = ""
-	if (actor.is_hostile()):
+	if (target.is_hostile()):
 		team = hostile_english
 	else:
 		team = friendly_english

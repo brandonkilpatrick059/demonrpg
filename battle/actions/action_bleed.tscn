@@ -4,3 +4,4 @@
 
 [node name="ActionBleed" type="Node" unique_id=158837115]
 script = ExtResource("1_h66ot")
+is_status_effect = true

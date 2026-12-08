@@ -27,7 +27,7 @@ func get_familiar_by_name(familiar_name : String) -> Familiar:
 	return null
 
 func get_known_familiar_by_name(familiar_name : String) -> Familiar:
-	if(known_roster.has(familiar_name) || debug_mode):
+	if(known_roster.has(familiar_name) || get_debug_mode()):
 		return get_familiar_by_name(familiar_name)
 	else:
 		return $unknown
@@ -36,12 +36,15 @@ func get_known_roster() -> Array[Familiar]:
 	var roster : Array[Familiar] = []
 	for familiar : Familiar in full_roster:
 		var exclude_sigil : bool = true
-		if(known_roster.has(familiar.get_familiar_name(exclude_sigil)) || debug_mode):
+		if(known_roster.has(familiar.get_familiar_name(exclude_sigil)) || get_debug_mode()):
 			roster.append(familiar)
 		else:
 			roster.append($unknown)
 			
 	return roster
+
+func get_debug_mode() -> bool:
+	return debug_mode
 
 func load_known_roster():
 	var known_roster_dictionary = $save_load_manager.load_grimoire_dictionary()

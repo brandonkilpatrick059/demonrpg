@@ -22,6 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://dldo41ympau77" path="res://familiars/base/L2_maleye.tscn" id="18_jtt6k"]
 [ext_resource type="PackedScene" uid="uid://ddlbmm6vmp03i" path="res://familiars/base/L1_ghost.tscn" id="18_rydoc"]
 [ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="19_q1kid"]
+[ext_resource type="PackedScene" uid="uid://b027l1myrvvxx" path="res://familiars/base/L2_stalker.tscn" id="20_bejb6"]
 [ext_resource type="PackedScene" uid="uid://d3i3ig2xho7fb" path="res://familiars/base/unknown.tscn" id="20_hsxns"]
 [ext_resource type="Script" uid="uid://dp20msu5qynda" path="res://scripts/utility/save_load_manager.gd" id="21_aoko8"]
 [ext_resource type="PackedScene" uid="uid://nguc05nbr7sn" path="res://familiars/base/L3_geist.tscn" id="24_1dgur"]
@@ -69,6 +70,8 @@ position = Vector2(1894.4216, -1698.529)
 [node name="L2maleye" parent="roster" unique_id=1299757778 instance=ExtResource("18_jtt6k")]
 
 [node name="L1walker" parent="roster" unique_id=1872139256 instance=ExtResource("14_770xa")]
+
+[node name="L2stalker" parent="roster" unique_id=339485567 instance=ExtResource("20_bejb6")]
 
 [node name="L1cur" parent="roster" unique_id=330670689 instance=ExtResource("15_8fxpt")]
 

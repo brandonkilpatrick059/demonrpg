@@ -76,6 +76,7 @@ class ActionQueueItem:
 
 var player_action_queue : Array[ActionQueueItem] = []
 var opponent_action_queue : Array[ActionQueueItem] = []
+var forced_action_queue : Array[ActionQueueItem] = []
 var combined_action_queue : Array[ActionQueueItem] = []
 var special_action_queue : Array[ActionQueueItem] = []
 
