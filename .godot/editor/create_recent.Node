@@ -1,9 +1,9 @@
+CollisionPolygon2D
+Node
 Node2D
 Camera2D
-Node
 PostBattleBuff
 Area2D
-CollisionPolygon2D
 Text
 Sprite2D
 RigidBody2D

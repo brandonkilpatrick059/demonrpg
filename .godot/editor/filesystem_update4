@@ -90,3 +90,7 @@ res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_mano
 res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior.tscn
 res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L3.tscn
 res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L4.tscn
+res://npc/npc_artifact_dealer.tscn
+res://scripts/familiars/familiar.gd
+res://interface/interface_message_speech.tscn
+res://locations/zones/zone_grandmas_house_interior.tscn

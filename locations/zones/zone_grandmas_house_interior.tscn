@@ -350,7 +350,7 @@ texts = [NodePath("text")]
 [node name="text" type="Node" parent="interactable_area_blood_1/play_texts" unique_id=365779010]
 script = ExtResource("13_6h6yh")
 language_map = Array[String](["english"])
-text = Array[String](["(My God...)"])
+text = Array[String](["(There's a dark pool of blood staining the floorboards)"])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="interactable_area_blood_1" unique_id=117466246]
 position = Vector2(60, 228)
@@ -376,6 +376,28 @@ position = Vector2(108, 204)
 shape = SubResource("RectangleShape2D_o1n2s")
 debug_color = Color(1, 1, 0, 0.41960785)
 
+[node name="interactable_area_pentagram" type="StaticBody2D" parent="." unique_id=609456887 node_paths=PackedStringArray("scripts")]
+position = Vector2(-72, -144)
+script = ExtResource("15_i2ay8")
+scripts = [NodePath("play_texts")]
+
+[node name="play_texts" type="Node" parent="interactable_area_pentagram" unique_id=1221535896 node_paths=PackedStringArray("texts")]
+script = ExtResource("16_0l7i3")
+texts = [NodePath("text"), NodePath("text2")]
+
+[node name="text" type="Node" parent="interactable_area_pentagram/play_texts" unique_id=1486831629]
+script = ExtResource("13_6h6yh")
+language_map = Array[String](["english"])
+text = Array[String](["(There's a star drawn in blood...)"])
+
+[node name="text2" type="Node" parent="interactable_area_pentagram/play_texts" unique_id=1991295183]
+script = ExtResource("13_6h6yh")
+language_map = Array[String](["english"])
+text = Array[String](["(I can't look directly at it without getting sick.)"])
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="interactable_area_pentagram" unique_id=2031018043]
+polygon = PackedVector2Array(72, 216, 96, 216, 96, 192, 120, 192, 120, 216, 144, 216, 144, 144, 72, 144)
+
 [node name="interactable_area_blood_2" type="StaticBody2D" parent="." unique_id=43747926 node_paths=PackedStringArray("scripts")]
 position = Vector2(24, -144)
 script = ExtResource("15_i2ay8")
@@ -388,7 +410,7 @@ texts = [NodePath("text")]
 [node name="text" type="Node" parent="interactable_area_blood_2/play_texts" unique_id=1324280983]
 script = ExtResource("13_6h6yh")
 language_map = Array[String](["english"])
-text = Array[String](["(No...No...No...)"])
+text = Array[String](["(Another blood stain...)"])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="interactable_area_blood_2" unique_id=171922636]
 position = Vector2(60, 228)
@@ -397,7 +419,7 @@ debug_color = Color(1, 1, 0, 0.41960785)
 
 [node name="lamp" type="Sprite2D" parent="." unique_id=431360578]
 modulate = Color(0.6313726, 0.63529414, 1, 1)
-position = Vector2(-72, 0)
+position = Vector2(4, 84)
 texture = ExtResource("18_oyncm")
 offset = Vector2(8, 0)
 
@@ -436,7 +458,7 @@ game_state_key = "HOUSE_ENTERED"
 to_value = "TRUE"
 
 [node name="interactable_area_lamp" type="StaticBody2D" parent="." unique_id=455350497 node_paths=PackedStringArray("scripts")]
-position = Vector2(-72, 0)
+position = Vector2(0, 72)
 script = ExtResource("15_i2ay8")
 no_gamestate = false
 gamestate_key = "HAS_LAMP"
@@ -487,35 +509,35 @@ visible = false
 modulate = Color(1, 1, 1, 0)
 position = Vector2(24, 24)
 sprite_frames = ExtResource("26_mgjgc")
-frame_progress = 0.19962998
+frame_progress = 0.03035051
 offset = Vector2(12, 0)
 script = ExtResource("27_3opvd")
 
 [node name="fire" type="AnimatedSprite2D" parent="ritual" unique_id=1814690707]
 position = Vector2(-1, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44511455
+frame_progress = 0.44092003
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire2" type="AnimatedSprite2D" parent="ritual" unique_id=1948383660]
 position = Vector2(26, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44511455
+frame_progress = 0.44092003
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire3" type="AnimatedSprite2D" parent="ritual" unique_id=994824683]
 position = Vector2(-13, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44511455
+frame_progress = 0.44092003
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire4" type="AnimatedSprite2D" parent="ritual" unique_id=1507749045]
 position = Vector2(37, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44511455
+frame_progress = 0.44092003
 script = ExtResource("27_3opvd")
 random_frame = true
 

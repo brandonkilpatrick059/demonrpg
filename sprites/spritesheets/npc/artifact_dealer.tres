@@ -48,6 +48,6 @@ animations = [{
 "texture": SubResource("AtlasTexture_triqj")
 }],
 "loop": 1,
-"name": &"stand_down",
+"name": &"default",
 "speed": 2.0
 }]

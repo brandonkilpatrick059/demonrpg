@@ -1472,7 +1472,7 @@ sprite_frames = ExtResource("39_h3wx6")
 
 [node name="ShadeMonster_wraiths8" parent="encounters" unique_id=901391579 instance=ExtResource("37_h3wx6")]
 z_index = 2
-position = Vector2(1344, 1488)
+position = Vector2(1320, 1536)
 encounter = ExtResource("38_w2q8d")
 sprite_frames = ExtResource("39_h3wx6")
 
