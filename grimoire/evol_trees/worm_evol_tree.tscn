@@ -41,3 +41,8 @@ position = Vector2(96, 192)
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(0, -96)
 up_arrow = true
+path_names = Array[String](["Dog"])
+
+[node name="Hound" parent="." unique_id=661524191 instance=ExtResource("2_rbkib")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(0, -228)

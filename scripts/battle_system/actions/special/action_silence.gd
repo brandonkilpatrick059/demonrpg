@@ -29,7 +29,7 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 func _ready() -> void:
 	action_name = "SILENCE"
 	target_type = TargetType.ANY_OPPONENT
-	#energy_cost = 2
+	energy_cost = 1
 
 func clean_up():
 	cast_magic = false
@@ -38,7 +38,7 @@ func clean_up():
 func get_summary(actor : Familiar)-> String:
 	var summary : String = ""
 	summary = str(summary,str(summary,get_action_name()))
-	summary = str(summary,"-[color=yellow]SILENCES[/color] THE TARGET'S NEXT ACTION")
+	summary = str(summary,"-[color=yellow]SILENCES[/color][color=white] THE TARGET'S NEXT ACTION[/color]")
 	return summary
 
 func get_base() -> int:

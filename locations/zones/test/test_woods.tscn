@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dxnoqj25neeu5" path="res://battle/encounters/homunculus_encounter_2.tscn" id="8_k5gmn"]
 [ext_resource type="PackedScene" uid="uid://2yrht2mwt7i7" path="res://battle/encounters/gark_encounter_1.tscn" id="9_mlshd"]
 [ext_resource type="PackedScene" uid="uid://bv2lu1cqenfuq" path="res://battle/encounters/gark_encounter_2.tscn" id="10_6067c"]
+[ext_resource type="PackedScene" uid="uid://bfr1438c6fbr0" path="res://player/player.tscn" id="11_eb8o1"]
 [ext_resource type="PackedScene" uid="uid://cip4dkb2egmnv" path="res://battle/encounters/martyr_encounter_1.tscn" id="11_f2cr1"]
 [ext_resource type="PackedScene" uid="uid://c5e1w7vfebiaw" path="res://locations/zone_link.tscn" id="14_8kbfj"]
 
@@ -118,3 +119,9 @@ debug_color = Color(1, 0.836507, 0.421465, 0.713726)
 
 [node name="load_in" type="Node2D" parent="ZoneLink" unique_id=1937500177]
 position = Vector2(0, 1464)
+
+[node name="Player" parent="." unique_id=122139857 instance=ExtResource("11_eb8o1")]
+position = Vector2(24, 72)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=898659773 groups=["camera"]]
+position = Vector2(12, -11)

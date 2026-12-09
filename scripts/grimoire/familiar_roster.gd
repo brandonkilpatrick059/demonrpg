@@ -5,7 +5,7 @@ var full_roster : Array[Familiar] = []
 
 var known_roster : Array[String] = []
 
-@export var debug_mode : bool = false
+@export var debug_mode : bool = true
 
 func _ready() -> void:
 	for child : Familiar in $roster.get_children():

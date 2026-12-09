@@ -12,7 +12,7 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 	var announcement : String = announcment_english
 	if(actor == target):
 		announcement = announcment_english_reflexive
-	var ret_string = announcment_english.replace("[ACTOR]",actor.get_familiar_name())
+	var ret_string = announcement.replace("[ACTOR]",actor.get_familiar_name())
 	ret_string = ret_string.replace("[TARGET]",target.get_familiar_name())
 	var team : String = ""
 	if (actor.is_hostile()):

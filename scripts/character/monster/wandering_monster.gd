@@ -1,4 +1,4 @@
-class_name NPC extends Area2D
+class_name WanderingMonster extends Area2D
 
 @export var encounter : PackedScene
 @export var wander_wait_min : float = 2.0

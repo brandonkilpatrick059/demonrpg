@@ -49,6 +49,7 @@
 [ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="47_ptxhe"]
 [ext_resource type="AudioStream" uid="uid://bxhoci7lrm6uh" path="res://audio/effects/sluice_gate_close.ogg" id="48_a27kt"]
 [ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="49_ptxhe"]
+[ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="50_4shu0"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="50_a27kt"]
 [ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="51_umej4"]
 [ext_resource type="PackedScene" uid="uid://b5k1bk13hyfrl" path="res://equip_items/equip_item_sharp_fang.tscn" id="52_r3xvr"]
@@ -1490,7 +1491,7 @@ script = ExtResource("45_3k4hr")
 gamestate_key = "MANOR_GATE"
 run_if_state = "GATHERED"
 default_state = "FALSE"
-run_scripts = [NodePath("open_gate"), NodePath("play_sound"), NodePath("play_text")]
+run_scripts = [NodePath("open_gate"), NodePath("play_sound"), NodePath("play_text"), NodePath("queue_free_self")]
 
 [node name="open_gate" type="Node" parent="interactable_area_gate" unique_id=96718158 node_paths=PackedStringArray("gate")]
 script = ExtResource("46_e72uc")
@@ -1512,6 +1513,10 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="interactable_area_gate" unique_id=689061316]
 polygon = PackedVector2Array(-2088, 3912, -2040, 3912, -2040, 3984, -2088, 3984)
+
+[node name="queue_free_self" type="Node" parent="interactable_area_gate" unique_id=767424748 node_paths=PackedStringArray("nodes")]
+script = ExtResource("50_4shu0")
+nodes = [NodePath("..")]
 
 [node name="item_pickups" type="Node2D" parent="." unique_id=1451720964]
 

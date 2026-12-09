@@ -21,6 +21,7 @@
 [ext_resource type="PackedScene" uid="uid://s6bftvancghb" path="res://battle/encounters/ghost_town/walker_stalf.tscn" id="19_1qaf8"]
 [ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="20_mn1fo"]
 [ext_resource type="PackedScene" uid="uid://b48rgwlctb6jg" path="res://mechanism/hole.tscn" id="21_1qaf8"]
+[ext_resource type="PackedScene" uid="uid://dslgdul1acjoc" path="res://battle/encounters/ghost_town/walker_stalker.tscn" id="21_l3p1m"]
 [ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="23_l3p1m"]
 [ext_resource type="PackedScene" uid="uid://5p4stnatam7k" path="res://equip_items/equip_item_cloudy_cross.tscn" id="24_682j7"]
 
@@ -438,16 +439,16 @@ position = Vector2(240, 0)
 encounter = ExtResource("19_1qaf8")
 sprite_frames = ExtResource("20_mn1fo")
 
-[node name="ShadeMonster_walker_stalf2" parent="encounters" unique_id=331820355 instance=ExtResource("18_qm42l")]
+[node name="ShadeMonster_walker_stalker" parent="encounters" unique_id=331820355 instance=ExtResource("18_qm42l")]
 z_index = 2
 position = Vector2(-288, 288)
-encounter = ExtResource("19_1qaf8")
+encounter = ExtResource("21_l3p1m")
 sprite_frames = ExtResource("20_mn1fo")
 
-[node name="ShadeMonster_walker_stalf3" parent="encounters" unique_id=1580444656 instance=ExtResource("18_qm42l")]
+[node name="ShadeMonster_walker_stalker2" parent="encounters" unique_id=1580444656 instance=ExtResource("18_qm42l")]
 z_index = 2
 position = Vector2(360, 312)
-encounter = ExtResource("19_1qaf8")
+encounter = ExtResource("21_l3p1m")
 sprite_frames = ExtResource("20_mn1fo")
 
 [node name="npc_fence" type="StaticBody2D" parent="." unique_id=113849474]

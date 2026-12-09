@@ -227,7 +227,7 @@ func actor_apply_type_item_buffs(pkg : BattlePkg) -> BattlePkg:
 						var type_name : String = target_type.get_type_name_text()
 						var self_index = pkg.get_targets().find(self)
 						var final_damage = pkg.get_final_damages()[self_index]
-						if(buff.get_add_dealt_phys_dmg_to_type() == type_name):
+						if(type_name.contains(buff.get_add_dealt_phys_dmg_to_type())):
 							dmg_scale  = buff.get_type_dealt_phys_dmg_scale_add()
 							amt = int(ceili(damage * dmg_scale))
 							final_buff = final_buff + amt
@@ -242,7 +242,7 @@ func actor_apply_type_item_buffs(pkg : BattlePkg) -> BattlePkg:
 						var type_name : String = target_type.get_type_name_text()
 						var self_index = pkg.get_targets().find(self)
 						var final_damage = pkg.get_final_damages()[self_index]
-						if(buff.get_add_dealt_magic_dmg_to_type() == type_name):
+						if(type_name.contains(buff.get_add_dealt_magic_dmg_to_type())):
 							dmg_scale  = buff.get_type_dealt_magic_dmg_scale_add()
 							amt = int(ceili(damage * dmg_scale))
 							final_buff = final_buff + amt

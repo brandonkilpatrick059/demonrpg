@@ -5,13 +5,21 @@
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="3_loosb"]
 [ext_resource type="Script" uid="uid://b6fdrae6jevs0" path="res://scripts/utility/audio_player.gd" id="4_qnxqw"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_blokh"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_qnxqw"]
+light_mode = 1
+
 [node name="InterfaceMessage" type="Node2D" unique_id=1870828427]
 script = ExtResource("1_1yhxh")
 
 [node name="background" type="Sprite2D" parent="." unique_id=276731760]
+material = SubResource("CanvasItemMaterial_blokh")
 texture = ExtResource("2_qnxqw")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=94443395]
+material = SubResource("CanvasItemMaterial_qnxqw")
 offset_left = -30.0
 offset_top = -18.0
 offset_right = 30.0

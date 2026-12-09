@@ -1,4 +1,4 @@
-class_name Monster extends StaticBody2D
+class_name NPC extends StaticBody2D
 
 @export var wander_wait_min : float = 2.0
 @export var wander_wait_max : float = 8.0

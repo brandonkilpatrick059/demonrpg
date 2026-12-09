@@ -976,10 +976,11 @@ func get_next_action():
 				#check if there is a forced action set to replace the next action
 				#by this actor
 				var actor = current_action.get_actor()
-				var forced_action : ActionQueueItem = check_forced_action_queue(actor)
-				if(forced_action != null):
-					#if so, set up that action instead
-					current_action = forced_action
+				if(actor != null):
+					var forced_action : ActionQueueItem = check_forced_action_queue(actor)
+					if(forced_action != null):
+						#if so, set up that action instead
+						current_action = forced_action
 				current_battle_action = current_action.get_action()
 				current_actor = current_action.get_actor()
 				current_targets = current_action.get_targets()

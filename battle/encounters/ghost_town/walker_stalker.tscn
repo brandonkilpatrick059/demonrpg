@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dslgdul1acjoc"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_irfcv"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_xsxqv"]
+[ext_resource type="PackedScene" uid="uid://5cl0snotsklx" path="res://familiars/base/L1_walker.tscn" id="3_ghf2o"]
+[ext_resource type="PackedScene" uid="uid://b027l1myrvvxx" path="res://familiars/base/L2_stalker.tscn" id="4_irfcv"]
+
+[node name="walker_scryer" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_irfcv")
+opponents = [NodePath("L1walker"), NodePath("L1walker2"), NodePath("L2stalker")]
+music = ExtResource("2_xsxqv")
+
+[node name="L1walker" parent="." unique_id=2120251354 instance=ExtResource("3_ghf2o")]
+visible = false
+max_hp = 40
+current_hp = 40
+attack = 1
+magic = 10
+capture_hp_percent = 0.2
+action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
+
+[node name="L1walker2" parent="." unique_id=1037086984 instance=ExtResource("3_ghf2o")]
+visible = false
+max_hp = 40
+current_hp = 40
+attack = 1
+magic = 10
+capture_hp_percent = 0.2
+action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
+
+[node name="L2stalker" parent="." unique_id=1320159103 instance=ExtResource("4_irfcv")]
+max_hp = 60
+current_hp = 60
+magic = 10
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "BLIGHT", "FEED", "SILENCE", "SILENCE"])

@@ -166,6 +166,9 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_c4cjw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a0gng")
 }],
 "loop": 1,
 "name": &"magic",

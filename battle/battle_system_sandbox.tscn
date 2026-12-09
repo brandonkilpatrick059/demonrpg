@@ -32,8 +32,8 @@ shader_parameter/slant = 4.7499999933364734e-08
 
 [node name="BattleSystem" parent="." unique_id=883968846 node_paths=PackedStringArray("opponent_familiars", "player_familiars") instance=ExtResource("1_13ec6")]
 position = Vector2(160, 90)
-opponent_familiars = [NodePath("opponents/L2maleye"), NodePath("opponents/L2shax"), NodePath("opponents/L2maleye3"), NodePath("opponents/L2maleye4")]
-player_familiars = [NodePath("player/L3moloch"), NodePath("player/L2stalker")]
+opponent_familiars = [NodePath("opponents/L2maleye"), NodePath("opponents/L2maleye3"), NodePath("opponents/L2maleye4"), NodePath("opponents/L2stalker")]
+player_familiars = [NodePath("player/L3moloch"), NodePath("player/L2stalker"), NodePath("player/L2shax")]
 music = ExtResource("2_k5gt0")
 is_sandbox = true
 
@@ -51,11 +51,11 @@ current_hp = 60
 max_hp = 60
 current_hp = 60
 
-[node name="L2shax" parent="BattleSystem/opponents" unique_id=749472024 instance=ExtResource("4_xl0jl")]
-max_hp = 50
-current_hp = 50
-attack = 2
-defense = 8
+[node name="L2stalker" parent="BattleSystem/opponents" unique_id=228768073 instance=ExtResource("8_mte6a")]
+max_hp = 80
+current_hp = 80
+magic = 10
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "SILENCE", "SILENCE"])
 
 [node name="player" type="Node2D" parent="BattleSystem" unique_id=310176509]
 
@@ -67,6 +67,13 @@ magic = 10
 [node name="L2stalker" parent="BattleSystem/player" unique_id=1384717278 instance=ExtResource("8_mte6a")]
 max_hp = 80
 current_hp = 80
+magic = 10
+
+[node name="L2shax" parent="BattleSystem/player" unique_id=749472024 instance=ExtResource("4_xl0jl")]
+max_hp = 50
+current_hp = 50
+attack = 8
+defense = 8
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)

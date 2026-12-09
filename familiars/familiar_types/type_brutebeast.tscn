@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://drghu2x4xl7u7"]
+
+[ext_resource type="Script" uid="uid://3y01n3e0iog5" path="res://scripts/familiars/familiar_type.gd" id="1_xg7av"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="2_bgmir"]
+[ext_resource type="Script" uid="uid://cuq15w51x46sv" path="res://scripts/familiars/type_item_sys/post_battle_buff.gd" id="3_dpwgk"]
+[ext_resource type="Script" uid="uid://bpa75ml4nt3qr" path="res://scripts/familiars/type_item_sys/post_heal_buff.gd" id="4_4dswb"]
+
+[node name="TypeBruteBeast" type="Node" unique_id=696639826 node_paths=PackedStringArray("name_text", "description_1_text", "description_2_text", "post_battle_buffs", "post_heal_buffs")]
+script = ExtResource("1_xg7av")
+name_text = NodePath("name")
+description_1_text = NodePath("description_1")
+description_2_text = NodePath("description_2")
+post_battle_buffs = [NodePath("magic_weakness")]
+post_heal_buffs = [NodePath("heal_buff")]
+
+[node name="name" type="Node" parent="." unique_id=67882527]
+script = ExtResource("2_bgmir")
+language_map = Array[String](["english"])
+text = Array[String](["BRUTE BEAST"])
+
+[node name="description_1" type="Node" parent="." unique_id=197035765]
+script = ExtResource("2_bgmir")
+language_map = Array[String](["english"])
+text = Array[String](["[color=green]+30%[/color] WHEN[color=blue] HEALED[/color]"])
+
+[node name="description_2" type="Node" parent="." unique_id=1383882342]
+script = ExtResource("2_bgmir")
+language_map = Array[String](["english"])
+text = Array[String](["[color=yellow]50%[/color] [color=red]WEAKNESS[/color] TO [color=blue]MAGIC DAMAGE[/color]"])
+
+[node name="magic_weakness" type="Node" parent="." unique_id=445723168]
+script = ExtResource("3_dpwgk")
+magic_dmg_scale_add = 0.5
+
+[node name="heal_buff" type="Node" parent="." unique_id=1121113819]
+script = ExtResource("4_4dswb")
+heal_scale_add = 0.3
