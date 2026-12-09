@@ -609,36 +609,36 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="encounters" type="Node2D" parent="." unique_id=1902711287]
 
-[node name="npc_fence" type="StaticBody2D" parent="." unique_id=113849474]
+[node name="monster_fence" type="StaticBody2D" parent="." unique_id=113849474]
 visible = false
-collision_layer = 4
+collision_layer = 16
 collision_mask = 0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="npc_fence" unique_id=1563028113]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="monster_fence" unique_id=1563028113]
 position = Vector2(-288, 576)
 polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
 
-[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="npc_fence" unique_id=1819689151]
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="monster_fence" unique_id=1819689151]
 position = Vector2(-48, 792)
 polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
 
-[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="npc_fence" unique_id=1468199646]
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="monster_fence" unique_id=1468199646]
 position = Vector2(-288, 792)
 polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
 
-[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="npc_fence" unique_id=721778592]
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="monster_fence" unique_id=721778592]
 position = Vector2(-192, 696)
 polygon = PackedVector2Array(192, -552, 264, -552, 264, -528, 192, -528)
 
-[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="npc_fence" unique_id=767360445]
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="monster_fence" unique_id=767360445]
 position = Vector2(-504, 552)
 polygon = PackedVector2Array(192, -576, 216, -576, 216, -528, 192, -528)
 
-[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="npc_fence" unique_id=437398007]
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="monster_fence" unique_id=437398007]
 position = Vector2(672, -1152)
 polygon = PackedVector2Array(192, -552, 216, -552, 216, -528, 192, -528)
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="npc_fence" unique_id=2142293931]
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="monster_fence" unique_id=2142293931]
 polygon = PackedVector2Array(528, -960, 528, -936, 552, -936, 552, -960)
 
 [node name="WanderingMonster" parent="." unique_id=331820355 instance=ExtResource("15_e0ld4")]

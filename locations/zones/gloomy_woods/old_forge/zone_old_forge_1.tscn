@@ -451,32 +451,32 @@ text = Array[String](["(It begins to speak)"])
 [node name="text11" type="Node" parent="interact_zone_imp/play_texts" unique_id=1289129694]
 script = ExtResource("17_sf0dg")
 language_map = Array[String](["english"])
-text = Array[String](["\"[color=white]This one looks just like The Master.[/color]\""])
+text = Array[String](["[color=white]This one looks just like The Master.[/color]"])
 
 [node name="text12" type="Node" parent="interact_zone_imp/play_texts" unique_id=390828086]
 script = ExtResource("17_sf0dg")
 language_map = Array[String](["english"])
-text = Array[String](["\"[color=white]It must be the Younger Sister...[/color]\""])
+text = Array[String](["[color=white]It must be the Younger Sister...[/color]"])
 
 [node name="text13" type="Node" parent="interact_zone_imp/play_texts" unique_id=364633466]
 script = ExtResource("17_sf0dg")
 language_map = Array[String](["english"])
-text = Array[String](["\"[color=white]The Master left me here to guide you down the mountain.[/color]\""])
+text = Array[String](["[color=white]The Master left me here to guide you down the mountain.[/color]"])
 
 [node name="text16" type="Node" parent="interact_zone_imp/play_texts" unique_id=1234937885]
 script = ExtResource("17_sf0dg")
 language_map = Array[String](["english"])
-text = Array[String](["\"[color=white]Do not be afraid...[/color]\""])
+text = Array[String](["[color=white]Do not be afraid...[/color]"])
 
 [node name="text14" type="Node" parent="interact_zone_imp/play_texts" unique_id=1410228236]
 script = ExtResource("17_sf0dg")
 language_map = Array[String](["english"])
-text = Array[String](["\"[color=white]Come closer-[/color]\""])
+text = Array[String](["[color=white]Come closer-[/color]"])
 
 [node name="text15" type="Node" parent="interact_zone_imp/play_texts" unique_id=1977941496]
 script = ExtResource("17_sf0dg")
 language_map = Array[String](["english"])
-text = Array[String](["\"[color=white]Let me help you...[/color]\""])
+text = Array[String](["[color=white]Let me help you...[/color]"])
 
 [node name="laugh_2" type="AudioStreamPlayer2D" parent="." unique_id=789788775]
 position = Vector2(1608, 528)

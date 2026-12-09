@@ -109,7 +109,7 @@ tile_set = ExtResource("3_0ehei")
 [node name="TileMapLayer_terrain" type="TileMapLayer" parent="." unique_id=1713550918]
 modulate = Color(0.2790804, 0.19608897, 0.12975305, 1)
 z_index = -1
-tile_map_data = PackedByteArray("AAACAAEAAQACAAYAAAACAAIAAQACAAYAAAASAAMAAQACAAYAAAASAAIAAQACAAYAAADs/7r/AQACAAYAAADs/7v/AQACAAYAAAAAAOj/AQACAAYAAAAAAOn/AQACAAYAAAAUAOj/AQACAAYAAAAUAOn/AQACAAYAAAABALr/AQACAAYAAAABALv/AQACAAYAAAAqAP//AQACAAYAAAAqAAAAAQACAAYAAADs/4j/AQACAAYAAADs/4f/AQACAAYAAADs/4b/AQACAAYAAADs/57/AQACAAYAAADs/5//AQACAAYAAADs/6D/AQACAAYAAAAlALr/AQADAAkAAAAlALv/AQADAAkAAAAmALr/AQADAAkAAAAmALv/AQADAAkAAAAnALr/AQADAAkAAAAnALv/AQADAAkAAAAoALr/AQADAAkAAAAoALv/AQADAAkAAAApALr/AQADAAkAAAApALv/AQADAAkAAAAqALr/AQADAAkAAAAqALv/AQADAAkAAAArALr/AQADAAkAAAArALv/AQADAAkAAAAlALz/AQABAAoAAAAmALz/AQABAAoAAAAnALz/AQADAAoAAAAoALz/AQAEAAoAAAApALz/AQABAAoAAAAqALz/AQACAAoAAAArALz/AQADAAoAAAAlALn/AQADAAkAAAAmALn/AQADAAkAAAAnALn/AQADAAkAAAAoALn/AQADAAkAAAApALn/AQADAAkAAAAqALn/AQADAAkAAAArALn/AQADAAkAAAA=")
+tile_map_data = PackedByteArray("AAACAAEAAQACAAYAAAACAAIAAQACAAYAAAASAAMAAQACAAYAAAASAAIAAQACAAYAAADs/7r/AQACAAYAAADs/7v/AQACAAYAAAAAAOj/AQACAAYAAAAAAOn/AQACAAYAAAAUAOj/AQACAAYAAAAUAOn/AQACAAYAAAABALr/AQACAAYAAAABALv/AQACAAYAAAAqAP//AQACAAYAAAAqAAAAAQACAAYAAADs/4j/AQACAAYAAADs/4f/AQACAAYAAADs/4b/AQACAAYAAADs/57/AQACAAYAAADs/5//AQACAAYAAADs/6D/AQACAAYAAAAlALr/AQADAAkAAAAlALv/AQADAAkAAAAmALr/AQADAAkAAAAmALv/AQADAAkAAAAnALr/AQADAAkAAAAnALv/AQADAAkAAAAoALr/AQADAAkAAAAoALv/AQADAAkAAAApALr/AQADAAkAAAApALv/AQADAAkAAAAqALr/AQADAAkAAAAqALv/AQADAAkAAAArALr/AQADAAkAAAArALv/AQADAAkAAAAlALz/AQAEAAoAAAAmALz/AQAEAAoAAAAnALz/AQAEAAoAAAAoALz/AQAEAAoAAAApALz/AQABAAoAAAAqALz/AQACAAoAAAArALz/AQADAAoAAAAlALn/AQADAAkAAAAmALn/AQADAAkAAAAnALn/AQADAAkAAAAoALn/AQADAAkAAAApALn/AQADAAkAAAAqALn/AQADAAkAAAArALn/AQADAAkAAAA=")
 tile_set = ExtResource("10_ehcwo")
 
 [node name="TileMapLayer_black" type="TileMapLayer" parent="." unique_id=1193161970]
@@ -1058,82 +1058,82 @@ position = Vector2(72, -456)
 encounter = ExtResource("26_nwvyl")
 sprite_frames = ExtResource("25_e4asu")
 
-[node name="npc_fence" type="StaticBody2D" parent="." unique_id=326799641]
-collision_layer = 4
+[node name="monster_fence" type="StaticBody2D" parent="." unique_id=326799641]
+collision_layer = 16
 collision_mask = 0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="npc_fence" unique_id=1286966771]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="monster_fence" unique_id=1286966771]
 polygon = PackedVector2Array(528, 48, 528, 72, 576, 72, 576, 48)
 
-[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="npc_fence" unique_id=1815400392]
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="monster_fence" unique_id=1815400392]
 position = Vector2(144, 0)
 polygon = PackedVector2Array(-144, 240, -144, 264, -96, 264, -96, 240)
 
-[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="npc_fence" unique_id=185781320]
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="monster_fence" unique_id=185781320]
 position = Vector2(624, -24)
 polygon = PackedVector2Array(-144, 240, -144, 264, -96, 264, -96, 240, -96, 216, -120, 216, -120, 240)
 
-[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="npc_fence" unique_id=1947797230]
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="monster_fence" unique_id=1947797230]
 position = Vector2(600, -624)
 polygon = PackedVector2Array(-168, 240, -168, 264, -168, 288, -144, 288, -144, 264, -120, 264, -120, 288, -96, 288, -96, 264, -96, 264, -96, 240)
 
-[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="npc_fence" unique_id=787616492]
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="monster_fence" unique_id=787616492]
 position = Vector2(600, -840)
 polygon = PackedVector2Array(-144, 240, -144, 264, -120, 264, -120, 240)
 
-[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="npc_fence" unique_id=299791304]
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="monster_fence" unique_id=299791304]
 position = Vector2(168, -840)
 polygon = PackedVector2Array(-144, 240, -144, 264, -120, 264, -120, 240)
 
-[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="npc_fence" unique_id=166606716]
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="monster_fence" unique_id=166606716]
 position = Vector2(-312, -1104)
 polygon = PackedVector2Array(-144, 216, -144, 264, -120, 264, -120, 216)
 
-[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="npc_fence" unique_id=704000506]
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="monster_fence" unique_id=704000506]
 position = Vector2(-312, -1920)
 polygon = PackedVector2Array(-144, 216, -144, 264, -120, 264, -120, 216)
 
-[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="npc_fence" unique_id=59228974]
+[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="monster_fence" unique_id=59228974]
 position = Vector2(-264, -1752)
 polygon = PackedVector2Array(-144, 216, -144, 264, -120, 264, -120, 216)
 
-[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="npc_fence" unique_id=131360415]
+[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="monster_fence" unique_id=131360415]
 position = Vector2(144, -1920)
 polygon = PackedVector2Array(-144, 216, -144, 264, -120, 264, -120, 216)
 
-[node name="CollisionPolygon2D16" type="CollisionPolygon2D" parent="npc_fence" unique_id=542968341]
+[node name="CollisionPolygon2D16" type="CollisionPolygon2D" parent="monster_fence" unique_id=542968341]
 position = Vector2(96, -1704)
 polygon = PackedVector2Array(-144, 168, -144, 264, -120, 264, -120, 168)
 
-[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="npc_fence" unique_id=1497092708]
+[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="monster_fence" unique_id=1497092708]
 position = Vector2(552, -1728)
 polygon = PackedVector2Array(-144, 240, -144, 264, -48, 264, -48, 240)
 
-[node name="CollisionPolygon2D15" type="CollisionPolygon2D" parent="npc_fence" unique_id=576192453]
+[node name="CollisionPolygon2D15" type="CollisionPolygon2D" parent="monster_fence" unique_id=576192453]
 position = Vector2(-336, -2376)
 polygon = PackedVector2Array(-168, 240, -168, 264, -48, 264, -48, 240)
 
-[node name="CollisionPolygon2D17" type="CollisionPolygon2D" parent="npc_fence" unique_id=173358092]
+[node name="CollisionPolygon2D17" type="CollisionPolygon2D" parent="monster_fence" unique_id=173358092]
 position = Vector2(-336, -2376)
 polygon = PackedVector2Array(-120, 144, -120, 168, -96, 168, -96, 144)
 
-[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="npc_fence" unique_id=1205428193]
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="monster_fence" unique_id=1205428193]
 polygon = PackedVector2Array(-360, -2856, -360, -2832, -336, -2832, -336, -2856)
 
-[node name="CollisionPolygon2D18" type="CollisionPolygon2D" parent="npc_fence" unique_id=1706412098]
+[node name="CollisionPolygon2D18" type="CollisionPolygon2D" parent="monster_fence" unique_id=1706412098]
 position = Vector2(-96, -96)
 polygon = PackedVector2Array(-360, -2856, -360, -2832, -336, -2832, -336, -2856)
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="npc_fence" unique_id=497486123]
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="monster_fence" unique_id=497486123]
 polygon = PackedVector2Array(-384, -504, -384, -480, -336, -480, -336, -504)
 
-[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="npc_fence" unique_id=917347772]
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="monster_fence" unique_id=917347772]
 polygon = PackedVector2Array(456, -1656, 456, -1632, 504, -1632, 504, -1656)
 
 [node name="altar" type="StaticBody2D" parent="." unique_id=1118835919 groups=["interactable"]]
 position = Vector2(984, -1680)
 script = ExtResource("27_fwl25")
-location_name = "RUINED CHURCH"
+location_name = "FORGOTTEN CHAPEL"
 location_scene_path = "res://locations/zones/ghost_town/interiors/ghost_town_interiors_L1.tscn"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="altar" unique_id=1503590487]
@@ -1156,7 +1156,7 @@ collision_enabled = false
 visible = false
 material = SubResource("CanvasItemMaterial_gnc51")
 collision_layer = 0
-location_text = "RUINED CHURCH"
+location_text = "FORGOTTEN CHAPEL"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="LocationText" unique_id=883795348]
 polygon = PackedVector2Array(816, -1440, 1128, -1440, 1128, -1776, 816, -1776)

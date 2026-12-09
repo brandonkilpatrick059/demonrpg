@@ -333,66 +333,66 @@ shape = SubResource("RectangleShape2D_cea73")
 position = Vector2(672, 2904)
 shape = SubResource("RectangleShape2D_cea73")
 
-[node name="npc_fence" type="StaticBody2D" parent="." unique_id=491291431]
-collision_layer = 4
+[node name="monster_fence" type="StaticBody2D" parent="." unique_id=491291431]
+collision_layer = 16
 collision_mask = 0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="npc_fence" unique_id=451085790]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="monster_fence" unique_id=451085790]
 polygon = PackedVector2Array(624, 2592, 624, 2616, 744, 2616, 744, 2592)
 
-[node name="CollisionPolygon2D15" type="CollisionPolygon2D" parent="npc_fence" unique_id=1416834977]
+[node name="CollisionPolygon2D15" type="CollisionPolygon2D" parent="monster_fence" unique_id=1416834977]
 position = Vector2(432, -1128)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 744, 2616, 744, 2592)
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="npc_fence" unique_id=1588958600]
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="monster_fence" unique_id=1588958600]
 position = Vector2(240, -96)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="npc_fence" unique_id=699977392]
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="monster_fence" unique_id=699977392]
 position = Vector2(384, -96)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="npc_fence" unique_id=401345295]
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="monster_fence" unique_id=401345295]
 position = Vector2(504, -504)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="npc_fence" unique_id=316309515]
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="monster_fence" unique_id=316309515]
 position = Vector2(240, -696)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="npc_fence" unique_id=279821708]
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="monster_fence" unique_id=279821708]
 position = Vector2(336, -1008)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="npc_fence" unique_id=1600807019]
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="monster_fence" unique_id=1600807019]
 position = Vector2(576, -1008)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="npc_fence" unique_id=1266823110]
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="monster_fence" unique_id=1266823110]
 position = Vector2(912, -960)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="npc_fence" unique_id=1646722917]
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="monster_fence" unique_id=1646722917]
 position = Vector2(1056, -1008)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="npc_fence" unique_id=315776791]
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="monster_fence" unique_id=315776791]
 position = Vector2(864, -552)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="npc_fence" unique_id=755917491]
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="monster_fence" unique_id=755917491]
 position = Vector2(1008, -528)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="npc_fence" unique_id=1972346488]
+[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="monster_fence" unique_id=1972346488]
 position = Vector2(840, -120)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="npc_fence" unique_id=1685727124]
+[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="monster_fence" unique_id=1685727124]
 position = Vector2(1032, -48)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
-[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="npc_fence" unique_id=1654877995]
+[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="monster_fence" unique_id=1654877995]
 position = Vector2(1152, -552)
 polygon = PackedVector2Array(624, 2592, 624, 2616, 648, 2616, 696, 2616, 696, 2592, 696, 2568, 672, 2568, 672, 2592, 648, 2592, 648, 2568, 624, 2568)
 
