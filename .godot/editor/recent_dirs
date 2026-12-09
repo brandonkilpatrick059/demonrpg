@@ -1,3 +1,4 @@
+res://sprites/spritesheets/npc/
 res://sprites/spritesheets/familiars/
 res://sprites/spritesheets/equip_items/
 res://sprites/spritesheets/props/interior/
@@ -14,7 +15,6 @@ res://interface/
 res://scripts/grimoire/
 res://utility/
 res://sprites/spritesheets/battle/actions/
-res://sprites/spritesheets/npc/
 C:/dev/demon_rpg_web_test_16/
 C:/dev/demon_rpg_web_test_15/
 C:/dev/

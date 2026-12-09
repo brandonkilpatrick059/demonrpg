@@ -10,7 +10,7 @@
 [ext_resource type="Shader" uid="uid://diden6j6u8tjh" path="res://shaders/screen_shader.gdshader" id="6_je83m"]
 [ext_resource type="PackedScene" uid="uid://5cl0snotsklx" path="res://familiars/base/L1_walker.tscn" id="7_2gs5w"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_ak4ce"]
-[ext_resource type="PackedScene" uid="uid://brxnfsumjbra8" path="res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L4.tscn" id="8_vlo4x"]
+[ext_resource type="PackedScene" uid="uid://df5ncrl40taga" path="res://locations/zones/ghost_town/interiors/ghost_town_interiors_L1.tscn" id="11_2gs5w"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vlo4x"]
 light_mode = 1
@@ -74,14 +74,14 @@ shader_parameter/pixel_strength = -4.0
 [node name="zone_manager" type="Node2D" unique_id=576886889 node_paths=PackedStringArray("current_zone")]
 y_sort_enabled = true
 script = ExtResource("1_5ulbo")
-current_zone = NodePath("ZoneManorL4")
+current_zone = NodePath("ZoneGhostTownInteriorsL1")
 
 [node name="gamestate" parent="." unique_id=1216957 instance=ExtResource("5_5ulbo")]
 states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE", "MANOR_ATTIC"])
 states_map_values = Array[String](["TRUE", "TRUE", "TRUE", "GATHERED"])
 
 [node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
-position = Vector2(-216, 216)
+position = Vector2(936, -1464)
 familiar_team = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L1walker")]
 pentacle_charms = 3
 
@@ -184,4 +184,4 @@ offset_bottom = 1170.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ZoneManorL4" parent="." unique_id=797840269 instance=ExtResource("8_vlo4x")]
+[node name="ZoneGhostTownInteriorsL1" parent="." unique_id=797840269 instance=ExtResource("11_2gs5w")]

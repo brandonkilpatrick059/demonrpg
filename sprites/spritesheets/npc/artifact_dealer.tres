@@ -1,0 +1,53 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cefxx8xjkssqg"]
+
+[ext_resource type="Texture2D" uid="uid://brgo12mm6abx6" path="res://sprites/spritesheets/npc/artifact_dealer.png" id="1_m8sx4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o2n5w"]
+atlas = ExtResource("1_m8sx4")
+region = Rect2(0, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jn5w5"]
+atlas = ExtResource("1_m8sx4")
+region = Rect2(72, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_obymn"]
+atlas = ExtResource("1_m8sx4")
+region = Rect2(144, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ymkrf"]
+atlas = ExtResource("1_m8sx4")
+region = Rect2(144, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_huwap"]
+atlas = ExtResource("1_m8sx4")
+region = Rect2(72, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_triqj"]
+atlas = ExtResource("1_m8sx4")
+region = Rect2(0, 0, 72, 72)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o2n5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jn5w5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_obymn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ymkrf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_huwap")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_triqj")
+}],
+"loop": 1,
+"name": &"stand_down",
+"speed": 2.0
+}]
