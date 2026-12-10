@@ -1,3 +1,5 @@
+CollisionShape2D
+Area2D
 Node
 Text
 AudioStreamPlayer
@@ -7,8 +9,6 @@ CollisionPolygon2D
 Node2D
 Camera2D
 PostBattleBuff
-Area2D
 RigidBody2D
 StaticBody2D
-CollisionShape2D
 Parallax2D

@@ -1,4 +1,4 @@
-GDScript
 SpriteFrames
+GDScript
 TileSet
 Shader

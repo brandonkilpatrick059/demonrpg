@@ -72,3 +72,11 @@ res://scripts/utility/run_scripts/start_artifact_trade.gd
 res://scripts/utility/run_scripts/toggle_physics_process.gd
 res://sprites/tile_atlas.tres
 res://scripts/character/player/player.gd
+res://equip_items/equip_item_sharp_fang.tscn
+res://locations/zones/ghost_town/interiors/zone_ghost_town_entrance_interior.tscn
+res://sprites/spritesheets/monsters/shade_monster_3.tres
+res://sprites/spritesheets/npc/seal_trader.tres
+res://npc/npc_seal_trader.tscn
+res://scripts/character/npc/npc_seal_trader.gd
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_stables.tscn
+res://familiars/base/L3_geist.tscn

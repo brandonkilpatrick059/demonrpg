@@ -11,7 +11,7 @@ name_text = NodePath("name")
 description_text = NodePath("description")
 sprite_frames = ExtResource("2_oy0u3")
 post_battle_buffs = [NodePath("bleed_buff")]
-path_to_self = "res://equip_items/equip_item_sharp_fang.tscnfang"
+path_to_self = "res://equip_items/equip_item_sharp_fang.tscn"
 
 [node name="name" type="Node" parent="." unique_id=284124591]
 script = ExtResource("3_sd6tb")

@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="10_ixaad"]
 [ext_resource type="TileSet" uid="uid://oaaawdggdxv5" path="res://sprites/tile_atlas_foliage.tres" id="11_6msa2"]
 [ext_resource type="Texture2D" uid="uid://c0tdndx1fpj2s" path="res://sprites/props/effects/stables_heart.png" id="12_cmsjo"]
+[ext_resource type="PackedScene" uid="uid://blf55kw550rna" path="res://npc/npc_seal_trader.tscn" id="13_up5ya"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -22,7 +23,7 @@ size = Vector2(46, 48)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p2wre"]
 size = Vector2(24, 24)
 
-[node name="ZoneCliffsHouseInterior1" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
+[node name="ZoneRuinedEstateStableInterior" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_fblpl")
 zone_name = "Homestead Interior"
 zone_links = [NodePath("ZoneLink"), NodePath("ZoneLink2")]
@@ -203,3 +204,6 @@ collision_enabled = false
 [node name="heart" type="Sprite2D" parent="." unique_id=1947510954]
 position = Vector2(228, 108)
 texture = ExtResource("12_cmsjo")
+
+[node name="NPC_seal_trader" parent="." unique_id=1569602181 instance=ExtResource("13_up5ya")]
+position = Vector2(0, 120)

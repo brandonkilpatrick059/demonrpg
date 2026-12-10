@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://blf55kw550rna"]
+
+[ext_resource type="Script" uid="uid://duee3hyc5xroq" path="res://scripts/character/npc/npc_seal_trader.gd" id="1_o3bwk"]
+[ext_resource type="SpriteFrames" uid="uid://rjpqs2pmr6pd" path="res://sprites/spritesheets/npc/seal_trader.tres" id="2_o3bwk"]
+[ext_resource type="Script" uid="uid://dxmosqab7qxhy" path="res://scripts/utility/play_default_animation.gd" id="3_la6h2"]
+[ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="5_v5nr7"]
+[ext_resource type="AudioStream" uid="uid://dc2vqwx7kgk88" path="res://audio/effects/demon_salesman_greeting.ogg" id="6_uuc1u"]
+[ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="7_hp5nu"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="8_t2765"]
+[ext_resource type="PackedScene" uid="uid://b0amba2vp6pte" path="res://interface/generic_action_menu.tscn" id="9_vliwr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3wst"]
+size = Vector2(24, 24)
+
+[node name="NPC_seal_trader" type="StaticBody2D" unique_id=1569602181 groups=["artifact_dealer", "interactable"]]
+y_sort_enabled = true
+script = ExtResource("1_o3bwk")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=133978492]
+y_sort_enabled = true
+position = Vector2(12, -3)
+sprite_frames = ExtResource("2_o3bwk")
+animation = &"emerge"
+frame = 9
+frame_progress = 1.0
+script = ExtResource("3_la6h2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1722730895]
+position = Vector2(12, 12)
+shape = SubResource("RectangleShape2D_cea73")
+
+[node name="Timer" type="Timer" parent="." unique_id=1520419546]
+one_shot = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2078774209]
+max_distance = 256.0
+attenuation = 2.14355
+
+[node name="greeting_sound" type="Node" parent="." unique_id=1967508072]
+script = ExtResource("5_v5nr7")
+sound_stream = ExtResource("6_uuc1u")
+
+[node name="play_texts" type="Node" parent="." unique_id=1319936508 node_paths=PackedStringArray("texts")]
+script = ExtResource("7_hp5nu")
+texts = [NodePath("text"), NodePath("text3"), NodePath("text5"), NodePath("text7")]
+dark_texts = Array[bool]([true, true, true, true, true])
+
+[node name="text" type="Node" parent="play_texts" unique_id=567744996]
+script = ExtResource("8_t2765")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]No harm. No hurt.[/color]"])
+
+[node name="text3" type="Node" parent="play_texts" unique_id=1502676697]
+script = ExtResource("8_t2765")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]Me [color=purple]Seal-Maker[/color] [color=white]yes?[/color] "])
+
+[node name="text5" type="Node" parent="play_texts" unique_id=1222566669]
+script = ExtResource("8_t2765")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]Give me[/color] [color=red]tasty meat[/color]"])
+
+[node name="text7" type="Node" parent="play_texts" unique_id=1776742923]
+script = ExtResource("8_t2765")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]I give you [color=yellow]2[/color] [color=purple]Pentacle Seal[/color]"])
+
+[node name="play_texts_purchase" type="Node" parent="." unique_id=656241992 node_paths=PackedStringArray("texts")]
+script = ExtResource("7_hp5nu")
+texts = [NodePath("text"), NodePath("text3")]
+dark_texts = Array[bool]([true, true, true, true, true])
+
+[node name="text" type="Node" parent="play_texts_purchase" unique_id=708733106]
+script = ExtResource("8_t2765")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]Excellent choice...[/color]"])
+
+[node name="text3" type="Node" parent="play_texts_purchase" unique_id=1939583589]
+script = ExtResource("8_t2765")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]You may equip the [color=purple]Artifact[/color] at the altar[/color]"])
+
+[node name="emerge_zone" type="Area2D" parent="." unique_id=1652310118]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="emerge_zone" unique_id=115752191]
+position = Vector2(12, 12)
+shape = SubResource("RectangleShape2D_n3wst")
+debug_color = Color(1, 1, 0, 0.41960785)
+
+[node name="GenericActionMenu" parent="." unique_id=1032894491 instance=ExtResource("9_vliwr")]
+visible = false
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="emerge_zone" to="." method="_on_emerge_zone_area_entered"]
+[connection signal="body_exited" from="emerge_zone" to="." method="_on_emerge_zone_body_exited"]

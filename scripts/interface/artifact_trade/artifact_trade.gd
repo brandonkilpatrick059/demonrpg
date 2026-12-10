@@ -58,6 +58,8 @@ func open_familiar_choice():
 	action_menu_options.append("BACK")
 	$GenericActionMenu.set_parent_node(self)
 	$GenericActionMenu.set_actions(action_menu_options)
+	var player_ref : Player = get_tree().get_first_node_in_group("player")
+	player_ref.freeze_input()
 	set_inactive()
 	$AudioStreamPlayer.stream = load("res://audio/effects/bell_quick.ogg")
 	$AudioStreamPlayer.play()
@@ -82,6 +84,7 @@ func take_action(chosen_action : String):
 		var add_item : EquipItem = current_ware.get_trade_item().duplicate()
 		player_ref.add_child(add_item)
 		player_ref.add_stored_equip_item(add_item)
+		player_ref.unfreeze_input()
 		player_ref.set_active()
 		player_ref.play_sound(load("res://audio/effects/feed.ogg"))
 		queue_free()
@@ -104,7 +107,7 @@ func get_compliant_familiars() -> Array[Familiar]:
 	var current_cost : TradeCost = current_ware.get_trade_cost()
 	var compliant_familiars : Array[Familiar] = []
 	for familiar : Familiar in player_ref.get_familiars_team():
-		if(current_cost.familiar_meets_cost(familiar)):
+		if(current_cost.familiar_meets_cost(familiar) and not familiar.is_incorporeal()):
 			compliant_familiars.append(familiar)
 	return compliant_familiars
 

@@ -1,11 +1,11 @@
-class_name NPCArtifactDealer extends StaticBody2D
+class_name NPCSealTrader extends StaticBody2D
 
 @export var trade_wares : Array[TradeWare] = []
 var awaiting_start_trade : bool = false
-var awaiting_awaiting_start_trade 
 
 func _ready() -> void:
 	set_physics_process(false)
+	$AnimatedSprite2D.play("retracted")
 
 func get_trade_wares() -> Array[TradeWare]:
 	return trade_wares
