@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dpqmv45524rq6"]
+
+[ext_resource type="Script" uid="uid://o8t6ku2pv3dq" path="res://scripts/utility/ladder_area.gd" id="1_qpkof"]
+
+[node name="ladder_area" type="Area2D" unique_id=816693034]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_qpkof")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

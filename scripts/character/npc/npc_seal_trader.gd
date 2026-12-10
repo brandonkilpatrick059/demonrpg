@@ -7,9 +7,13 @@ var emerged : bool = true
 
 var active : bool = true
 
+var interact_timer := Timer.new()
+
 func _ready() -> void:
 	set_physics_process(false)
 	$AnimatedSprite2D.play("retracted")
+	interact_timer.one_shot = true
+	add_child(interact_timer)
 
 func set_active():
 	active = true
@@ -18,7 +22,7 @@ func set_inactive():
 	active = false
 
 func interact():
-	if(active):
+	if(active and interact_timer.is_stopped()):
 		$greeting_sound.run_script()
 		$play_texts.run_script()
 		$AnimatedSprite2D.play("emerge")
@@ -65,6 +69,7 @@ func take_action(chosen_action : String):
 		$AudioStreamPlayer2D.play()
 		var player_ref : Player = get_tree().get_first_node_in_group("player")
 		player_ref.unfreeze_input()
+		interact_timer.start(0.5)
 	else:
 		var compliant_familiars : Array[Familiar] = get_compliant_familiars()
 		var chosen_familiar : Familiar = null
@@ -81,6 +86,7 @@ func take_action(chosen_action : String):
 		player_ref.set_active()
 		player_ref.play_sound(load("res://audio/effects/feed.ogg"))
 		set_active()
+		interact_timer.start(0.5)
 
 func get_compliant_familiars() -> Array[Familiar]:
 	var player_ref : Player = get_tree().get_first_node_in_group("player")

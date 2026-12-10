@@ -2,6 +2,26 @@
 
 [ext_resource type="Texture2D" uid="uid://bdyeryhm5fxnl" path="res://sprites/spritesheets/player/player_body_spritesheet.png" id="1_po5ew"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_t7uxg"]
+atlas = ExtResource("1_po5ew")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_emnmb"]
+atlas = ExtResource("1_po5ew")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ent87"]
+atlas = ExtResource("1_po5ew")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwn64"]
+atlas = ExtResource("1_po5ew")
+region = Rect2(72, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnlah"]
+atlas = ExtResource("1_po5ew")
+region = Rect2(72, 0, 24, 24)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_8q1sy"]
 atlas = ExtResource("1_po5ew")
 region = Rect2(0, 0, 24, 24)
@@ -76,6 +96,31 @@ region = Rect2(48, 24, 24, 24)
 
 [resource]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7uxg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_emnmb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ent87")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwn64")
+}],
+"loop": 1,
+"name": &"climbing",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnlah")
+}],
+"loop": 1,
+"name": &"climbing_stationary",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8q1sy")

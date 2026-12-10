@@ -17,6 +17,8 @@ var moving : bool = false
 @onready var move_collider : Area2D = $move_collider
 @onready var location_label : Label = $location_label
 
+var climbing : bool = false
+
 var move_speed_vect : Vector2 = Vector2(0,0)
 var input_frozen = false
 var can_move = true
@@ -234,10 +236,20 @@ func show_pause_menu():
 	pause_menu.global_position = pos
 	get_parent().add_child(pause_menu)
 
+func start_climbing():
+	climbing = true
+
+func stop_climbing():
+	climbing = false
+
 func handle_animation():
+	var animation_name : String = ""
 	if(moving):
 		head.speed_scale = 3.0
-		var animation_name : String =str("walk_",facing_direction)
+		if(not climbing):
+			animation_name =str("walk_",facing_direction)
+		else:
+			animation_name = "climbing"
 		if(body.animation != animation_name):
 			body.play(animation_name)
 		if(body.frame == 1 || body.frame == 3):
@@ -249,13 +261,19 @@ func handle_animation():
 			can_play_step_sound = true
 	else:
 		head.speed_scale = 1.0
-		var animation_name : String =str("stand_",facing_direction)
+		if(not climbing):
+			animation_name =str("stand_",facing_direction)
+		else:
+			animation_name = "climbing_stationary"
 		if(body.animation != animation_name):
 			body.play(animation_name)
 	if(head.animation != facing_direction):
 		var keep_frame : int = head.frame
 		var keep_progress : float = head.frame_progress
-		head.play(facing_direction)
+		if(not climbing):
+			head.play(facing_direction)
+		else:
+			head.play("up")
 		head.frame = keep_frame
 		head.frame_progress = keep_progress
 

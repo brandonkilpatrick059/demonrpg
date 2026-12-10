@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://5cl0snotsklx" path="res://familiars/base/L1_walker.tscn" id="7_2gs5w"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_ak4ce"]
 [ext_resource type="PackedScene" uid="uid://eh6bmt5nmu14" path="res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_stables.tscn" id="11_2gs5w"]
+[ext_resource type="PackedScene" uid="uid://dpqmv45524rq6" path="res://utility/ladder_area.tscn" id="12_ri5ms"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vlo4x"]
 light_mode = 1
@@ -71,6 +72,9 @@ shader_parameter/roll_speed = -8.0
 shader_parameter/scan_line_strength = -7.99999981
 shader_parameter/pixel_strength = -4.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
+size = Vector2(48, 72)
+
 [node name="zone_manager" type="Node2D" unique_id=576886889 node_paths=PackedStringArray("current_zone")]
 y_sort_enabled = true
 script = ExtResource("1_5ulbo")
@@ -81,7 +85,7 @@ states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE", "M
 states_map_values = Array[String](["TRUE", "TRUE", "TRUE", "GATHERED"])
 
 [node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
-position = Vector2(-24, 264)
+position = Vector2(0, 240)
 familiar_team = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L1walker")]
 pentacle_charms = 3
 
@@ -185,3 +189,9 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="ZoneRuinedEstateStableInterior" parent="." unique_id=797840269 instance=ExtResource("11_2gs5w")]
+
+[node name="ladder_area" parent="." unique_id=816693034 instance=ExtResource("12_ri5ms")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ladder_area" unique_id=1680822769]
+position = Vector2(-72, 156)
+shape = SubResource("RectangleShape2D_cea73")

@@ -80,3 +80,8 @@ res://npc/npc_seal_trader.tscn
 res://scripts/character/npc/npc_seal_trader.gd
 res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_stables.tscn
 res://familiars/base/L3_geist.tscn
+res://sprites/spritesheets/effects/hole.tres
+res://sprites/spritesheets/effects/player_fall.tres
+res://scripts/locations/zone_manager.gd
+res://scripts/utility/ladder_area.gd
+res://utility/ladder_area.tscn
