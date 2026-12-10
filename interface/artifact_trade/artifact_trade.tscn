@@ -86,6 +86,7 @@ vertical_alignment = 1
 
 [node name="GenericActionMenu" parent="." unique_id=1032894491 instance=ExtResource("8_nbvo6")]
 visible = false
+position = Vector2(0, 20)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=915150615]
 

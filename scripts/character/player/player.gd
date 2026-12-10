@@ -81,6 +81,10 @@ func set_stored_familiars(in_familiars : Array[Familiar]):
 	stored_familiars.clear()
 	stored_familiars.append_array(in_familiars)
 
+func remove_familiar_from_team(chosen_familiar : Familiar):
+	familiar_team.erase(chosen_familiar)
+	chosen_familiar.queue_free()
+
 func get_pentacle_charms() -> int:
 	return pentacle_charms
 

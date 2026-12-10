@@ -32,9 +32,9 @@
 [ext_resource type="Script" uid="uid://jmycwf28f4i8" path="res://scripts/interface/altar.gd" id="27_fwl25"]
 [ext_resource type="Texture2D" uid="uid://l77vpgovl8o0" path="res://sprites/props/exterior/altar.png" id="28_csypn"]
 [ext_resource type="PackedScene" uid="uid://0vkyde2rl1nk" path="res://utility/location_text.tscn" id="29_csypn"]
-[ext_resource type="AudioStream" uid="uid://5oghq67pblix" path="res://audio/music/demon_trader_song.ogg" id="30_gnc51"]
 [ext_resource type="PackedScene" uid="uid://cam847702142m" path="res://monsters/damned.tscn" id="31_52klf"]
 [ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="32_c20u2"]
+[ext_resource type="AudioStream" uid="uid://dn5tkfrjcwfit" path="res://audio/music/overworld_2.ogg" id="33_55vpi"]
 [ext_resource type="PackedScene" uid="uid://cci1ti3tgr2o2" path="res://equip_items/equip_item_blunt_fang.tscn" id="33_e8j2x"]
 [ext_resource type="PackedScene" uid="uid://5p4stnatam7k" path="res://equip_items/equip_item_cloudy_cross.tscn" id="34_e8j2x"]
 [ext_resource type="PackedScene" uid="uid://bpto0tf7an84i" path="res://equip_items/equip_item_beast_blade.tscn" id="35_pvawi"]
@@ -1160,7 +1160,7 @@ polygon = PackedVector2Array(816, -1440, 1128, -1440, 1128, -1776, 816, -1776)
 
 [node name="demon_trader_music" type="AudioStreamPlayer2D" parent="." unique_id=429369537]
 position = Vector2(984, -1608)
-stream = ExtResource("30_gnc51")
+stream = ExtResource("33_55vpi")
 autoplay = true
 max_distance = 200.0
 

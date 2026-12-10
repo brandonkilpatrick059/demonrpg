@@ -71,3 +71,4 @@ res://scripts/character/npc/npc_artifact_dealer.gd
 res://scripts/utility/run_scripts/start_artifact_trade.gd
 res://scripts/utility/run_scripts/toggle_physics_process.gd
 res://sprites/tile_atlas.tres
+res://scripts/character/player/player.gd

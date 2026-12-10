@@ -5,10 +5,10 @@
 
 [node name="TradeCost" type="Node2D" unique_id=2102197861 node_paths=PackedStringArray("description")]
 script = ExtResource("1_3xs20")
-description = NodePath("artifacts_full")
+description = NodePath("cost_description")
 
-[node name="artifacts_full" type="Node" parent="." unique_id=1069923256]
+[node name="cost_description" type="Node" parent="." unique_id=1069923256]
 script = ExtResource("2_f0jmr")
 language_map = Array[String](["english"])
-text = Array[String](["[color=white]TRADE FOR LEVEL [LEVEL] [TYPE][/color]"])
+text = Array[String](["[color=white]TRADE FOR [/color][color=yellow]LEVEL [LEVEL][/color] [color=red][TYPE][/color]"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"

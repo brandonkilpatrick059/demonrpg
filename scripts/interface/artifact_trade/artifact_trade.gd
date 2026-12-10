@@ -4,6 +4,9 @@ class_name  ArtifactTrade extends Node2D
 
 
 var ware_index : int = 0
+var active = true
+
+var input_timer := Timer.new()
 
 func _ready() -> void:
 	update_readouts()
@@ -33,15 +36,67 @@ func handle_input():
 		$AudioStreamPlayer.stream = load("res://audio/effects/click.ogg")
 		$AudioStreamPlayer.play()
 	if(Input.is_action_just_pressed("action_1")):
-		pass
+		if(get_compliant_familiars().size() > 0):
+			open_familiar_choice()
+		else:
+			$AudioStreamPlayer.stream = load("res://audio/effects/bell_first_low.ogg")
+			$AudioStreamPlayer.play()
 	if(Input.is_action_just_pressed("action_2")):
 		var player_ref : Player = get_tree().get_first_node_in_group("player")
 		player_ref.set_active()
 		player_ref.play_sound(load("res://audio/effects/brush_snare.ogg"))
 		queue_free()
 
+func open_familiar_choice():
+	var compliant_familiars : Array[Familiar] = get_compliant_familiars()
+	var familiar_names : Array[String] = []
+	for familiar : Familiar in compliant_familiars:
+		var familiar_name : String = familiar.get_familiar_name()
+		familiar_names.append(familiar_name)
+	var action_menu_options : Array[String] = []
+	action_menu_options.append_array(familiar_names)
+	action_menu_options.append("BACK")
+	$GenericActionMenu.set_parent_node(self)
+	$GenericActionMenu.set_actions(action_menu_options)
+	set_inactive()
+	$AudioStreamPlayer.stream = load("res://audio/effects/bell_quick.ogg")
+	$AudioStreamPlayer.play()
+	
+
+func take_action(chosen_action : String):
+	if(chosen_action == "BACK"):
+		set_active()
+		$GenericActionMenu.set_inactive()
+		$AudioStreamPlayer.stream = load("res://audio/effects/brush_snare.ogg")
+		$AudioStreamPlayer.play()
+	else:
+		var compliant_familiars : Array[Familiar] = get_compliant_familiars()
+		var chosen_familiar : Familiar = null
+		for familiar : Familiar in compliant_familiars:
+			if(familiar.get_familiar_name() == chosen_action):
+				chosen_familiar = familiar
+				break
+		var player_ref : Player = get_tree().get_first_node_in_group("player")
+		player_ref.remove_familiar_from_team(chosen_familiar)
+		var current_ware : TradeWare = wares[ware_index]
+		var add_item : EquipItem = current_ware.get_trade_item().duplicate()
+		player_ref.add_child(add_item)
+		player_ref.add_stored_equip_item(add_item)
+		player_ref.set_active()
+		player_ref.play_sound(load("res://audio/effects/feed.ogg"))
+		queue_free()
+
+func set_inactive():
+	active = false
+
+func set_active():
+	active = true
+
 func _physics_process(delta: float) -> void:
-	handle_input()
+	if(active):
+		handle_input()
+	else:
+		$GenericActionMenu.set_active()
 
 func get_compliant_familiars() -> Array[Familiar]:
 	var player_ref : Player = get_tree().get_first_node_in_group("player")
