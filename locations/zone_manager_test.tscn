@@ -81,7 +81,7 @@ states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE", "M
 states_map_values = Array[String](["TRUE", "TRUE", "TRUE", "GATHERED"])
 
 [node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
-position = Vector2(936, -1464)
+position = Vector2(960, -1680)
 familiar_team = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L1walker")]
 pentacle_charms = 3
 

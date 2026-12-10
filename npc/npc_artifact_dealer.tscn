@@ -1,23 +1,26 @@
 [gd_scene format=3 uid="uid://b06b7xg54mal3"]
 
+[ext_resource type="Script" uid="uid://dwyfcspg2opqs" path="res://scripts/character/npc/npc_artifact_dealer.gd" id="1_ye6by"]
 [ext_resource type="Script" uid="uid://dxmosqab7qxhy" path="res://scripts/utility/play_default_animation.gd" id="2_nntjd"]
 [ext_resource type="SpriteFrames" uid="uid://cefxx8xjkssqg" path="res://sprites/spritesheets/npc/artifact_dealer.tres" id="2_ye6by"]
-[ext_resource type="Script" uid="uid://vwa6870wpx2h" path="res://scripts/utility/interactable_script_area.gd" id="3_nntjd"]
 [ext_resource type="Script" uid="uid://brah8kyikmbbb" path="res://scripts/utility/run_scripts/play_texts.gd" id="4_258pq"]
 [ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="6_258pq"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="6_g8nse"]
 [ext_resource type="AudioStream" uid="uid://dc2vqwx7kgk88" path="res://audio/effects/demon_salesman_greeting.ogg" id="7_ye6by"]
+[ext_resource type="Script" uid="uid://dntjnv3yf234u" path="res://scripts/utility/run_scripts/start_artifact_trade.gd" id="9_a1xo4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cea73"]
 size = Vector2(72, 72)
 
-[node name="NPC_artifact_dealer" type="StaticBody2D" unique_id=1569602181]
+[node name="NPC_artifact_dealer" type="StaticBody2D" unique_id=1569602181 groups=["artifact_dealer", "interactable"]]
 y_sort_enabled = true
+script = ExtResource("1_ye6by")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=133978492]
 y_sort_enabled = true
 position = Vector2(12, -3)
 sprite_frames = ExtResource("2_ye6by")
+frame_progress = 0.66207606
 script = ExtResource("2_nntjd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1722730895]
@@ -31,41 +34,39 @@ one_shot = true
 max_distance = 256.0
 attenuation = 2.14355
 
-[node name="interactable_area_intro" type="StaticBody2D" parent="." unique_id=1419399518 node_paths=PackedStringArray("scripts")]
-z_index = 2
-collision_layer = 9
-script = ExtResource("3_nntjd")
-scripts = [NodePath("play_texts2"), NodePath("greeting_sound")]
+[node name="start_artifact_trade" type="Node" parent="." unique_id=1053618530]
+script = ExtResource("9_a1xo4")
 
-[node name="play_texts2" type="Node" parent="interactable_area_intro" unique_id=1319936508 node_paths=PackedStringArray("texts")]
+[node name="greeting_sound" type="Node" parent="." unique_id=1967508072]
+script = ExtResource("6_258pq")
+sound_stream = ExtResource("7_ye6by")
+
+[node name="play_texts" type="Node" parent="." unique_id=1319936508 node_paths=PackedStringArray("texts")]
 script = ExtResource("4_258pq")
 texts = [NodePath("text"), NodePath("text3"), NodePath("text5"), NodePath("text7")]
 dark_texts = Array[bool]([true, true, true, true, true])
 
-[node name="text" type="Node" parent="interactable_area_intro/play_texts2" unique_id=567744996]
+[node name="text" type="Node" parent="play_texts" unique_id=567744996]
 script = ExtResource("6_g8nse")
 language_map = Array[String](["english"])
 text = Array[String](["[color=white]Greetings[/color]"])
 
-[node name="text3" type="Node" parent="interactable_area_intro/play_texts2" unique_id=1502676697]
+[node name="text3" type="Node" parent="play_texts" unique_id=1502676697]
 script = ExtResource("6_g8nse")
 language_map = Array[String](["english"])
 text = Array[String](["[color=white]Your familiars smell...[/color] [color=red]Delicious[/color]"])
 
-[node name="text5" type="Node" parent="interactable_area_intro/play_texts2" unique_id=1222566669]
+[node name="text5" type="Node" parent="play_texts" unique_id=1222566669]
 script = ExtResource("6_g8nse")
 language_map = Array[String](["english"])
 text = Array[String](["[color=white]Perhaps we can make a deal?[/color]"])
 
-[node name="text7" type="Node" parent="interactable_area_intro/play_texts2" unique_id=1776742923]
+[node name="text7" type="Node" parent="play_texts" unique_id=1776742923]
 script = ExtResource("6_g8nse")
 language_map = Array[String](["english"])
 text = Array[String](["[color=white]I will give you some of my[/color] [color=purple]artifacts[/color] [color=white]in exchange for [color=red]flavorful offerings[/color]"])
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="interactable_area_intro" unique_id=375808148]
-position = Vector2(12, -12)
-shape = SubResource("RectangleShape2D_cea73")
-
-[node name="greeting_sound" type="Node" parent="interactable_area_intro" unique_id=1967508072]
-script = ExtResource("6_258pq")
-sound_stream = ExtResource("7_ye6by")
+[node name="text8" type="Node" parent="play_texts" unique_id=778191654]
+script = ExtResource("6_g8nse")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]Let us make a deal[/color]"])

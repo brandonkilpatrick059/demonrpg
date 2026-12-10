@@ -1,3 +1,6 @@
+res://scripts/utility/run_scripts/
+res://scripts/character/npc/
+res://scripts/interface/
 res://sprites/spritesheets/npc/
 res://sprites/spritesheets/familiars/
 res://sprites/spritesheets/equip_items/
@@ -10,7 +13,6 @@ res://shaders/
 res://scripts/utility/
 res://sprites/spritesheets/props/structure/
 res://sprites/
-res://scripts/interface/
 res://interface/
 res://scripts/grimoire/
 res://utility/
@@ -34,5 +36,3 @@ C:/dev/demon_rpg_web_test_2/
 C:/dev/demon_rpg_web_test_1/
 res://scripts/character/player/
 res://
-res://scripts/menu/
-res://sprites/spritesheets/interface/

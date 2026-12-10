@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cj6xiomvn1ecs"]
+
+[ext_resource type="Script" uid="uid://dvld5hu4txbuo" path="res://scripts/interface/artifact_trade/trade_cost.gd" id="1_3xs20"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="2_f0jmr"]
+
+[node name="TradeCost" type="Node2D" unique_id=2102197861 node_paths=PackedStringArray("description")]
+script = ExtResource("1_3xs20")
+description = NodePath("artifacts_full")
+
+[node name="artifacts_full" type="Node" parent="." unique_id=1069923256]
+script = ExtResource("2_f0jmr")
+language_map = Array[String](["english"])
+text = Array[String](["[color=white]TRADE FOR LEVEL [LEVEL] [TYPE][/color]"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"

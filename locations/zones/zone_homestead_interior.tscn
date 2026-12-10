@@ -18,6 +18,8 @@
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="14_kpw7i"]
 [ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="17_3fm0o"]
 [ext_resource type="Texture2D" uid="uid://cvcgxpepgk68x" path="res://sprites/props/interior/lamp.png" id="17_40at6"]
+[ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="18_grid3"]
+[ext_resource type="AudioStream" uid="uid://d32k03f6a60uu" path="res://audio/effects/bell_full_low.ogg" id="19_1c7el"]
 [ext_resource type="Script" uid="uid://cfnev2ya653it" path="res://scripts/utility/ready_run_scripts.gd" id="19_8wh00"]
 [ext_resource type="Texture2D" uid="uid://cicmq4ty7hb55" path="res://sprites/props/interior/open_book.png" id="20_81y2k"]
 [ext_resource type="AudioStream" uid="uid://de3omlrdbp7l2" path="res://audio/effects/wind_loop.ogg" id="21_msxrq"]
@@ -328,7 +330,7 @@ no_gamestate = false
 gamestate_key = "HAS_LAMP"
 run_if_state = "FALSE"
 default_state = "FALSE"
-scripts = [NodePath("play_texts"), NodePath("queue_free_lamp"), NodePath("obtain_lamp"), NodePath("obtain_homestead_lamp")]
+scripts = [NodePath("play_texts"), NodePath("queue_free_lamp"), NodePath("obtain_lamp"), NodePath("obtain_homestead_lamp"), NodePath("play_sound")]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="interactable_area_lamp" unique_id=2118602989]
 position = Vector2(156, 12)
@@ -357,6 +359,10 @@ to_value = "TRUE"
 script = ExtResource("12_u7vsm")
 game_state_key = "HAS_HOMESTEAD_LAMP"
 to_value = "TRUE"
+
+[node name="play_sound" type="Node" parent="interactable_area_lamp" unique_id=40426466]
+script = ExtResource("18_grid3")
+sound_stream = ExtResource("19_1c7el")
 
 [node name="interactable_area_drawers" type="StaticBody2D" parent="." unique_id=857392032 node_paths=PackedStringArray("scripts")]
 position = Vector2(-216, 0)

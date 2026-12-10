@@ -35,6 +35,7 @@
 [ext_resource type="SpriteFrames" uid="uid://v0to6i8110f3" path="res://sprites/spritesheets/battle/actions/fire.tres" id="29_xgjo6"]
 [ext_resource type="Script" uid="uid://ljej72q7bulv" path="res://scripts/utility/throttle_volume.gd" id="30_1me3i"]
 [ext_resource type="Texture2D" uid="uid://dkgi27ooiydcj" path="res://sprites/spritesheets/player/flash_light.png" id="30_6h6yh"]
+[ext_resource type="AudioStream" uid="uid://d32k03f6a60uu" path="res://audio/effects/bell_full_low.ogg" id="32_oyncm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -425,13 +426,13 @@ offset = Vector2(8, 0)
 
 [node name="ready_run_scripts_lamp" type="Node" parent="." unique_id=512167057 node_paths=PackedStringArray("scripts")]
 script = ExtResource("19_b3nw5")
-gamestate_key = "HAS_HOMESTEAD_LAMP"
+gamestate_key = "HAS_LAMP"
 run_if_state = "TRUE"
 scripts = [NodePath("queue_free_lamp")]
 
 [node name="queue_free_lamp" type="Node" parent="ready_run_scripts_lamp" unique_id=1354192554 node_paths=PackedStringArray("nodes")]
 script = ExtResource("17_1me3i")
-nodes = [NodePath("../../lamp")]
+nodes = [NodePath("../../interactable_area_lamp")]
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1556662474 groups=["global_music_player"]]
 stream = ExtResource("22_mgjgc")
@@ -464,7 +465,7 @@ no_gamestate = false
 gamestate_key = "HAS_LAMP"
 run_if_state = "FALSE"
 default_state = "FALSE"
-scripts = [NodePath("play_texts"), NodePath("queue_free_lamp"), NodePath("obtain_lamp"), NodePath("obtain_homestead_lamp")]
+scripts = [NodePath("play_texts"), NodePath("obtain_lamp"), NodePath("obtain_homestead_lamp"), NodePath("play_sound"), NodePath("queue_free_lamp")]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="interactable_area_lamp" unique_id=1813290743]
 position = Vector2(12, 12)
@@ -482,7 +483,7 @@ text = Array[String](["(I should take this [color=purple]Lantern[/color] with me
 
 [node name="queue_free_lamp" type="Node" parent="interactable_area_lamp" unique_id=1343636260 node_paths=PackedStringArray("nodes")]
 script = ExtResource("17_1me3i")
-nodes = [NodePath("../../lamp")]
+nodes = [NodePath("..")]
 
 [node name="obtain_lamp" type="Node" parent="interactable_area_lamp" unique_id=1546125210]
 script = ExtResource("14_m3ix2")
@@ -493,6 +494,10 @@ to_value = "TRUE"
 script = ExtResource("14_m3ix2")
 game_state_key = "HAS_HOMESTEAD_LAMP"
 to_value = "TRUE"
+
+[node name="play_sound" type="Node" parent="interactable_area_lamp" unique_id=1767202248]
+script = ExtResource("23_0l7i3")
+sound_stream = ExtResource("32_oyncm")
 
 [node name="has_mandrake_ready_scripts" type="Node" parent="." unique_id=570482053 node_paths=PackedStringArray("scripts")]
 script = ExtResource("19_b3nw5")
@@ -509,35 +514,35 @@ visible = false
 modulate = Color(1, 1, 1, 0)
 position = Vector2(24, 24)
 sprite_frames = ExtResource("26_mgjgc")
-frame_progress = 0.03035051
+frame_progress = 0.9970204
 offset = Vector2(12, 0)
 script = ExtResource("27_3opvd")
 
 [node name="fire" type="AnimatedSprite2D" parent="ritual" unique_id=1814690707]
 position = Vector2(-1, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44092003
+frame_progress = 0.2888718
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire2" type="AnimatedSprite2D" parent="ritual" unique_id=1948383660]
 position = Vector2(26, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44092003
+frame_progress = 0.2888718
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire3" type="AnimatedSprite2D" parent="ritual" unique_id=994824683]
 position = Vector2(-13, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44092003
+frame_progress = 0.2888718
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire4" type="AnimatedSprite2D" parent="ritual" unique_id=1507749045]
 position = Vector2(37, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.44092003
+frame_progress = 0.2888718
 script = ExtResource("27_3opvd")
 random_frame = true
 

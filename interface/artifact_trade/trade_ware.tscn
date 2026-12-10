@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c83faksck7xr0"]
+
+[ext_resource type="Script" uid="uid://v0owru5ol5e8" path="res://scripts/interface/artifact_trade/trade_ware.gd" id="1_p8tl0"]
+
+[node name="TradeWare" type="Node2D" unique_id=2102197861]
+script = ExtResource("1_p8tl0")

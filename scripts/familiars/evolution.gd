@@ -38,5 +38,9 @@ func get_evolved_familiar(familiar : Familiar) -> Familiar:
 	new_base.set_current_hp(max_hp)
 	new_base.set_num_actions(num_actions)
 	new_base.set_sigil(sigil)
+	if(familiar.get_equipped_item() != null):
+		var item = familiar.get_equipped_item().duplicate()
+		new_base.add_child(item)
+		new_base.set_equipped_item(item)
 	return new_base
 	

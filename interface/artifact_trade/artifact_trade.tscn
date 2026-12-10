@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://b26nfc3mtdr3r"]
+
+[ext_resource type="Script" uid="uid://cod211tw0qkc6" path="res://scripts/interface/artifact_trade/artifact_trade.gd" id="1_3woqt"]
+[ext_resource type="PackedScene" uid="uid://ca2f5sbslagjp" path="res://interface/equip_item_summary.tscn" id="1_anc08"]
+[ext_resource type="Texture2D" uid="uid://bmluhdamlpda8" path="res://sprites/interface/interface_box.png" id="2_0vgsa"]
+[ext_resource type="Texture2D" uid="uid://byabblf0gt07" path="res://sprites/interface/item_description.png" id="3_yhf4r"]
+[ext_resource type="Texture2D" uid="uid://6kebcbge2ihm" path="res://sprites/spritesheets/battle/interface/select_arrow_static.png" id="4_xe2n4"]
+[ext_resource type="Script" uid="uid://c8nsbo4604d1a" path="res://utility/wobble.gd" id="5_wism8"]
+[ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="6_xe2n4"]
+[ext_resource type="PackedScene" uid="uid://b0amba2vp6pte" path="res://interface/generic_action_menu.tscn" id="8_nbvo6"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="9_oxnco"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_3woqt"]
+light_mode = 1
+
+[node name="ArtifactTrade" type="Node2D" unique_id=1518638998]
+z_index = 12
+script = ExtResource("1_3woqt")
+
+[node name="EquipItemSummary" parent="." unique_id=145563450 instance=ExtResource("1_anc08")]
+position = Vector2(0, 23)
+
+[node name="background" type="Sprite2D" parent="." unique_id=840121033]
+z_index = -1
+material = SubResource("CanvasItemMaterial_3woqt")
+position = Vector2(0, -1)
+texture = ExtResource("2_0vgsa")
+
+[node name="cost_background" type="Sprite2D" parent="." unique_id=1404358102]
+material = SubResource("CanvasItemMaterial_3woqt")
+position = Vector2(0, -49)
+texture = ExtResource("3_yhf4r")
+
+[node name="compliance_background" type="Sprite2D" parent="." unique_id=136908729]
+material = SubResource("CanvasItemMaterial_3woqt")
+position = Vector2(0, -25)
+texture = ExtResource("3_yhf4r")
+
+[node name="arrow_left" type="Sprite2D" parent="." unique_id=1300725447]
+material = SubResource("CanvasItemMaterial_3woqt")
+position = Vector2(-98, 29)
+rotation = 1.5708
+texture = ExtResource("4_xe2n4")
+script = ExtResource("5_wism8")
+wobble_distance = 1
+speed = 1
+step_time_secs = 0.5
+vertical = true
+
+[node name="arrow_right" type="Sprite2D" parent="." unique_id=18375540]
+material = SubResource("CanvasItemMaterial_3woqt")
+position = Vector2(98, 28)
+rotation = 4.71239
+texture = ExtResource("4_xe2n4")
+script = ExtResource("5_wism8")
+wobble_distance = 1
+speed = 1
+step_time_secs = 0.5
+vertical = true
+
+[node name="cost_label" type="RichTextLabel" parent="." unique_id=1348564251]
+material = SubResource("CanvasItemMaterial_3woqt")
+offset_left = -79.0
+offset_top = -56.0
+offset_right = 79.0
+offset_bottom = -41.0
+theme_override_fonts/normal_font = ExtResource("6_xe2n4")
+theme_override_font_sizes/normal_font_size = 8
+bbcode_enabled = true
+text = "EXCHANGE FOR A LEVEL 5 BEAST"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="compliance_label" type="RichTextLabel" parent="." unique_id=1461759482]
+material = SubResource("CanvasItemMaterial_3woqt")
+offset_left = -79.0
+offset_top = -32.0
+offset_right = 79.0
+offset_bottom = -17.0
+theme_override_fonts/normal_font = ExtResource("6_xe2n4")
+theme_override_font_sizes/normal_font_size = 8
+bbcode_enabled = true
+text = "[color=green]SELECT TO CHOOSE FAMILIAR FOR TRADE[/color]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GenericActionMenu" parent="." unique_id=1032894491 instance=ExtResource("8_nbvo6")]
+visible = false
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=915150615]
+
+[node name="artifacts_full" type="Node" parent="." unique_id=1203155722]
+script = ExtResource("9_oxnco")
+language_map = Array[String](["english"])
+text = Array[String](["[color=red]NO MORE SPACE FOR ARTIFACTS[/color]"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="no_compliant_familiars" type="Node" parent="." unique_id=719296415]
+script = ExtResource("9_oxnco")
+language_map = Array[String](["english"])
+text = Array[String](["[color=red]NO FAMILIARS MATCH REQUIREMENTS[/color]"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
+
+[node name="select_to_trade" type="Node" parent="." unique_id=308818991]
+script = ExtResource("9_oxnco")
+language_map = Array[String](["english"])
+text = Array[String](["[color=green]SELECT TO CHOOSE FAMILIAR FOR TRADE[/color]"])
+metadata/_custom_type_script = "uid://xtykxchs28xu"
