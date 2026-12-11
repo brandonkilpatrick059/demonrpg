@@ -90,7 +90,7 @@ visible = false
 z_index = 5
 position = Vector2(-107, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.13467658
+frame_progress = 0.8324327
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow2" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=1886551892]
@@ -98,7 +98,7 @@ visible = false
 z_index = 5
 position = Vector2(-35, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.32676747
+frame_progress = 0.024523525
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow3" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=1162962541]
@@ -106,7 +106,7 @@ visible = false
 z_index = 5
 position = Vector2(36, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.32676747
+frame_progress = 0.024523525
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow4" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=477634836]
@@ -114,7 +114,7 @@ visible = false
 z_index = 5
 position = Vector2(108, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.32676747
+frame_progress = 0.024523525
 script = ExtResource("7_213sk")
 
 [node name="upgrade_label1" type="Label" parent="familiars/opponent" unique_id=450660838]
@@ -217,7 +217,7 @@ visible = false
 z_index = 5
 position = Vector2(-107, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.010440576
+frame_progress = 0.70819795
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow2" type="AnimatedSprite2D" parent="familiars/player" unique_id=962630628]
@@ -225,7 +225,7 @@ visible = false
 z_index = 5
 position = Vector2(-35, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.32676747
+frame_progress = 0.024523525
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow3" type="AnimatedSprite2D" parent="familiars/player" unique_id=529547038]
@@ -233,7 +233,7 @@ visible = false
 z_index = 5
 position = Vector2(36, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.32676747
+frame_progress = 0.024523525
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow4" type="AnimatedSprite2D" parent="familiars/player" unique_id=1867950404]
@@ -241,7 +241,7 @@ visible = false
 z_index = 5
 position = Vector2(108, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.32676747
+frame_progress = 0.024523525
 script = ExtResource("7_213sk")
 
 [node name="upgrade_label1" type="Label" parent="familiars/player" unique_id=1761104360]

@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://hrqg21n0eng2" path="res://battle/actions/action_fire.tscn" id="7_htyhr"]
 [ext_resource type="PackedScene" uid="uid://mqwwndfj3sls" path="res://battle/actions/action_run.tscn" id="8_0aapv"]
 [ext_resource type="PackedScene" uid="uid://cl6pcrqwgk8cs" path="res://familiars/familiar_types/type_revenant.tscn" id="9_nijxc"]
+[ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="10_dh08l"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="11_olic2"]
 
 [node name="L2stalf" type="Node2D" unique_id=2121275838 node_paths=PackedStringArray("type")]
 script = ExtResource("1_b87nx")
@@ -44,8 +46,20 @@ opponent_choice_weight = 0.4
 opponent_choice_weight = 0.7
 
 [node name="ActionFeed" parent="actions" unique_id=1234007753 instance=ExtResource("5_dh08l")]
-opponent_choice_weight = 0.1
 
 [node name="ActionRun" parent="actions" unique_id=1345977608 instance=ExtResource("8_0aapv")]
 
 [node name="TypeRevenant" parent="." unique_id=696639826 instance=ExtResource("9_nijxc")]
+
+[node name="evolutions" type="Node" parent="." unique_id=350301884]
+
+[node name="stolas" type="Node" parent="evolutions" unique_id=120716409 node_paths=PackedStringArray("path_text")]
+script = ExtResource("10_dh08l")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_stolas.tscn"
+plus_magic = 10
+
+[node name="path_text" type="Node" parent="evolutions/stolas" unique_id=1362397783]
+script = ExtResource("11_olic2")
+language_map = Array[String](["english"])
+text = Array[String](["Path of the Inferno"])

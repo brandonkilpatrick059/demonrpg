@@ -1,3 +1,5 @@
+res://battle/actions/
+res://sprites/spritesheets/familiars/
 res://sprites/spritesheets/player/
 res://utility/
 res://scripts/utility/
@@ -5,7 +7,6 @@ res://sprites/spritesheets/npc/
 res://scripts/utility/run_scripts/
 res://scripts/character/npc/
 res://scripts/interface/
-res://sprites/spritesheets/familiars/
 res://sprites/spritesheets/equip_items/
 res://sprites/spritesheets/props/interior/
 res://sprites/spritesheets/monsters/
@@ -35,4 +36,3 @@ C:/dev/demon_rpg_web_test_4/
 C:/dev/demon_rpg_web_test_3/
 C:/dev/demon_rpg_web_test_2/
 C:/dev/demon_rpg_web_test_1/
-res://scripts/character/player/

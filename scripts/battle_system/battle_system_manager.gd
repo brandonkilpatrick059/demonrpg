@@ -202,7 +202,7 @@ func initialize_familiars():
 		open_positions.erase(pos)
 		familiar.reparent(opponent_positions[pos])
 		familiar.position= Vector2(0,0)
-		familiar.modulate.a = 0.95
+		familiar.modulate.a = 0.98
 		familiar.mark_hostile()
 		familiar.set_current_energy(0)
 		familiar.reset_energy()
@@ -407,11 +407,11 @@ func input_process():
 				familiar_actions_in_queue(current_familiar) != num_actions):
 					input_new_action(current_familiar)
 				else:
-					next_player_familiar()#advance_player_familiar_index()
+					next_player_familiar()
 		else:
-			next_player_familiar()#advance_player_familiar_index()
+			next_player_familiar()
 	else:
-		next_player_familiar()#advance_player_familiar_index()
+		next_player_familiar()
 
 func input_new_action(current_familiar : Familiar):
 	if(not status_shown):
@@ -550,10 +550,14 @@ func get_targetable_familiars(action : BattleAction):
 	var unsorted_targets : Array[Familiar]
 	match target_type:
 		BattleAction.TargetType.NO_TARGET:
-			unsorted_targets.append(self) #theoretically it shouldn't matter so long as it != null
+			unsorted_targets.append(self) #theoretically argument shouldn't matter so long as it != null
 		BattleAction.TargetType.SELF:
 			unsorted_targets.append(player_familiars[player_familiar_index])
 		BattleAction.TargetType.ANY_OPPONENT:
+			for opponent in opponent_familiars:
+				if(not opponent.is_dead()):
+					unsorted_targets.append(opponent)
+		BattleAction.TargetType.ALL_OPPONENTS:
 			for opponent in opponent_familiars:
 				if(not opponent.is_dead()):
 					unsorted_targets.append(opponent)
@@ -610,6 +614,8 @@ func handle_target_input():
 			handle_single_target_input()
 		BattleAction.TargetType.TWO_ADJACENT_OPPONENT:
 			handle_two_adjacent_target_input()
+		BattleAction.TargetType.ALL_OPPONENTS:
+			handle_all_target_input()
 		BattleAction.TargetType.NO_TARGET:
 			select_targets()
 	if(input_gate_timer.is_stopped()):
@@ -694,6 +700,12 @@ func handle_two_adjacent_target_input():
 		var left_only : bool = true
 		var left_familiar : Array[Familiar] = get_adjacent_familiars(current_target,left_only)
 		targeted_familiars.append_array(left_familiar)
+		update_sel_arrows()
+
+func handle_all_target_input():
+	if(targeted_familiars.size() == 0 &&
+	targetable_familiars.size() > 0):
+		targeted_familiars.append_array(targetable_familiars)
 		update_sel_arrows()
 
 func queue_player_action():
@@ -1206,6 +1218,8 @@ potential_targets : Array[Familiar]) -> Array[Familiar]:
 			ret_array.append_array(opponent_select_single_target(action, potential_targets))
 		BattleAction.TargetType.SELF:
 			ret_array.append_array([actor])
+		BattleAction.TargetType.ALL_OPPONENTS:
+			ret_array.append_array(potential_targets)
 	return ret_array
 
 func opponent_select_single_target(action : BattleAction, potential_targets : Array[Familiar]) -> Array[Familiar]:
@@ -1265,6 +1279,11 @@ func get_opponent_targetable_familiars(actor : Familiar, action : BattleAction) 
 			for familiar in opponent_familiars:
 				if(familiar != actor):
 					opponent_targetable_familiars.append(familiar)
+		BattleAction.TargetType.ALL_OPPONENTS:
+			for opponent in player_familiars:
+				if(not opponent.is_dead()):
+					opponent_targetable_familiars.append(opponent)
+				
 	return opponent_targetable_familiars
 
 #endregion

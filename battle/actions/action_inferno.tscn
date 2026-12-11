@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ddkujuus8ljf6"]
+
+[ext_resource type="Script" uid="uid://dsb7irc6f70fo" path="res://scripts/battle_system/actions/damage/magic/action_inferno.gd" id="1_mmvfm"]
+
+[node name="ActionInferno" type="Node" unique_id=83414437]
+script = ExtResource("1_mmvfm")

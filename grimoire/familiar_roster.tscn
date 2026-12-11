@@ -17,6 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://dx0p2e82fwrn2" path="res://familiars/base/L3_moloch.tscn" id="14_pq5op"]
 [ext_resource type="PackedScene" uid="uid://dwyadwknobwiw" path="res://familiars/base/L1_cur.tscn" id="15_8fxpt"]
 [ext_resource type="PackedScene" uid="uid://bmujoy3hf6dor" path="res://familiars/base/L3_volac.tscn" id="15_njyg6"]
+[ext_resource type="PackedScene" uid="uid://brmaibe3bseul" path="res://familiars/base/L3_stolas.tscn" id="16_m6ou8"]
 [ext_resource type="PackedScene" uid="uid://dgil6lq8m0otl" path="res://familiars/base/L1_imp.tscn" id="16_qj7rr"]
 [ext_resource type="PackedScene" uid="uid://c121x6li7hj1m" path="res://familiars/base/L0_damned.tscn" id="17_228si"]
 [ext_resource type="PackedScene" uid="uid://dldo41ympau77" path="res://familiars/base/L2_maleye.tscn" id="18_jtt6k"]
@@ -63,6 +64,8 @@ position = Vector2(1894.4216, -1698.529)
 [node name="L3moloch" parent="roster" unique_id=440291124 instance=ExtResource("14_pq5op")]
 
 [node name="L3volac" parent="roster" unique_id=726472040 instance=ExtResource("15_njyg6")]
+
+[node name="L3stolas" parent="roster" unique_id=1346488097 instance=ExtResource("16_m6ou8")]
 
 [node name="L0Worm" parent="roster" unique_id=708098482 instance=ExtResource("12_lslcm")]
 

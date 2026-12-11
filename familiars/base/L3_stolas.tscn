@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://brmaibe3bseul"]
+
+[ext_resource type="Script" uid="uid://ds3mb25b651ui" path="res://scripts/familiars/familiar.gd" id="1_vk2k6"]
+[ext_resource type="SpriteFrames" uid="uid://cup04411w502m" path="res://sprites/spritesheets/familiars/L3_stolas.tres" id="2_vk2k6"]
+[ext_resource type="PackedScene" uid="uid://8nyeb5nrtlxi" path="res://battle/actions/action_blight.tscn" id="3_6527l"]
+[ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="5_3ltmv"]
+[ext_resource type="PackedScene" uid="uid://hrqg21n0eng2" path="res://battle/actions/action_fire.tscn" id="6_00oyb"]
+[ext_resource type="PackedScene" uid="uid://ddkujuus8ljf6" path="res://battle/actions/action_inferno.tscn" id="6_qdqoh"]
+[ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="7_vi8j2"]
+[ext_resource type="PackedScene" uid="uid://cl6pcrqwgk8cs" path="res://familiars/familiar_types/type_revenant.tscn" id="9_dj87g"]
+
+[node name="L3stolas" type="Node2D" unique_id=2121275838 node_paths=PackedStringArray("type")]
+script = ExtResource("1_vk2k6")
+packedscene_path = "res://familiars/base/L3_stolas.tscn"
+familiar_name = "Stolas"
+max_hp = 15
+current_hp = 15
+attack = 5
+defense = 5
+speed = 5
+magic = 5
+type = NodePath("TypeRevenant")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
+level = 3
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1739907145]
+sprite_frames = ExtResource("2_vk2k6")
+frame_progress = 0.06944664
+
+[node name="actions" type="Node" parent="." unique_id=1554232008]
+
+[node name="ActionBlight" parent="actions" unique_id=1312202459 instance=ExtResource("3_6527l")]
+
+[node name="EvilEye" parent="actions" unique_id=149141930 instance=ExtResource("5_3ltmv")]
+opponent_choice_weight = 0.4
+
+[node name="ActionFire" parent="actions" unique_id=1699250334 instance=ExtResource("6_00oyb")]
+opponent_choice_weight = 0.7
+
+[node name="ActionInferno" parent="actions" unique_id=83414437 instance=ExtResource("6_qdqoh")]
+
+[node name="ActionFeed" parent="actions" unique_id=1234007753 instance=ExtResource("7_vi8j2")]
+
+[node name="TypeRevenant" parent="." unique_id=696639826 instance=ExtResource("9_dj87g")]

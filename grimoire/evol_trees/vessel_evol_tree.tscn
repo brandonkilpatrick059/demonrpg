@@ -58,6 +58,11 @@ material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(192, 0)
 up_right_arrow = true
 down_right_arrow = true
+path_names = Array[String](["Inferno"])
+
+[node name="Stolas" parent="." unique_id=1920917160 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(288, -96)
 
 [node name="Reaver" parent="." unique_id=1572663443 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
