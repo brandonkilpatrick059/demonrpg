@@ -44,6 +44,7 @@ func handle_input():
 	if(Input.is_action_just_pressed("action_2")):
 		var player_ref : Player = get_tree().get_first_node_in_group("player")
 		player_ref.set_active()
+		player_ref.unfreeze_input()
 		player_ref.play_sound(load("res://audio/effects/brush_snare.ogg"))
 		queue_free()
 

@@ -20,7 +20,7 @@ script = ExtResource("1_ye6by")
 y_sort_enabled = true
 position = Vector2(12, -3)
 sprite_frames = ExtResource("2_ye6by")
-frame_progress = 0.2240003
+frame_progress = 0.18066607
 script = ExtResource("2_nntjd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1722730895]

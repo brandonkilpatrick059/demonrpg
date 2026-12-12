@@ -1,4 +1,4 @@
-class_name NPCArtifactDealer extends StaticBody2D
+class_name NPCSealTrader extends StaticBody2D
 
 var awaiting_start_trade : bool = false
 

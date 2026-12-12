@@ -77,3 +77,16 @@ res://scripts/battle_system/buffs/blindness_buff.gd
 res://battle/actions/buffs/blindness_buff.tscn
 res://battle/actions/action_blind.tscn
 res://scripts/battle_system/actions/buff/action_blind.gd
+res://sprites/spritesheets/props/structure/shelf_gate.tres
+res://sprites/spritesheets/monsters/shade_monster_martyr.tres
+res://sprites/spritesheets/monsters/damned.tres
+res://sprites/spritesheets/equip_items/fang.tres
+res://sprites/spritesheets/equip_items/blade.tres
+res://sprites/spritesheets/npc/artifact_dealer.tres
+res://sprites/spritesheets/equip_items/dark_blade.tres
+res://scripts/character/npc/npc_artifact_dealer.gd
+res://locations/zones/ghost_town/interiors/ghost_town_interiors_L1.tscn
+res://npc/npc_artifact_dealer.tscn
+res://npc/npc_seal_trader.tscn
+res://scripts/character/npc/npc_seal_trader.gd
+res://scripts/interface/artifact_trade/artifact_trade.gd
