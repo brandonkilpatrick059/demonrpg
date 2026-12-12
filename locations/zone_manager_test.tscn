@@ -10,6 +10,7 @@
 [ext_resource type="Shader" uid="uid://diden6j6u8tjh" path="res://shaders/screen_shader.gdshader" id="6_je83m"]
 [ext_resource type="PackedScene" uid="uid://5cl0snotsklx" path="res://familiars/base/L1_walker.tscn" id="7_2gs5w"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_ak4ce"]
+[ext_resource type="PackedScene" uid="uid://dnrbnnbfbm67h" path="res://familiars/base/L3_sallos.tscn" id="8_ri5ms"]
 [ext_resource type="PackedScene" uid="uid://eh6bmt5nmu14" path="res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_stables.tscn" id="11_2gs5w"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vlo4x"]
@@ -82,7 +83,7 @@ states_map_values = Array[String](["TRUE", "TRUE", "TRUE", "GATHERED"])
 
 [node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
 position = Vector2(0, 240)
-familiar_team = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L1walker")]
+familiar_team = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L1walker"), NodePath("L3sallos")]
 pentacle_charms = 3
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1878750654 groups=["camera"]]
@@ -109,6 +110,12 @@ equipped_item = NodePath("EquipItemSharpFang")
 [node name="EquipItemSharpFang" parent="Player/L2shax2" unique_id=1051299317 instance=ExtResource("5_pag8u")]
 
 [node name="L1walker" parent="Player" unique_id=2120251354 instance=ExtResource("7_2gs5w")]
+visible = false
+max_hp = 50
+current_hp = 50
+magic = 10
+
+[node name="L3sallos" parent="Player" unique_id=2121275838 instance=ExtResource("8_ri5ms")]
 visible = false
 max_hp = 50
 current_hp = 50

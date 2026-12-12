@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://tdnn6c6ftefh"]
+
+[ext_resource type="Script" uid="uid://rc18kuod1bk1" path="res://scripts/battle_system/buffs/blindness_buff.gd" id="1_s05dh"]
+[ext_resource type="Texture2D" uid="uid://bunskb7f2t48h" path="res://sprites/battle/interface/buff_symbols/drain.png" id="2_s05dh"]
+
+[node name="BlindnessBuff" type="Node2D" unique_id=1793192157]
+script = ExtResource("1_s05dh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1052800021]
+texture = ExtResource("2_s05dh")

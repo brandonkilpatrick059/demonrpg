@@ -57,9 +57,21 @@ opponent_choice_weight = 0.7
 script = ExtResource("10_dh08l")
 path_text = NodePath("path_text")
 new_base_path = "res://familiars/base/L3_stolas.tscn"
-plus_magic = 10
+plus_magic = 5
 
 [node name="path_text" type="Node" parent="evolutions/stolas" unique_id=1362397783]
 script = ExtResource("11_olic2")
 language_map = Array[String](["english"])
 text = Array[String](["Path of the Inferno"])
+
+[node name="sallos" type="Node" parent="evolutions" unique_id=422491282 node_paths=PackedStringArray("path_text")]
+script = ExtResource("10_dh08l")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_sallos.tscn"
+plus_magic = 5
+plus_num_acts = 1
+
+[node name="path_text" type="Node" parent="evolutions/sallos" unique_id=933724953]
+script = ExtResource("11_olic2")
+language_map = Array[String](["english"])
+text = Array[String](["Path of Sickness"])

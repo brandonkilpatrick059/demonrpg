@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cyy8wa1cbud2k"]
+
+[ext_resource type="Script" uid="uid://ccfr8uhard2cs" path="res://scripts/battle_system/actions/buff/action_blind.gd" id="1_xyd04"]
+
+[node name="Blind" type="Node" unique_id=901077138]
+script = ExtResource("1_xyd04")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cn5y1ue6blpmq"]
+
+[ext_resource type="Script" uid="uid://d0pnj2f7rees4" path="res://scripts/battle_system/actions/buff/action_sicken.gd" id="1_qt4so"]
+
+[node name="Sicken" type="Node" unique_id=901077138]
+script = ExtResource("1_qt4so")

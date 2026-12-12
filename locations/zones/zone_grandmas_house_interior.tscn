@@ -418,12 +418,6 @@ position = Vector2(60, 228)
 shape = SubResource("RectangleShape2D_cea73")
 debug_color = Color(1, 1, 0, 0.41960785)
 
-[node name="lamp" type="Sprite2D" parent="." unique_id=431360578]
-modulate = Color(0.6313726, 0.63529414, 1, 1)
-position = Vector2(4, 84)
-texture = ExtResource("18_oyncm")
-offset = Vector2(8, 0)
-
 [node name="ready_run_scripts_lamp" type="Node" parent="." unique_id=512167057 node_paths=PackedStringArray("scripts")]
 script = ExtResource("19_b3nw5")
 gamestate_key = "HAS_LAMP"
@@ -499,6 +493,12 @@ to_value = "TRUE"
 script = ExtResource("23_0l7i3")
 sound_stream = ExtResource("32_oyncm")
 
+[node name="lamp" type="Sprite2D" parent="interactable_area_lamp" unique_id=431360578]
+modulate = Color(0.6313726, 0.63529414, 1, 1)
+position = Vector2(4, 12)
+texture = ExtResource("18_oyncm")
+offset = Vector2(8, 0)
+
 [node name="has_mandrake_ready_scripts" type="Node" parent="." unique_id=570482053 node_paths=PackedStringArray("scripts")]
 script = ExtResource("19_b3nw5")
 gamestate_key = "HAS_MANDRAKE"
@@ -514,35 +514,35 @@ visible = false
 modulate = Color(1, 1, 1, 0)
 position = Vector2(24, 24)
 sprite_frames = ExtResource("26_mgjgc")
-frame_progress = 0.9970204
+frame_progress = 0.09951023
 offset = Vector2(12, 0)
 script = ExtResource("27_3opvd")
 
 [node name="fire" type="AnimatedSprite2D" parent="ritual" unique_id=1814690707]
 position = Vector2(-1, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.2888718
+frame_progress = 0.46998444
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire2" type="AnimatedSprite2D" parent="ritual" unique_id=1948383660]
 position = Vector2(26, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.2888718
+frame_progress = 0.46998444
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire3" type="AnimatedSprite2D" parent="ritual" unique_id=994824683]
 position = Vector2(-13, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.2888718
+frame_progress = 0.46998444
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire4" type="AnimatedSprite2D" parent="ritual" unique_id=1507749045]
 position = Vector2(37, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.2888718
+frame_progress = 0.46998444
 script = ExtResource("27_3opvd")
 random_frame = true
 

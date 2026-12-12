@@ -24,6 +24,12 @@ var actions_taken = 0
 @export var incorporeal : bool = false
 @export var type : FamiliarType = null
 
+var attack_buff : int = 0
+var defense_buff : int = 0
+var speed_buff : int = 0
+var magic_buff : int = 0
+var num_actions_buff : int = 0
+
 @export var evolutions : Array[Evolution] = []
 
 @export var evol_tree_path : String = ""
@@ -594,14 +600,44 @@ func clear_buffs():
 			buff.queue_free()
 	battle_buffs.clear()
 
+func get_attack_buff() -> int:
+	return attack_buff
+
+func get_defense_buff() -> int:
+	return defense_buff
+
+func get_magic_buff() -> int:
+	return magic_buff
+
+func get_speed_buff() -> int:
+	return speed_buff
+
+func get_num_actions_buff() -> int:
+	return num_actions_buff
+
+func set_attack_buff(amt : int):
+	return attack_buff
+
+func set_defense_buff(amt : int):
+	return defense_buff
+
+func set_magic_buff(amt : int):
+	return magic_buff
+
+func set_speed_buff(amt : int):
+	return speed_buff
+
+func set_num_actions_buff(amt : int):
+	return num_actions_buff
+
 func get_attack() -> int:
-	return attack
+	return attack + get_attack_buff()
 
 func set_attack(num : int):
 	attack = num
 
 func get_defense() -> int:
-	return defense
+	return defense + get_defense_buff()
 
 func set_defense(num : int):
 	defense = num
@@ -621,13 +657,13 @@ func get_familiar_name(exclude_sigil : bool = false) -> String:
 	return ret_name
 
 func get_speed() -> int:
-	return speed
+	return speed + get_speed_buff()
 
 func set_speed(num : int):
 	speed = num
 
 func get_magic() -> int:
-	return magic
+	return magic + get_magic_buff()
 
 func set_magic(num : int):
 	magic = num
@@ -677,7 +713,7 @@ func play_one_shot_animation(name : String):
 	one_shot_animating = true
 
 func get_num_actions() -> int:
-	return num_actions
+	return num_actions + get_num_actions_buff()
 
 func set_num_actions(num : int):
 	num_actions = num

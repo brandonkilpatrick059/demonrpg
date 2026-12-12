@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://t83qtii210xx"]
+
+[ext_resource type="Script" uid="uid://4ravjxbtalt2" path="res://scripts/battle_system/buffs/sickness_buff.gd" id="1_q1uag"]
+[ext_resource type="Texture2D" uid="uid://c0i3k5l68fmfo" path="res://sprites/battle/interface/buff_symbols/sicken.png" id="2_q1uag"]
+
+[node name="SicknessBuff" type="Node2D" unique_id=1793192157]
+script = ExtResource("1_q1uag")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1052800021]
+texture = ExtResource("2_q1uag")
