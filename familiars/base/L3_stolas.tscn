@@ -25,14 +25,14 @@ level = 3
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1739907145]
 sprite_frames = ExtResource("2_vk2k6")
-frame_progress = 0.06944664
+frame_progress = 0.87727004
 
 [node name="actions" type="Node" parent="." unique_id=1554232008]
 
 [node name="ActionBlight" parent="actions" unique_id=1312202459 instance=ExtResource("3_6527l")]
+opponent_choice_weight = 0.5
 
 [node name="EvilEye" parent="actions" unique_id=149141930 instance=ExtResource("5_3ltmv")]
-opponent_choice_weight = 0.4
 
 [node name="ActionFire" parent="actions" unique_id=1699250334 instance=ExtResource("6_00oyb")]
 opponent_choice_weight = 0.7
