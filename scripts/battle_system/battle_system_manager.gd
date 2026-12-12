@@ -97,6 +97,13 @@ func _ready() -> void:
 		initialize_familiars()
 	establish_origin()
 
+func show_pause_menu():
+	var pause_menu= load("res://menu/pause_menu.tscn").instantiate()
+	var camera : Camera2D = get_tree().get_first_node_in_group("camera")
+	var pos : Vector2 = camera.get_screen_center_position()
+	pause_menu.global_position = pos
+	get_parent().add_child(pause_menu)
+
 func establish_origin():
 	origin = global_position
 
@@ -326,6 +333,9 @@ func _physics_process(delta: float) -> void:
 	if(familiars_initialized):
 		process_battle()
 		handle_camera_shake()
+	if(Input.is_action_just_pressed("menu")):
+		show_pause_menu()
+		get_tree().paused = true
 
 func shake_camera_ratio(ratio : float):
 	if(ratio > 0.5):
