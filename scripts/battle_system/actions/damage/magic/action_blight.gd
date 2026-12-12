@@ -143,10 +143,10 @@ func visual_effects(pkg : BattlePkg):
 			hp_particle.global_position = target2.global_position
 			attack_effect.global_position = target2.global_position
 			attack_effect2.global_position = target2.global_position
-			hp_particle.set_particle(str(final_damage),Color(1.0, 0.26, 0.201, 1.0))
+			hp_particle.set_particle(str(final_damage2),Color(1.0, 0.26, 0.201, 1.0))
 			battle_sys_ref.play_sound(load("res://audio/effects/evil_eye.ogg"))
 			battle_sys_ref.play_sound(load("res://audio/effects/hit_2.ogg"))
-			battle_sys_ref.shake_camera_ratio(float(final_damage)/float(target2.get_max_hp()))
+			battle_sys_ref.shake_camera_ratio(float(final_damage2)/float(target2.get_max_hp()))
 
 func apply_pkg_to_target(pkg : BattlePkg):
 	var final_damage : int = pkg.get_final_damages()[0]

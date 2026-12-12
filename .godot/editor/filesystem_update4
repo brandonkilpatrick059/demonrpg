@@ -90,3 +90,4 @@ res://npc/npc_artifact_dealer.tscn
 res://npc/npc_seal_trader.tscn
 res://scripts/character/npc/npc_seal_trader.gd
 res://scripts/interface/artifact_trade/artifact_trade.gd
+res://scripts/battle_system/actions/damage/magic/action_blight.gd

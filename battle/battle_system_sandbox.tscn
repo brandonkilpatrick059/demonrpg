@@ -7,10 +7,10 @@
 [ext_resource type="PackedScene" uid="uid://brmaibe3bseul" path="res://familiars/base/L3_stolas.tscn" id="6_2a837"]
 [ext_resource type="PackedScene" uid="uid://bfr1438c6fbr0" path="res://player/player.tscn" id="6_f717y"]
 [ext_resource type="PackedScene" uid="uid://bmujoy3hf6dor" path="res://familiars/base/L3_volac.tscn" id="6_ow41a"]
+[ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="7_mte6a"]
 [ext_resource type="PackedScene" uid="uid://dnrbnnbfbm67h" path="res://familiars/base/L3_sallos.tscn" id="7_ow41a"]
 [ext_resource type="Texture2D" uid="uid://wsecgsub2ytg" path="res://sprites/effects/mist_2.png" id="8_143nw"]
 [ext_resource type="Script" uid="uid://c8nsbo4604d1a" path="res://utility/wobble.gd" id="9_1nvlj"]
-[ext_resource type="PackedScene" uid="uid://dx0p2e82fwrn2" path="res://familiars/base/L3_moloch.tscn" id="10_ew3m0"]
 [ext_resource type="Shader" uid="uid://ctbt1f24kbll6" path="res://shaders/rain_shader.gdshader" id="10_utd3o"]
 [ext_resource type="Texture2D" uid="uid://5rlts5urifo0" path="res://sprites/effects/empty_screen_sprite.png" id="11_2a837"]
 [ext_resource type="Script" uid="uid://dtp58j4vg44s8" path="res://scripts/utility/rain_effect_layer.gd" id="12_ow41a"]
@@ -34,7 +34,7 @@ shader_parameter/slant = 4.7499999933364734e-08
 [node name="BattleSystem" parent="." unique_id=883968846 node_paths=PackedStringArray("opponent_familiars", "player_familiars") instance=ExtResource("1_13ec6")]
 position = Vector2(160, 90)
 opponent_familiars = [NodePath("opponents/L2shax"), NodePath("opponents/L2shax2"), NodePath("opponents/L3stolas"), NodePath("opponents/L3stolas2")]
-player_familiars = [NodePath("player/L3moloch"), NodePath("player/L3stolas"), NodePath("player/L3volac"), NodePath("player/L3sallos")]
+player_familiars = [NodePath("player/L2reaver"), NodePath("player/L3stolas"), NodePath("player/L3volac"), NodePath("player/L3sallos")]
 music = ExtResource("2_k5gt0")
 is_sandbox = true
 
@@ -60,22 +60,24 @@ action_cadence_0 = Array[String](["FIRE", "FIRE", "FIRE", "FIRE"])
 
 [node name="player" type="Node2D" parent="BattleSystem" unique_id=310176509]
 
-[node name="L3moloch" parent="BattleSystem/player" unique_id=1482363189 instance=ExtResource("10_ew3m0")]
-max_hp = 50
-current_hp = 50
-magic = 10
-
 [node name="L3stolas" parent="BattleSystem/player" unique_id=1172992510 instance=ExtResource("6_2a837")]
 max_hp = 60
 current_hp = 60
 magic = 10
 
 [node name="L3volac" parent="BattleSystem/player" unique_id=1835615641 instance=ExtResource("6_ow41a")]
+max_hp = 30
+current_hp = 30
 
 [node name="L3sallos" parent="BattleSystem/player" unique_id=393165190 instance=ExtResource("7_ow41a")]
 max_hp = 50
 current_hp = 50
 magic = 10
+
+[node name="L2reaver" parent="BattleSystem/player" unique_id=888126814 instance=ExtResource("7_mte6a")]
+max_hp = 50
+current_hp = 50
+attack = 10
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)
