@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bvd7qbovoofww"]
+
+[ext_resource type="Script" uid="uid://ds3mb25b651ui" path="res://scripts/familiars/familiar.gd" id="1_nn78a"]
+[ext_resource type="SpriteFrames" uid="uid://bpgoi23oick35" path="res://sprites/spritesheets/familiars/L3_barbas.tres" id="2_ujsdq"]
+[ext_resource type="PackedScene" uid="uid://dp3w8es7pgt6h" path="res://battle/actions/action_attack.tscn" id="3_j7sbl"]
+[ext_resource type="PackedScene" uid="uid://crvk28vjomaix" path="res://battle/actions/action_slice.tscn" id="4_yfoxl"]
+[ext_resource type="PackedScene" uid="uid://qota78qdnkyd" path="res://battle/actions/action_defend.tscn" id="5_w6lvc"]
+[ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="6_1kews"]
+[ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="6_bub7g"]
+[ext_resource type="PackedScene" uid="uid://brh4vye4i0gas" path="res://familiars/familiar_types/type_acolyte.tscn" id="7_6btbh"]
+[ext_resource type="PackedScene" uid="uid://hrqg21n0eng2" path="res://battle/actions/action_fire.tscn" id="7_e7ysq"]
+
+[node name="L3barbas" type="Node2D" unique_id=888126814 node_paths=PackedStringArray("type")]
+script = ExtResource("1_nn78a")
+packedscene_path = "res://familiars/base/L3_barbas.tscn"
+familiar_name = "Barbas"
+max_hp = 15
+current_hp = 15
+attack = 5
+defense = 5
+speed = 5
+magic = 5
+type = NodePath("TypeAcolyte")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
+level = 3
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=811738300]
+sprite_frames = ExtResource("2_ujsdq")
+animation = &"magic"
+frame_progress = 0.6267646
+
+[node name="actions" type="Node" parent="." unique_id=1874106064]
+
+[node name="ActionAttack" parent="actions" unique_id=735785509 instance=ExtResource("3_j7sbl")]
+opponent_choice_weight = 0.4
+
+[node name="ActionSlice" parent="actions" unique_id=365391198 instance=ExtResource("4_yfoxl")]
+
+[node name="ActionDefend" parent="actions" unique_id=1033048955 instance=ExtResource("5_w6lvc")]
+
+[node name="EvilEye" parent="actions" unique_id=901077138 instance=ExtResource("6_bub7g")]
+
+[node name="ActionFire" parent="actions" unique_id=2040838572 instance=ExtResource("7_e7ysq")]
+
+[node name="ActionFeed" parent="actions" unique_id=2083201686 instance=ExtResource("6_1kews")]
+
+[node name="TypeAcolyte" parent="." unique_id=696639826 instance=ExtResource("7_6btbh")]

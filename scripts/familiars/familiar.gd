@@ -30,7 +30,7 @@ var speed_buff : int = 0
 var magic_buff : int = 0
 var num_actions_buff : int = 0
 
-@export var evolutions : Array[Evolution] = []
+var evolutions : Array[Evolution] = []
 
 @export var evol_tree_path : String = ""
 

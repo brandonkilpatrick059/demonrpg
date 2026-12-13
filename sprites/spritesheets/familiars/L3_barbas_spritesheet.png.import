@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt42135pi8nq5"
-path="res://.godot/imported/L3_agares_spritesheet.png-c55297e5447657438f6c3ad3f505509f.ctex"
+uid="uid://bsfdqtoigyfty"
+path="res://.godot/imported/L3_barbas_spritesheet.png-70465d57f64b321f7050af587f770ae4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/spritesheets/familiars/L3_agares_spritesheet.png"
-dest_files=["res://.godot/imported/L3_agares_spritesheet.png-c55297e5447657438f6c3ad3f505509f.ctex"]
+source_file="res://sprites/spritesheets/familiars/L3_barbas_spritesheet.png"
+dest_files=["res://.godot/imported/L3_barbas_spritesheet.png-70465d57f64b321f7050af587f770ae4.ctex"]
 
 [params]
 

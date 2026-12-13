@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="5_6tmxf"]
 [ext_resource type="PackedScene" uid="uid://crvk28vjomaix" path="res://battle/actions/action_slice.tscn" id="7_8hv6a"]
 [ext_resource type="PackedScene" uid="uid://brh4vye4i0gas" path="res://familiars/familiar_types/type_acolyte.tscn" id="7_a4jfi"]
+[ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="8_3alu3"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="9_jd7bf"]
 
 [node name="L2reaver" type="Node2D" unique_id=888126814 node_paths=PackedStringArray("type")]
 script = ExtResource("1_a4jfi")
@@ -38,3 +40,17 @@ opponent_choice_weight = 0.4
 [node name="ActionFeed" parent="actions" unique_id=2083201686 instance=ExtResource("5_6tmxf")]
 
 [node name="TypeAcolyte" parent="." unique_id=696639826 instance=ExtResource("7_a4jfi")]
+
+[node name="evolutions" type="Node" parent="." unique_id=376689589]
+
+[node name="barbas" type="Node" parent="evolutions" unique_id=710965455 node_paths=PackedStringArray("path_text")]
+script = ExtResource("8_3alu3")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_barbas.tscn"
+plus_attack = 2
+plus_magic = 8
+
+[node name="path_text" type="Node" parent="evolutions/barbas" unique_id=788127589]
+script = ExtResource("9_jd7bf")
+language_map = Array[String](["english"])
+text = Array[String](["Path of Fire"])
