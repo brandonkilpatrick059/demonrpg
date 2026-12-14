@@ -79,6 +79,10 @@ path_names = Array[String](["Fire"])
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-192, 288)
 
+[node name="Agares" parent="." unique_id=146157419 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(-288, 288)
+
 [node name="Shax" parent="." unique_id=2022668867 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-192, 0)

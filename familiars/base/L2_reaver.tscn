@@ -26,7 +26,7 @@ level = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=811738300]
 sprite_frames = ExtResource("2_87xpn")
-frame_progress = 0.307611
+frame_progress = 0.1108406
 
 [node name="actions" type="Node" parent="." unique_id=1874106064]
 
@@ -51,6 +51,18 @@ plus_attack = 2
 plus_magic = 8
 
 [node name="path_text" type="Node" parent="evolutions/barbas" unique_id=788127589]
+script = ExtResource("9_jd7bf")
+language_map = Array[String](["english"])
+text = Array[String](["Path of Fire"])
+
+[node name="agares" type="Node" parent="evolutions" unique_id=1594079599 node_paths=PackedStringArray("path_text")]
+script = ExtResource("8_3alu3")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_agares.tscn"
+plus_attack = 8
+plus_num_acts = 1
+
+[node name="path_text" type="Node" parent="evolutions/agares" unique_id=573208001]
 script = ExtResource("9_jd7bf")
 language_map = Array[String](["english"])
 text = Array[String](["Path of Fire"])
