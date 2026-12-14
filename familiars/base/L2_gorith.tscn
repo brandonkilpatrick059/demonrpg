@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="5_f1i0r"]
 [ext_resource type="PackedScene" uid="uid://bfnuubvl43rki" path="res://battle/actions/action_reflect.tscn" id="6_loig2"]
 [ext_resource type="PackedScene" uid="uid://c00bxwkmmfi4m" path="res://familiars/familiar_types/type_beast.tscn" id="7_ypfak"]
+[ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="8_vlcq6"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="9_f1i0r"]
 
 [node name="L2gorith" type="Node2D" unique_id=350619396 node_paths=PackedStringArray("type")]
 script = ExtResource("1_rslhf")
@@ -41,3 +43,27 @@ opponent_choice_weight = 0.6
 [node name="ActionFeed" parent="actions" unique_id=9123841 instance=ExtResource("5_f1i0r")]
 
 [node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("7_ypfak")]
+
+[node name="evolutions" type="Node" parent="." unique_id=302644815]
+
+[node name="gorgon" type="Node" parent="evolutions" unique_id=504754042 node_paths=PackedStringArray("path_text")]
+script = ExtResource("8_vlcq6")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_gorgon.tscn"
+plus_defense = 10
+
+[node name="path_text" type="Node" parent="evolutions/gorgon" unique_id=1581516418]
+script = ExtResource("9_f1i0r")
+language_map = Array[String](["english"])
+text = Array[String](["Path of the Elephant"])
+
+[node name="mintar" type="Node" parent="evolutions" unique_id=356962634 node_paths=PackedStringArray("path_text")]
+script = ExtResource("8_vlcq6")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_volac.tscn"
+plus_magic = 10
+
+[node name="path_text" type="Node" parent="evolutions/mintar" unique_id=2040808479]
+script = ExtResource("9_f1i0r")
+language_map = Array[String](["english"])
+text = Array[String](["Path of Light"])

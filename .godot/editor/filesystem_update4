@@ -103,3 +103,8 @@ res://sprites/spritesheets/props/structure/bridge.tres
 res://scripts/battle_system/actions/damage/physical/action_slice.gd
 res://familiars/base/L3_agares.tscn
 res://sprites/spritesheets/familiars/L3_agares.tres
+res://familiars/base/L3_dylith.tscn
+res://sprites/spritesheets/familiars/L3_dylith.tres
+res://familiars/base/L2_garn.tscn
+res://sprites/spritesheets/familiars/L3_gorgon.tres
+res://familiars/base/L2_gorith.tscn

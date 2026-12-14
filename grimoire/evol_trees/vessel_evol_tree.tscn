@@ -73,7 +73,7 @@ material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-192, 192)
 down_arrow = true
 down_left_arrow = true
-path_names = Array[String](["Fire"])
+path_names = Array[String](["Fire", "Blade"])
 
 [node name="Barbas" parent="." unique_id=1707235667 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
@@ -92,6 +92,19 @@ down_left_arrow = true
 [node name="Garn" parent="." unique_id=573786157 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-96, -192)
+up_arrow = true
+up_left_arrow = true
+path_names = Array[String](["TEST", ""])
+
+[node name="Dylith" parent="." unique_id=1343478573 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(-192, -288)
+up_arrow = true
+up_left_arrow = true
+
+[node name="Gorgon" parent="." unique_id=1508843149 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(192, -288)
 up_arrow = true
 up_left_arrow = true
 

@@ -26,7 +26,7 @@ level = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=811738300]
 sprite_frames = ExtResource("2_87xpn")
-frame_progress = 0.1108406
+frame_progress = 0.543375
 
 [node name="actions" type="Node" parent="." unique_id=1874106064]
 
@@ -65,4 +65,4 @@ plus_num_acts = 1
 [node name="path_text" type="Node" parent="evolutions/agares" unique_id=573208001]
 script = ExtResource("9_jd7bf")
 language_map = Array[String](["english"])
-text = Array[String](["Path of Fire"])
+text = Array[String](["Path of the Blade"])

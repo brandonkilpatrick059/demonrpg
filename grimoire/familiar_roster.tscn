@@ -26,8 +26,10 @@
 [ext_resource type="PackedScene" uid="uid://ddlbmm6vmp03i" path="res://familiars/base/L1_ghost.tscn" id="18_rydoc"]
 [ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="19_q1kid"]
 [ext_resource type="PackedScene" uid="uid://dx7qr1gweust1" path="res://familiars/base/L3_agares.tscn" id="19_v5uwe"]
+[ext_resource type="PackedScene" uid="uid://dl1ocarny4af2" path="res://familiars/base/L3_dylith.tscn" id="20_770xa"]
 [ext_resource type="PackedScene" uid="uid://b027l1myrvvxx" path="res://familiars/base/L2_stalker.tscn" id="20_bejb6"]
 [ext_resource type="PackedScene" uid="uid://d3i3ig2xho7fb" path="res://familiars/base/unknown.tscn" id="20_hsxns"]
+[ext_resource type="PackedScene" uid="uid://c1w3tehw0pn1o" path="res://familiars/base/L3_gorgon.tscn" id="21_8fxpt"]
 [ext_resource type="Script" uid="uid://dp20msu5qynda" path="res://scripts/utility/save_load_manager.gd" id="21_aoko8"]
 [ext_resource type="PackedScene" uid="uid://c8d0cjx0820qa" path="res://familiars/base/L2_hound.tscn" id="22_o4gkv"]
 [ext_resource type="PackedScene" uid="uid://nguc05nbr7sn" path="res://familiars/base/L3_geist.tscn" id="24_1dgur"]
@@ -60,7 +62,7 @@ position = Vector2(1894.4216, -1698.529)
 
 [node name="L2reaver" parent="roster" unique_id=888126814 instance=ExtResource("9_o4gkv")]
 
-[node name="L2carn" parent="roster" unique_id=1722867992 instance=ExtResource("10_m6ou8")]
+[node name="L2garn" parent="roster" unique_id=1722867992 instance=ExtResource("10_m6ou8")]
 
 [node name="L2gorith" parent="roster" unique_id=350619396 instance=ExtResource("11_3q0r5")]
 
@@ -75,6 +77,10 @@ position = Vector2(1894.4216, -1698.529)
 [node name="L3barbas" parent="roster" unique_id=1799086911 instance=ExtResource("18_lslcm")]
 
 [node name="L3agares" parent="roster" unique_id=697922636 instance=ExtResource("19_v5uwe")]
+
+[node name="L3dylith" parent="roster" unique_id=989206075 instance=ExtResource("20_770xa")]
+
+[node name="L3gorgon" parent="roster" unique_id=1438132500 instance=ExtResource("21_8fxpt")]
 
 [node name="L0Worm" parent="roster" unique_id=708098482 instance=ExtResource("12_lslcm")]
 

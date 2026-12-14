@@ -8,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://bqqcssxtldqrg" path="res://battle/actions/action_stab.tscn" id="6_n62l3"]
 [ext_resource type="PackedScene" uid="uid://dt1dg4mahooev" path="res://battle/actions/action_push_left.tscn" id="7_2mre1"]
 [ext_resource type="PackedScene" uid="uid://c00bxwkmmfi4m" path="res://familiars/familiar_types/type_beast.tscn" id="8_8lfsd"]
+[ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="9_8hmwl"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="10_85poi"]
 
 [node name="L2garn" type="Node2D" unique_id=1722867992 node_paths=PackedStringArray("type")]
 script = ExtResource("1_b62tr")
@@ -48,3 +50,27 @@ direction = "RIGHT"
 [node name="ActionFeed" parent="actions" unique_id=1028991397 instance=ExtResource("5_m701p")]
 
 [node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("8_8lfsd")]
+
+[node name="evolutions" type="Node" parent="." unique_id=607681691]
+
+[node name="dylith" type="Node" parent="evolutions" unique_id=1045088455 node_paths=PackedStringArray("path_text")]
+script = ExtResource("9_8hmwl")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_dylith.tscn"
+plus_defense = 10
+
+[node name="path_text" type="Node" parent="evolutions/dylith" unique_id=833111747]
+script = ExtResource("10_85poi")
+language_map = Array[String](["english"])
+text = Array[String](["Path of the Ox"])
+
+[node name="orobas" type="Node" parent="evolutions" unique_id=1968852758 node_paths=PackedStringArray("path_text")]
+script = ExtResource("9_8hmwl")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_volac.tscn"
+plus_magic = 10
+
+[node name="path_text" type="Node" parent="evolutions/orobas" unique_id=643797546]
+script = ExtResource("10_85poi")
+language_map = Array[String](["english"])
+text = Array[String](["Path of Light"])

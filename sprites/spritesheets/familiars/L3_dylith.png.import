@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1yackpdiwt68"
-path="res://.godot/imported/L2_gorgon_spritesheet.png-7d6dbe2931ca303813b172ab66a84c0a.ctex"
+uid="uid://upfo1qaboog3"
+path="res://.godot/imported/L3_dylith.png-15606c438f340b5827a9c44ba103a34a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/spritesheets/familiars/L2_gorgon_spritesheet.png"
-dest_files=["res://.godot/imported/L2_gorgon_spritesheet.png-7d6dbe2931ca303813b172ab66a84c0a.ctex"]
+source_file="res://sprites/spritesheets/familiars/L3_dylith.png"
+dest_files=["res://.godot/imported/L3_dylith.png-15606c438f340b5827a9c44ba103a34a.ctex"]
 
 [params]
 

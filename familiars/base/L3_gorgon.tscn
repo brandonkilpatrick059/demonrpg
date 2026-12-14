@@ -1,16 +1,19 @@
-[gd_scene format=3 uid="uid://bsfd15u6rxo6h"]
+[gd_scene format=3 uid="uid://c1w3tehw0pn1o"]
 
 [ext_resource type="Script" uid="uid://ds3mb25b651ui" path="res://scripts/familiars/familiar.gd" id="1_tfhca"]
-[ext_resource type="SpriteFrames" uid="uid://clrnhvdy6nfvn" path="res://sprites/spritesheets/familiars/L2_gorgon.tres" id="2_v8trj"]
+[ext_resource type="SpriteFrames" uid="uid://clrnhvdy6nfvn" path="res://sprites/spritesheets/familiars/L3_gorgon.tres" id="2_tfhca"]
 [ext_resource type="PackedScene" uid="uid://dp3w8es7pgt6h" path="res://battle/actions/action_attack.tscn" id="3_mffrf"]
 [ext_resource type="PackedScene" uid="uid://bhfmqt6lxewql" path="res://battle/actions/action_block.tscn" id="4_25d0b"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="5_3ejro"]
+[ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="6_25d0b"]
 [ext_resource type="PackedScene" uid="uid://bfnuubvl43rki" path="res://battle/actions/action_reflect.tscn" id="6_b2nb8"]
-[ext_resource type="PackedScene" uid="uid://c00bxwkmmfi4m" path="res://familiars/familiar_types/type_beast.tscn" id="7_1tw1h"]
+[ext_resource type="PackedScene" uid="uid://cn5y1ue6blpmq" path="res://battle/actions/action_sicken.tscn" id="7_3ejro"]
+[ext_resource type="PackedScene" uid="uid://cyy8wa1cbud2k" path="res://battle/actions/action_blind.tscn" id="8_b2nb8"]
+[ext_resource type="PackedScene" uid="uid://brh4vye4i0gas" path="res://familiars/familiar_types/type_acolyte.tscn" id="10_25d0b"]
 
 [node name="L3gorgon" type="Node2D" unique_id=350619396 node_paths=PackedStringArray("type")]
 script = ExtResource("1_tfhca")
-packedscene_path = "res://familiars/base/L2_gorgon.tscn"
+packedscene_path = "res://familiars/base/L3_gorgon.tscn"
 familiar_name = "Gorgon"
 max_hp = 15
 current_hp = 15
@@ -18,13 +21,12 @@ attack = 5
 defense = 5
 speed = 5
 magic = 5
-type = NodePath("TypeBeast")
+type = NodePath("TypeAcolyte")
 level = 3
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2095233212]
-sprite_frames = ExtResource("2_v8trj")
-animation = &"attack"
-frame_progress = 0.29847
+sprite_frames = ExtResource("2_tfhca")
+frame_progress = 0.48181638
 
 [node name="actions" type="Node" parent="." unique_id=1673258989]
 
@@ -37,6 +39,12 @@ opponent_choice_weight = 0.5
 [node name="ActionReflect" parent="actions" unique_id=1102425551 instance=ExtResource("6_b2nb8")]
 opponent_choice_weight = 0.6
 
+[node name="EvilEye" parent="actions" unique_id=901077138 instance=ExtResource("6_25d0b")]
+
+[node name="Sicken" parent="actions" unique_id=1923831723 instance=ExtResource("7_3ejro")]
+
+[node name="Blind" parent="actions" unique_id=1327945393 instance=ExtResource("8_b2nb8")]
+
 [node name="ActionFeed" parent="actions" unique_id=9123841 instance=ExtResource("5_3ejro")]
 
-[node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("7_1tw1h")]
+[node name="TypeAcolyte" parent="." unique_id=696639826 instance=ExtResource("10_25d0b")]
