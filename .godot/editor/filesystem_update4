@@ -97,3 +97,7 @@ res://familiars/base/L3_barbas.tscn
 res://sprites/spritesheets/familiars/L3_barbas.tres
 res://familiars/base/L1_martyr.tscn
 res://familiars/base/L2_reaver.tscn
+res://locations/zones/zone_grandmas_house.tscn
+res://sprites/spritesheets/props/structure/gate.tres
+res://sprites/spritesheets/props/structure/bridge.tres
+res://scripts/battle_system/actions/damage/physical/action_slice.gd

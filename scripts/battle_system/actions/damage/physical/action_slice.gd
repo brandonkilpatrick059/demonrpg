@@ -11,7 +11,7 @@ func get_summary(actor : Familiar)-> String:
 	var summary : String = ""
 	summary = str(summary,str(summary,get_action_name()))
 	summary = str(summary,"-[color=white]")
-	summary = str(summary,get_min_max_string(actor.get_attack(),actor.get_attack()+actor.get_attack()))
+	summary = str(summary,get_min_max_string(actor.get_attack(),actor.get_attack()+(actor.get_attack()/2)))
 	summary = str(summary,str("[color=darkred] PHYSICAL DAMAGE [/color]"))
 	summary = str(summary,str("[color=white]TO[/color][color=yellow] TWO ADJACENT[/color]"))
 	return summary
@@ -96,7 +96,7 @@ func get_battle_pkg(actor : Familiar, targets: Array[Familiar]) -> BattlePkg:
 	while(index < targets.size()):
 		var target : Familiar = targets[index]
 		var full_damage : int = actor.get_attack()
-		var damage : int = full_damage + randi_range(0,actor.get_attack())
+		var damage : int = full_damage + randi_range(0,actor.get_attack()/2)
 		var final_damage = damage
 		if(final_damage <= 0):
 			final_damage = 1

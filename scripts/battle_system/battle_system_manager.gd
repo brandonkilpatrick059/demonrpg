@@ -202,7 +202,7 @@ func initialize_familiars():
 		index = index + 1
 	for familiar in opponent_familiars:
 		var pos = 0
-		if(opponent_familiars.size() < 3):
+		if(opponent_familiars.size() < 2):
 			pos = open_positions[randi_range(1,2)]
 		else:
 			pos = open_positions[randi_range(0,open_positions.size()-1)]
@@ -680,37 +680,150 @@ func handle_single_target_input():
 		targeted_familiars.append(current_target)
 		update_sel_arrows()
 
+#func handle_two_adjacent_target_input():
+	#var current_target : Familiar
+	#if(targeted_familiars.size() == 0 &&
+	#targetable_familiars.size() > 0):
+		#var target_index = 0
+		#for familiar : Familiar in targetable_familiars:
+			#var left_only = true
+			#var adjacent = get_adjacent_familiars(familiar,left_only)
+			#if(adjacent.size() > 0):
+				#break
+			#target_index = target_index + 1
+		#current_target = targetable_familiars[target_index]
+		#targeted_familiars.append(current_target)
+		#var left_only = true
+		#var left_familiar = get_adjacent_familiars(current_target,left_only)
+		#targeted_familiars.append_array(left_familiar)
+		#update_sel_arrows()
+	#if(Input.is_action_just_pressed("left") ||
+		#Input.is_action_just_pressed("right")):
+		#play_sound(load("res://audio/effects/bell_first.ogg"))
+		#current_target = targeted_familiars[0]
+		#var index = targetable_familiars.find(current_target)
+		#if(Input.is_action_just_pressed("left")):
+			##this way we don't let the player select the leftmost familiar
+			##by itself unless it has no neighbor to its right (defaults to target 2)
+			#if(opponent_positions[1].get_child(0) == current_target and
+			#opponent_positions[0].get_child_count() > 0 and 
+			#targetable_familiars.has(opponent_positions[0].get_child(0))):
+				#index = targetable_familiars.size() - 1
+			#else:
+				#index = index - 1
+				#if(index < 0):
+					#index = targetable_familiars.size() - 1
+			#current_target = targetable_familiars[index]
+		#elif(Input.is_action_just_pressed("right")):
+			#index = index + 1
+			#if(index >= targetable_familiars.size()):
+				#index = 0
+			#current_target = targetable_familiars[index]
+		#targeted_familiars.clear()
+		#targeted_familiars.append(current_target)
+		#var left_only : bool = true
+		#var left_familiar : Array[Familiar] = get_adjacent_familiars(current_target,left_only)
+		#targeted_familiars.append_array(left_familiar)
+		#update_sel_arrows()
+
+var two_adjacent_index : int = 0
+var max_two_adjacent_indexes : int = 3
+var viable_two_adacent_indexes : Array[int] = []
 func handle_two_adjacent_target_input():
-	var current_target : Familiar
 	if(targeted_familiars.size() == 0 &&
 	targetable_familiars.size() > 0):
-		current_target = targetable_familiars[0]
-		targeted_familiars.append(current_target)
-		var left_only = true
-		var left_familiar = get_adjacent_familiars(current_target,left_only)
-		targeted_familiars.append_array(left_familiar)
+		get_viable_two_adjacent_indexes()
+		while(two_adjacent_index < max_two_adjacent_indexes):
+			if(get_two_adjacent_index(two_adjacent_index).size() > 0 and 
+			viable_two_adacent_indexes.has(two_adjacent_index)):
+				break
+			two_adjacent_index = two_adjacent_index + 1
+		targeted_familiars.clear()
+		targeted_familiars.append_array(get_two_adjacent_index(two_adjacent_index))
 		update_sel_arrows()
 	if(Input.is_action_just_pressed("left") ||
-		Input.is_action_just_pressed("right")):
+	Input.is_action_just_pressed("right")):
 		play_sound(load("res://audio/effects/bell_first.ogg"))
-		current_target = targeted_familiars[0]
-		var index = targetable_familiars.find(current_target)
 		if(Input.is_action_just_pressed("left")):
-			index = index - 1
-			if(index < 0):
-				index = targetable_familiars.size() - 1
-			current_target = targetable_familiars[index]
+			while(true):
+				two_adjacent_index = two_adjacent_index - 1
+				if(two_adjacent_index < 0):
+					two_adjacent_index = max_two_adjacent_indexes - 1
+				if(get_two_adjacent_index(two_adjacent_index).size() > 0 and 
+				viable_two_adacent_indexes.has(two_adjacent_index)):
+					break
 		elif(Input.is_action_just_pressed("right")):
-			index = index + 1
-			if(index >= targetable_familiars.size()):
-				index = 0
-			current_target = targetable_familiars[index]
+			while(true):
+				two_adjacent_index = two_adjacent_index + 1
+				if(two_adjacent_index >= max_two_adjacent_indexes):
+					two_adjacent_index = 0
+				if(get_two_adjacent_index(two_adjacent_index).size() > 0 and 
+				viable_two_adacent_indexes.has(two_adjacent_index)):
+					break
 		targeted_familiars.clear()
-		targeted_familiars.append(current_target)
-		var left_only : bool = true
-		var left_familiar : Array[Familiar] = get_adjacent_familiars(current_target,left_only)
-		targeted_familiars.append_array(left_familiar)
+		targeted_familiars.append_array(get_two_adjacent_index(two_adjacent_index))
 		update_sel_arrows()
+
+
+func get_two_adjacent_index(idx : int) -> Array[Familiar]:
+	var idx_targets : Array[Familiar] = []
+	match idx:
+		0:
+			if(opponent_positions[0].get_child_count() > 0):
+				var pos_0_fam : Familiar = opponent_positions[0].get_child(0)
+				idx_targets.append(pos_0_fam)
+			if(opponent_positions[1].get_child_count() > 0):
+				var pos_1_fam : Familiar = opponent_positions[1].get_child(0)
+				idx_targets.append(pos_1_fam)
+		1:
+			if(opponent_positions[1].get_child_count() > 0):
+				var pos_1_fam : Familiar = opponent_positions[1].get_child(0)
+				idx_targets.append(pos_1_fam)
+			if(opponent_positions[2].get_child_count() > 0):
+				var pos_2_fam : Familiar = opponent_positions[2].get_child(0)
+				idx_targets.append(pos_2_fam)
+		2:
+			if(opponent_positions[2].get_child_count() > 0):
+				var pos_2_fam : Familiar = opponent_positions[2].get_child(0)
+				idx_targets.append(pos_2_fam)
+			if(opponent_positions[3].get_child_count() > 0):
+				var pos_3_fam : Familiar = opponent_positions[3].get_child(0)
+				idx_targets.append(pos_3_fam)
+	return idx_targets
+
+func get_viable_two_adjacent_indexes():
+	var total_index_sizes : int = 0
+	total_index_sizes = total_index_sizes + get_two_adjacent_index(0).size()
+	total_index_sizes = total_index_sizes + get_two_adjacent_index(1).size()
+	total_index_sizes = total_index_sizes + get_two_adjacent_index(2).size()
+	var num_fams : int = targetable_familiars.size()
+	if(num_fams == 4):
+		viable_two_adacent_indexes = [0,1,2]
+	elif(num_fams == 3):
+		if(total_index_sizes == 4):
+			viable_two_adacent_indexes = [0,2]
+		else: #it's 5
+			if(get_two_adjacent_index(0).size() == 2):
+				viable_two_adacent_indexes = [0,1]
+			else: # it's 1
+				viable_two_adacent_indexes = [1,2]
+	elif(num_fams == 2):
+		if(total_index_sizes == 2):
+			viable_two_adacent_indexes = [0,2]
+		elif(total_index_sizes == 4):
+			viable_two_adacent_indexes = [1]
+		else: #it's 3
+			if(get_two_adjacent_index(0).size() == 1):
+				viable_two_adacent_indexes = [0,2]
+			elif(get_two_adjacent_index(0).size() == 2):
+				viable_two_adacent_indexes = [0]
+			else: #it's 0
+				viable_two_adacent_indexes = [2]
+	else: # it's 1
+		if(get_two_adjacent_index(0).size() == 1):
+			viable_two_adacent_indexes = [0]
+		else: 
+			viable_two_adacent_indexes = [2]
 
 func handle_all_target_input():
 	if(targeted_familiars.size() == 0 &&
