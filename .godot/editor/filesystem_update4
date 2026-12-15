@@ -115,3 +115,5 @@ res://locations/zones/gloomy_woods/zone_gloomy_woods_entrance.tscn
 res://sprites/spritesheets/monsters/shade_monster_3.tres
 res://locations/zones/gloomy_woods/zone_gloomy_woods_pool.tscn
 res://sprites/spritesheets/props/structure/sluice.tres
+res://familiars/base/L3_thuros.tscn
+res://sprites/spritesheets/familiars/L3_thuros.tres

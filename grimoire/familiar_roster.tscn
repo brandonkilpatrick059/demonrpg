@@ -29,6 +29,7 @@
 [ext_resource type="PackedScene" uid="uid://dl1ocarny4af2" path="res://familiars/base/L3_dylith.tscn" id="20_770xa"]
 [ext_resource type="PackedScene" uid="uid://b027l1myrvvxx" path="res://familiars/base/L2_stalker.tscn" id="20_bejb6"]
 [ext_resource type="PackedScene" uid="uid://d3i3ig2xho7fb" path="res://familiars/base/unknown.tscn" id="20_hsxns"]
+[ext_resource type="PackedScene" uid="uid://ciesw2yn6431o" path="res://familiars/base/L3_thuros.tscn" id="20_qj7rr"]
 [ext_resource type="PackedScene" uid="uid://c1w3tehw0pn1o" path="res://familiars/base/L3_gorgon.tscn" id="21_8fxpt"]
 [ext_resource type="Script" uid="uid://dp20msu5qynda" path="res://scripts/utility/save_load_manager.gd" id="21_aoko8"]
 [ext_resource type="PackedScene" uid="uid://c8d0cjx0820qa" path="res://familiars/base/L2_hound.tscn" id="22_o4gkv"]
@@ -77,6 +78,8 @@ position = Vector2(1894.4216, -1698.529)
 [node name="L3barbas" parent="roster" unique_id=1799086911 instance=ExtResource("18_lslcm")]
 
 [node name="L3agares" parent="roster" unique_id=697922636 instance=ExtResource("19_v5uwe")]
+
+[node name="L3thuros" parent="roster" unique_id=2090742862 instance=ExtResource("20_qj7rr")]
 
 [node name="L3dylith" parent="roster" unique_id=989206075 instance=ExtResource("20_770xa")]
 

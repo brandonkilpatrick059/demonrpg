@@ -64,13 +64,15 @@ script = ExtResource("10_85poi")
 language_map = Array[String](["english"])
 text = Array[String](["Path of the Ox"])
 
-[node name="orobas" type="Node" parent="evolutions" unique_id=1968852758 node_paths=PackedStringArray("path_text")]
+[node name="thuros" type="Node" parent="evolutions" unique_id=1968852758 node_paths=PackedStringArray("path_text")]
 script = ExtResource("9_8hmwl")
 path_text = NodePath("path_text")
-new_base_path = "res://familiars/base/L3_volac.tscn"
-plus_magic = 10
+new_base_path = "res://familiars/base/L2_garn.tscn"
+plus_attack = 5
+plus_defense = 5
+plus_num_acts = 1
 
-[node name="path_text" type="Node" parent="evolutions/orobas" unique_id=643797546]
+[node name="path_text" type="Node" parent="evolutions/thuros" unique_id=643797546]
 script = ExtResource("10_85poi")
 language_map = Array[String](["english"])
-text = Array[String](["Path of Light"])
+text = Array[String](["Path of the Lion"])

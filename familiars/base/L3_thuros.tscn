@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://ciesw2yn6431o"]
+
+[ext_resource type="Script" uid="uid://ds3mb25b651ui" path="res://scripts/familiars/familiar.gd" id="1_3kuax"]
+[ext_resource type="SpriteFrames" uid="uid://dkdx30kdpweia" path="res://sprites/spritesheets/familiars/L3_thuros.tres" id="2_3kuax"]
+[ext_resource type="PackedScene" uid="uid://dp3w8es7pgt6h" path="res://battle/actions/action_attack.tscn" id="3_kt1qv"]
+[ext_resource type="PackedScene" uid="uid://bqqcssxtldqrg" path="res://battle/actions/action_stab.tscn" id="4_xr846"]
+[ext_resource type="PackedScene" uid="uid://bhfmqt6lxewql" path="res://battle/actions/action_block.tscn" id="5_iafbn"]
+[ext_resource type="PackedScene" uid="uid://dt1dg4mahooev" path="res://battle/actions/action_push_left.tscn" id="6_8kmsj"]
+[ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="7_05k0x"]
+[ext_resource type="PackedScene" uid="uid://c00bxwkmmfi4m" path="res://familiars/familiar_types/type_beast.tscn" id="8_0nv16"]
+
+[node name="L3thuros" type="Node2D" unique_id=1722867992 node_paths=PackedStringArray("type")]
+script = ExtResource("1_3kuax")
+packedscene_path = "res://familiars/base/L3_thuros.tscn"
+familiar_name = "Thuros"
+max_hp = 15
+current_hp = 15
+attack = 5
+defense = 5
+speed = 5
+magic = 5
+num_actions = 2
+type = NodePath("TypeBeast")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
+level = 3
+capture_hp_percent = 0.2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2092140043]
+sprite_frames = ExtResource("2_3kuax")
+animation = &"attack"
+frame_progress = 0.99738777
+
+[node name="actions" type="Node" parent="." unique_id=42319330]
+
+[node name="ActionAttack" parent="actions" unique_id=1402574932 instance=ExtResource("3_kt1qv")]
+opponent_choice_weight = 0.4
+
+[node name="ActionStab" parent="actions" unique_id=586744762 instance=ExtResource("4_xr846")]
+opponent_choice_weight = 0.6
+
+[node name="ActionBlock" parent="actions" unique_id=1578553038 instance=ExtResource("5_iafbn")]
+opponent_choice_weight = 0.5
+
+[node name="ActionPushLeft" parent="actions" unique_id=1137409868 instance=ExtResource("6_8kmsj")]
+
+[node name="ActionPushRight" parent="actions" unique_id=1769868228 instance=ExtResource("6_8kmsj")]
+direction = "RIGHT"
+
+[node name="ActionFeed" parent="actions" unique_id=1028991397 instance=ExtResource("7_05k0x")]
+
+[node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("8_0nv16")]

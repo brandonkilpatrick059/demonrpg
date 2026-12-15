@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cq5toj50xvhqa"
-path="res://.godot/imported/L3_orobas_spritesheet.png-9c4f0d922a203573a557f70fbc4dfd84.ctex"
+uid="uid://b0yg60i7fcjyi"
+path="res://.godot/imported/L3_thuros_spritesheet.png-2d27ce08a22f2fec3943f2ed3733d5a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/spritesheets/familiars/L3_orobas_spritesheet.png"
-dest_files=["res://.godot/imported/L3_orobas_spritesheet.png-9c4f0d922a203573a557f70fbc4dfd84.ctex"]
+source_file="res://sprites/spritesheets/familiars/L3_thuros_spritesheet.png"
+dest_files=["res://.godot/imported/L3_thuros_spritesheet.png-2d27ce08a22f2fec3943f2ed3733d5a2.ctex"]
 
 [params]
 

@@ -94,11 +94,15 @@ material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-96, -192)
 up_arrow = true
 up_left_arrow = true
-path_names = Array[String](["TEST", "Ox"])
+path_names = Array[String](["Lion", "Ox"])
 
 [node name="Dylith" parent="." unique_id=1343478573 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-192, -288)
+
+[node name="Thuros" parent="." unique_id=598584875 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(-96, -288)
 
 [node name="Gorgon" parent="." unique_id=1508843149 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")
