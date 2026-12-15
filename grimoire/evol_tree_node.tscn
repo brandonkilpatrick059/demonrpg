@@ -34,12 +34,14 @@ disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_up" unique_id=31817555]
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, -48)
 texture = ExtResource("3_va2kx")
 
 [node name="box" type="Sprite2D" parent="arrow_up" unique_id=1943315503]
 visible = false
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, -48)
 texture = ExtResource("5_xepk2")
@@ -68,6 +70,7 @@ disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_down" unique_id=63341598]
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, 48)
 scale = Vector2(1, -1)
@@ -75,6 +78,7 @@ texture = ExtResource("3_va2kx")
 
 [node name="box" type="Sprite2D" parent="arrow_down" unique_id=2056689019]
 visible = false
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(0, 47)
 texture = ExtResource("5_xepk2")
@@ -103,6 +107,7 @@ disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_up_left" unique_id=138808234]
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, -48)
 rotation = -3.1415925
@@ -110,6 +115,7 @@ texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_up_left" unique_id=766820400]
 visible = false
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, -48)
 texture = ExtResource("5_xepk2")
@@ -139,6 +145,7 @@ disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_up_right" unique_id=392818526]
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, -48)
 scale = Vector2(1, -1)
@@ -146,6 +153,7 @@ texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_up_right" unique_id=1491580228]
 visible = false
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, -48)
 texture = ExtResource("5_xepk2")
@@ -174,6 +182,7 @@ disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_down_left" unique_id=1745196196]
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, 48)
 rotation = 3.1415927
@@ -182,6 +191,7 @@ texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_down_left" unique_id=1545528647]
 visible = false
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(-48, 47)
 texture = ExtResource("5_xepk2")
@@ -210,12 +220,14 @@ disable_mode = 2
 script = ExtResource("3_3iwel")
 
 [node name="arrow" type="Sprite2D" parent="arrow_down_right" unique_id=1587462978]
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, 48)
 texture = ExtResource("4_bdgxn")
 
 [node name="box" type="Sprite2D" parent="arrow_down_right" unique_id=718566130]
 visible = false
+z_index = 1
 material = SubResource("CanvasItemMaterial_xiyb4")
 position = Vector2(48, 47)
 texture = ExtResource("5_xepk2")

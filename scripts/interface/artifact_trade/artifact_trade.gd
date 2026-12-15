@@ -36,7 +36,8 @@ func handle_input():
 		$AudioStreamPlayer.stream = load("res://audio/effects/click.ogg")
 		$AudioStreamPlayer.play()
 	if(Input.is_action_just_pressed("action_1")):
-		if(get_compliant_familiars().size() > 0):
+		if(get_compliant_familiars().size() > 0 and 
+		not player_has_max_equip_items()):
 			open_familiar_choice()
 		else:
 			$AudioStreamPlayer.stream = load("res://audio/effects/bell_first_low.ogg")
@@ -47,6 +48,8 @@ func handle_input():
 		player_ref.unfreeze_input()
 		player_ref.play_sound(load("res://audio/effects/brush_snare.ogg"))
 		queue_free()
+
+
 
 func open_familiar_choice():
 	var compliant_familiars : Array[Familiar] = get_compliant_familiars()
@@ -111,6 +114,10 @@ func get_compliant_familiars() -> Array[Familiar]:
 		if(current_cost.familiar_meets_cost(familiar) and not familiar.is_incorporeal()):
 			compliant_familiars.append(familiar)
 	return compliant_familiars
+
+func player_has_max_equip_items() -> bool:
+	var player_ref : Player = get_tree().get_first_node_in_group("player")
+	return player_ref.get_stored_equip_items().size() >= player_ref.get_max_stored_equip_items()
 
 func get_cost_compliance():
 	var player_ref : Player = get_tree().get_first_node_in_group("player")

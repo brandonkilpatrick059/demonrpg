@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bgtxyvlvwauyv" path="res://battle/actions/action_bite.tscn" id="3_d3fhb"]
 [ext_resource type="PackedScene" uid="uid://crvk28vjomaix" path="res://battle/actions/action_slice.tscn" id="4_am2ki"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="4_wrxjo"]
-[ext_resource type="PackedScene" uid="uid://drghu2x4xl7u7" path="res://familiars/familiar_types/type_brutebeast.tscn" id="6_n612t"]
+[ext_resource type="PackedScene" uid="uid://drghu2x4xl7u7" path="res://familiars/familiar_types/type_rabidbeast.tscn" id="6_n612t"]
 
 [node name="L2hound" type="Node2D" unique_id=2025998125 node_paths=PackedStringArray("type")]
 script = ExtResource("1_n612t")
@@ -18,7 +18,7 @@ defense = 5
 speed = 5
 magic = 5
 num_actions = 2
-type = NodePath("TypeBruteBeast")
+type = NodePath("TypeRabidBeast")
 evol_tree_path = "res://grimoire/evol_trees/worm_evol_tree.tscn"
 level = 2
 
@@ -36,4 +36,4 @@ frame_progress = 0.45788845
 
 [node name="evolutions" type="Node" parent="." unique_id=1023614109]
 
-[node name="TypeBruteBeast" parent="." unique_id=696639826 instance=ExtResource("6_n612t")]
+[node name="TypeRabidBeast" parent="." unique_id=696639826 instance=ExtResource("6_n612t")]

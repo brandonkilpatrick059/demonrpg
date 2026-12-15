@@ -108,3 +108,5 @@ res://sprites/spritesheets/familiars/L3_dylith.tres
 res://familiars/base/L2_garn.tscn
 res://sprites/spritesheets/familiars/L3_gorgon.tres
 res://familiars/base/L2_gorith.tscn
+res://familiars/base/L2_hound.tscn
+res://familiars/familiar_types/type_rabidbeast.tscn

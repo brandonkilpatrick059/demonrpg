@@ -50,7 +50,7 @@ opponent_choice_weight = 0.6
 script = ExtResource("8_vlcq6")
 path_text = NodePath("path_text")
 new_base_path = "res://familiars/base/L3_gorgon.tscn"
-plus_defense = 10
+plus_magic = 10
 
 [node name="path_text" type="Node" parent="evolutions/gorgon" unique_id=1581516418]
 script = ExtResource("9_f1i0r")

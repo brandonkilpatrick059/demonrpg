@@ -25,8 +25,8 @@ level = 3
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=811738300]
 sprite_frames = ExtResource("2_j7sbl")
-animation = &"die"
-frame_progress = 0.44767666
+animation = &"attack"
+frame_progress = 0.5752375
 
 [node name="actions" type="Node" parent="." unique_id=1874106064]
 
