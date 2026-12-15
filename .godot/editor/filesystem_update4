@@ -110,3 +110,8 @@ res://sprites/spritesheets/familiars/L3_gorgon.tres
 res://familiars/base/L2_gorith.tscn
 res://familiars/base/L2_hound.tscn
 res://familiars/familiar_types/type_rabidbeast.tscn
+res://locations/zones/country_road/zone_country_road.tscn
+res://locations/zones/gloomy_woods/zone_gloomy_woods_entrance.tscn
+res://sprites/spritesheets/monsters/shade_monster_3.tres
+res://locations/zones/gloomy_woods/zone_gloomy_woods_pool.tscn
+res://sprites/spritesheets/props/structure/sluice.tres
