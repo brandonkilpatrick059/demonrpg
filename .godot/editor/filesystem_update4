@@ -119,3 +119,6 @@ res://familiars/base/L3_thuros.tscn
 res://sprites/spritesheets/familiars/L3_thuros.tres
 res://menu/main_menu.tscn
 res://scripts/battle_system/actions/special/action_feed.gd
+res://familiars/base/L3_minotar.tscn
+res://sprites/spritesheets/familiars/L3_minotar.tres
+res://familiars/familiar_types/type_warbeast.tscn

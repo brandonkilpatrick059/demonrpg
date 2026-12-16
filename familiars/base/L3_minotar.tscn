@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dphokbamjc8h2"]
+
+[ext_resource type="Script" uid="uid://ds3mb25b651ui" path="res://scripts/familiars/familiar.gd" id="1_p4qtm"]
+[ext_resource type="SpriteFrames" uid="uid://bhvooswvw821u" path="res://sprites/spritesheets/familiars/L3_minotar.tres" id="2_p4qtm"]
+[ext_resource type="PackedScene" uid="uid://dp3w8es7pgt6h" path="res://battle/actions/action_attack.tscn" id="3_ay013"]
+[ext_resource type="PackedScene" uid="uid://bqqcssxtldqrg" path="res://battle/actions/action_stab.tscn" id="4_ko4xp"]
+[ext_resource type="PackedScene" uid="uid://bhfmqt6lxewql" path="res://battle/actions/action_block.tscn" id="4_ogmp8"]
+[ext_resource type="PackedScene" uid="uid://bfnuubvl43rki" path="res://battle/actions/action_reflect.tscn" id="5_tp5g7"]
+[ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="6_oa3sl"]
+[ext_resource type="PackedScene" uid="uid://clbdlb00kckfi" path="res://familiars/familiar_types/type_warbeast.tscn" id="8_ko4xp"]
+
+[node name="L3minotar" type="Node2D" unique_id=350619396 node_paths=PackedStringArray("type")]
+script = ExtResource("1_p4qtm")
+packedscene_path = "res://familiars/base/L3_minotar.tscn"
+familiar_name = "Minotar"
+max_hp = 15
+current_hp = 15
+attack = 5
+defense = 5
+speed = 5
+magic = 5
+type = NodePath("TypeWarBeast")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
+level = 2
+capture_hp_percent = 0.2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2095233212]
+sprite_frames = ExtResource("2_p4qtm")
+animation = &"attack"
+frame_progress = 0.4755641
+
+[node name="actions" type="Node" parent="." unique_id=1673258989]
+
+[node name="ActionAttack" parent="actions" unique_id=1995895392 instance=ExtResource("3_ay013")]
+opponent_choice_weight = 0.4
+
+[node name="ActionStab" parent="actions" unique_id=2063273750 instance=ExtResource("4_ko4xp")]
+
+[node name="ActionBlock" parent="actions" unique_id=78442017 instance=ExtResource("4_ogmp8")]
+opponent_choice_weight = 0.5
+
+[node name="ActionReflect" parent="actions" unique_id=1102425551 instance=ExtResource("5_tp5g7")]
+opponent_choice_weight = 0.6
+
+[node name="ActionFeed" parent="actions" unique_id=9123841 instance=ExtResource("6_oa3sl")]
+
+[node name="evolutions" type="Node" parent="." unique_id=302644815]
+
+[node name="TypeWarBeast" parent="." unique_id=696639826 instance=ExtResource("8_ko4xp")]
