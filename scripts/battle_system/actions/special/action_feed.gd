@@ -157,6 +157,7 @@ func visual_effects_2(actor : Familiar, target : Familiar, amount : int):
 	hp_particle.global_position = actor.global_position
 	hp_particle.set_particle(str(amount),Color(0.542, 0.691, 1.0, 1.0))
 	battle_sys_ref.play_sound(load("res://audio/effects/dark_bell.ogg"))
+	Input.start_joy_vibration(0,0.0,0.5,0.5)
 
 func exit_action(full_action_executed : bool = false):
 	if full_action_executed:

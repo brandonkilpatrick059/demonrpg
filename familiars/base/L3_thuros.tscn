@@ -27,8 +27,8 @@ capture_hp_percent = 0.2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2092140043]
 sprite_frames = ExtResource("2_3kuax")
-animation = &"attack"
-frame_progress = 0.99738777
+animation = &"die"
+frame_progress = 0.51539063
 
 [node name="actions" type="Node" parent="." unique_id=42319330]
 

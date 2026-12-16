@@ -109,6 +109,8 @@ func establish_origin():
 
 func set_shake_degree(degree : int ):
 	shake_degree = degree
+	var controller_shake_degree = float(degree/6.0)
+	Input.start_joy_vibration(0,0.0,controller_shake_degree,0.5)
 
 func set_familiars(set_player_familiars : Array[Familiar],
 set_opponent_familiars : Array[Familiar]):
