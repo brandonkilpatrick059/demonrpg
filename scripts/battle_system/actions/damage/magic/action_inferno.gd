@@ -32,7 +32,7 @@ func _ready() -> void:
 	action_name = "INFERNO"
 	target_type = TargetType.ALL_OPPONENTS
 	damage_type = DamageType.MAGIC
-	energy_cost = 4
+	energy_cost = 3
 
 func clean_up():
 	announced_attack = false

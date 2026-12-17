@@ -252,6 +252,7 @@ func handle_animation():
 			animation_name = "climbing"
 		if(body.animation != animation_name):
 			body.play(animation_name)
+			body.frame = 0
 		if(body.frame == 1 || body.frame == 3):
 			if(can_play_step_sound):
 				$footfall_player.stream = load("res://audio/effects/step.ogg")

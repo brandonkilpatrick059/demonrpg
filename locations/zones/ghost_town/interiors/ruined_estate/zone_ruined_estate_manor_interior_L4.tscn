@@ -528,22 +528,22 @@ text = Array[String](["(It looks like pages from an old journal)"])
 [node name="text4" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=192088519]
 script = ExtResource("12_qhva2")
 language_map = Array[String](["english"])
-text = Array[String](["\"There's rumors that my father will 'negotiate' with those filthy miners.\""])
+text = Array[String](["\"I miss Daisy more every day.\""])
 
 [node name="text6" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=896904058]
 script = ExtResource("12_qhva2")
 language_map = Array[String](["english"])
-text = Array[String](["\"He seemed like he was actually considering it!\""])
+text = Array[String](["\"I didn't sleep last night.\""])
 
 [node name="text3" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=1181568307]
 script = ExtResource("12_qhva2")
 language_map = Array[String](["english"])
-text = Array[String](["\"I told him I would never forgive him if he 'negotiated' with Daisy's murderers!!\""])
+text = Array[String](["\"All I see are her lifeless eyes staring back at me... \""])
 
 [node name="text5" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=134743815]
 script = ExtResource("12_qhva2")
 language_map = Array[String](["english"])
-text = Array[String](["\"He assured me tomorrow the guards will kick those cretins out of their shacks-\""])
+text = Array[String](["\"Daddy told me tomorrow the guards will kick the men responsible out of their shacks-\""])
 
 [node name="text7" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=417964392]
 script = ExtResource("12_qhva2")

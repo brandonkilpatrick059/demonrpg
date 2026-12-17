@@ -11,7 +11,7 @@
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="7_ak4ce"]
 [ext_resource type="PackedScene" uid="uid://dnrbnnbfbm67h" path="res://familiars/base/L3_sallos.tscn" id="8_ri5ms"]
 [ext_resource type="PackedScene" uid="uid://brmaibe3bseul" path="res://familiars/base/L3_stolas.tscn" id="9_6c713"]
-[ext_resource type="PackedScene" uid="uid://df5ncrl40taga" path="res://locations/zones/ghost_town/interiors/ghost_town_interiors_L1.tscn" id="12_ri5ms"]
+[ext_resource type="PackedScene" uid="uid://tfbodugna6pe" path="res://locations/zones/coal_mines/coal_mines_L4.tscn" id="12_ri5ms"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vlo4x"]
 light_mode = 1
@@ -75,14 +75,14 @@ shader_parameter/pixel_strength = -4.0
 [node name="zone_manager" type="Node2D" unique_id=576886889 node_paths=PackedStringArray("current_zone")]
 y_sort_enabled = true
 script = ExtResource("1_5ulbo")
-current_zone = NodePath("ZoneGhostTownInteriorsL1")
+current_zone = NodePath("ZoneCoalMineL4")
 
 [node name="gamestate" parent="." unique_id=1216957 instance=ExtResource("5_5ulbo")]
 states_map_keys = Array[String](["HAS_LAMP", "HOUSE_ENTERED", "HAS_MANDRAKE", "MANOR_ATTIC"])
 states_map_values = Array[String](["TRUE", "TRUE", "TRUE", "GATHERED"])
 
 [node name="Player" parent="." unique_id=286954556 node_paths=PackedStringArray("familiar_team") instance=ExtResource("3_r2q7f")]
-position = Vector2(960, -1440)
+position = Vector2(528, 24)
 familiar_team = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L3stolas"), NodePath("L3sallos")]
 pentacle_charms = 3
 
@@ -191,4 +191,4 @@ offset_bottom = 1170.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ZoneGhostTownInteriorsL1" parent="." unique_id=797840269 instance=ExtResource("12_ri5ms")]
+[node name="ZoneCoalMineL4" parent="." unique_id=797840269 instance=ExtResource("12_ri5ms")]

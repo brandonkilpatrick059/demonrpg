@@ -22,11 +22,12 @@ speed = 5
 magic = 5
 num_actions = 2
 type = NodePath("TypeRevenant")
-evol_tree_path = "res://familiars/base/L3_sallos.tscn"
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
 level = 3
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1739907145]
 sprite_frames = ExtResource("2_v0kxd")
+frame_progress = 0.46013102
 
 [node name="actions" type="Node" parent="." unique_id=1554232008]
 

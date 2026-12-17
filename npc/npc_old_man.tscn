@@ -172,13 +172,13 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text3" type="Node" parent="dialog/queue_2" unique_id=347968105]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["She went across the [color=blue]Rail Bridge[/color]-"])
+text = Array[String](["She went across the old [color=blue]Rail Bridge[/color]-"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text4" type="Node" parent="dialog/queue_2" unique_id=1626349701]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["...And destroyed it behind her."])
+text = Array[String](["And the flooding's destroyed it since then."])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text5" type="Node" parent="dialog/queue_2" unique_id=908477995]

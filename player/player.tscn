@@ -100,6 +100,7 @@ polygon = PackedVector2Array(-256, -256, 256, -256, 256, 256, -256, 256)
 script = ExtResource("5_qjkh3")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1908641525]
+bus = &"effects"
 
 [node name="input_timer" type="Timer" parent="." unique_id=215837338]
 one_shot = true
