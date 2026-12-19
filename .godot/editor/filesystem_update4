@@ -103,3 +103,8 @@ res://utility/ladder_area.tscn
 res://locations/zones/coal_mines/coal_mines_entrance.tscn
 res://scripts/utility/run_scripts/instantiate_and_add.gd
 res://scripts/battle_system/battle_system_manager.gd
+res://sprites/spritesheets/effects/footprints.tres
+res://npc/footprints.tscn
+res://scripts/character/npc/footprint_printer.gd
+res://monsters/wander_point.tscn
+res://scripts/character/monster/wander_point.gd

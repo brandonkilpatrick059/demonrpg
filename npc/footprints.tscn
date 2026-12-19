@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cvhsqodnq66tn"]
+
+[ext_resource type="SpriteFrames" uid="uid://c80bib6vlu0q2" path="res://sprites/spritesheets/effects/footprints.tres" id="1_7s0r1"]
+
+[node name="Footprints" type="AnimatedSprite2D" unique_id=2105594145]
+sprite_frames = ExtResource("1_7s0r1")
+animation = &"up"
+offset = Vector2(12, -12)

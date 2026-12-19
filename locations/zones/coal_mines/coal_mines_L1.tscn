@@ -21,6 +21,8 @@
 [ext_resource type="Script" uid="uid://cu6nuc4jrx60v" path="res://scripts/utility/run_scripts/instantiate_and_add.gd" id="19_hxufp"]
 [ext_resource type="PackedScene" uid="uid://dhpxsl28ad8q7" path="res://npc/wandering_old_man.tscn" id="20_i2psp"]
 [ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="21_e4isi"]
+[ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="22_e4isi"]
+[ext_resource type="AudioStream" uid="uid://cn8hsjvve8o2y" path="res://audio/effects/old_man_laugh.ogg" id="23_3tofn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -301,8 +303,8 @@ position = Vector2(1464, -288)
 right = true
 
 [node name="WanderPoint9" parent="wander_points" unique_id=2019345433 instance=ExtResource("16_y5mmw")]
-position = Vector2(1560, -288)
-down = true
+position = Vector2(1536, -288)
+queue_free_wanderer = true
 
 [node name="WanderPoint4" parent="wander_points" unique_id=1768143353 instance=ExtResource("16_y5mmw")]
 position = Vector2(984, 48)
@@ -312,7 +314,7 @@ up = true
 position = Vector2(600, 168)
 collision_layer = 9
 script = ExtResource("17_e1do8")
-scripts = [NodePath("add_old_man"), NodePath("q_free_trigger")]
+scripts = [NodePath("add_old_man"), NodePath("q_free_trigger"), NodePath("play_laugh")]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="old_man" unique_id=1229916315]
 z_index = 1
@@ -334,6 +336,10 @@ parent_node = NodePath("../../old_man_anchor")
 [node name="q_free_trigger" type="Node" parent="old_man" unique_id=1773507068 node_paths=PackedStringArray("nodes")]
 script = ExtResource("21_e4isi")
 nodes = [NodePath("..")]
+
+[node name="play_laugh" type="Node" parent="old_man" unique_id=2002091885]
+script = ExtResource("22_e4isi")
+sound_stream = ExtResource("23_3tofn")
 
 [node name="old_man_anchor" type="Node2D" parent="." unique_id=1232168243]
 y_sort_enabled = true

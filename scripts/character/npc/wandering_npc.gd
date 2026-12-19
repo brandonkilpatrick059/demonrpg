@@ -7,7 +7,7 @@ class_name WanderingNPC extends Area2D
 var moving : bool = false
 
 var grid_velocity : Vector2 = Vector2(0,0)
-var move_speed : float = 1
+var move_speed : float = 1.5
 
 var climbing = false
 
@@ -57,6 +57,9 @@ func start_climbing():
 
 func stop_climbing():
 	climbing = false
+
+func get_facing_direction() -> String:
+	return facing_direction
 
 func change_direction():
 	var dir = facing_direction

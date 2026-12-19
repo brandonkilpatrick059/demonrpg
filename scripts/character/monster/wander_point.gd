@@ -5,6 +5,7 @@ extends Area2D
 @export var down : bool = false
 @export var left : bool = false
 @export var right : bool = false
+@export var queue_free_wanderer : bool = false
 
 var available_directions : Array[String] = []
 
@@ -28,4 +29,7 @@ func _ready() -> void:
 
 func _on_area_entered(area: Area2D) -> void:
 	if(area.get_parent().is_in_group("wandering_monster")):
-		area.get_parent().set_change_direction(available_directions)
+		if(queue_free_wanderer):
+			area.get_parent().queue_free()
+		else:
+			area.get_parent().set_change_direction(available_directions)
