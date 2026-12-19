@@ -16,13 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://d6wu1yoxlerq" path="res://battle/encounters/coal_mine/three_shax.tscn" id="14_v13gg"]
 [ext_resource type="PackedScene" uid="uid://dnrfikusfx65d" path="res://battle/encounters/coal_mine/three_shax_stalker.tscn" id="15_nesq5"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="16_y5mmw"]
-[ext_resource type="Script" uid="uid://vwa6870wpx2h" path="res://scripts/utility/interactable_script_area.gd" id="17_e1do8"]
-[ext_resource type="SpriteFrames" uid="uid://danuu0trtklgp" path="res://sprites/spritesheets/npc/old_man_wander.tres" id="18_r6lym"]
-[ext_resource type="Script" uid="uid://cu6nuc4jrx60v" path="res://scripts/utility/run_scripts/instantiate_and_add.gd" id="19_hxufp"]
-[ext_resource type="PackedScene" uid="uid://dhpxsl28ad8q7" path="res://npc/wandering_old_man.tscn" id="20_i2psp"]
-[ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="21_e4isi"]
-[ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="22_e4isi"]
-[ext_resource type="AudioStream" uid="uid://cn8hsjvve8o2y" path="res://audio/effects/old_man_laugh.ogg" id="23_3tofn"]
+[ext_resource type="PackedScene" uid="uid://c11kduskhcqdt" path="res://npc/old_man.tscn" id="17_0mlta"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -44,9 +38,6 @@ size = Vector2(9, 143)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_16lmf"]
 size = Vector2(48, 24)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_nuh74"]
-size = Vector2(24, 24)
 
 [node name="ZoneCoalMineL1" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_yidpf")
@@ -277,30 +268,42 @@ sprite_frames = ExtResource("13_nesq5")
 [node name="WanderPoint" parent="wander_points" unique_id=1195967833 instance=ExtResource("16_y5mmw")]
 position = Vector2(936, -24)
 down = true
+queue_free_wanderer = false
 
 [node name="WanderPoint2" parent="wander_points" unique_id=450012374 instance=ExtResource("16_y5mmw")]
 position = Vector2(936, 48)
 right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint3" parent="wander_points" unique_id=1642719225 instance=ExtResource("16_y5mmw")]
 position = Vector2(984, -48)
 right = true
+queue_free_wanderer = false
+
+[node name="WanderPoint10" parent="wander_points" unique_id=497166673 instance=ExtResource("16_y5mmw")]
+position = Vector2(576, -24)
+right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint5" parent="wander_points" unique_id=1639861529 instance=ExtResource("16_y5mmw")]
 position = Vector2(1224, -48)
 up = true
+queue_free_wanderer = false
 
 [node name="WanderPoint6" parent="wander_points" unique_id=1384324541 instance=ExtResource("16_y5mmw")]
 position = Vector2(1224, -216)
 right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint7" parent="wander_points" unique_id=87249138 instance=ExtResource("16_y5mmw")]
 position = Vector2(1464, -216)
 up = true
+queue_free_wanderer = false
 
 [node name="WanderPoint8" parent="wander_points" unique_id=1981326442 instance=ExtResource("16_y5mmw")]
 position = Vector2(1464, -288)
 right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint9" parent="wander_points" unique_id=2019345433 instance=ExtResource("16_y5mmw")]
 position = Vector2(1536, -288)
@@ -309,38 +312,11 @@ queue_free_wanderer = true
 [node name="WanderPoint4" parent="wander_points" unique_id=1768143353 instance=ExtResource("16_y5mmw")]
 position = Vector2(984, 48)
 up = true
+queue_free_wanderer = false
 
-[node name="old_man" type="StaticBody2D" parent="." unique_id=21738708 node_paths=PackedStringArray("scripts") groups=["interactable"]]
-position = Vector2(600, 168)
-collision_layer = 9
-script = ExtResource("17_e1do8")
-scripts = [NodePath("add_old_man"), NodePath("q_free_trigger"), NodePath("play_laugh")]
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="old_man" unique_id=1229916315]
-z_index = 1
-position = Vector2(0, -168)
-sprite_frames = ExtResource("18_r6lym")
-animation = &"stand_down"
-offset = Vector2(12, -16)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="old_man" unique_id=1452221347]
-position = Vector2(12, -180)
-shape = SubResource("RectangleShape2D_nuh74")
-debug_color = Color(0.65045315, 0.51866364, 0.095897846, 0.41960785)
-
-[node name="add_old_man" type="Node2D" parent="old_man" unique_id=1384436767 node_paths=PackedStringArray("parent_node")]
-script = ExtResource("19_hxufp")
-scene = ExtResource("20_i2psp")
-parent_node = NodePath("../../old_man_anchor")
-
-[node name="q_free_trigger" type="Node" parent="old_man" unique_id=1773507068 node_paths=PackedStringArray("nodes")]
-script = ExtResource("21_e4isi")
-nodes = [NodePath("..")]
-
-[node name="play_laugh" type="Node" parent="old_man" unique_id=2002091885]
-script = ExtResource("22_e4isi")
-sound_stream = ExtResource("23_3tofn")
-
-[node name="old_man_anchor" type="Node2D" parent="." unique_id=1232168243]
+[node name="old_man_anchor" type="Node2D" parent="." unique_id=1232168243 groups=["old_man_hook"]]
 y_sort_enabled = true
-position = Vector2(600, 0)
+position = Vector2(576, 0)
+
+[node name="old_man" parent="." unique_id=720695848 instance=ExtResource("17_0mlta")]
+position = Vector2(576, 168)

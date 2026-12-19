@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://f4b2td7mfd5g" path="res://battle/encounters/coal_mine/garn_gorith.tscn" id="11_6p8of"]
 [ext_resource type="PackedScene" uid="uid://cfvn72p1i8yt3" path="res://battle/encounters/coal_mine/reaver_sallos.tscn" id="12_k8jbc"]
 [ext_resource type="PackedScene" uid="uid://dnrfikusfx65d" path="res://battle/encounters/coal_mine/three_shax_stalker.tscn" id="13_wjisx"]
+[ext_resource type="PackedScene" uid="uid://c11kduskhcqdt" path="res://npc/old_man.tscn" id="14_hftg1"]
+[ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="15_6p8of"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -250,3 +252,61 @@ z_index = 2
 position = Vector2(864, -288)
 encounter = ExtResource("13_wjisx")
 sprite_frames = ExtResource("10_hftg1")
+
+[node name="wander_points" type="Node2D" parent="." unique_id=165693888]
+
+[node name="WanderPoint" parent="wander_points" unique_id=1195967833 instance=ExtResource("15_6p8of")]
+position = Vector2(1032, 0)
+up = true
+queue_free_wanderer = false
+
+[node name="WanderPoint2" parent="wander_points" unique_id=645064398 instance=ExtResource("15_6p8of")]
+position = Vector2(1032, -168)
+left = true
+queue_free_wanderer = false
+
+[node name="WanderPoint10" parent="wander_points" unique_id=1194181478 instance=ExtResource("15_6p8of")]
+position = Vector2(576, 0)
+right = true
+queue_free_wanderer = false
+
+[node name="WanderPoint3" parent="wander_points" unique_id=705974419 instance=ExtResource("15_6p8of")]
+position = Vector2(912, -168)
+up = true
+queue_free_wanderer = false
+
+[node name="WanderPoint5" parent="wander_points" unique_id=96765714 instance=ExtResource("15_6p8of")]
+position = Vector2(912, -384)
+left = true
+queue_free_wanderer = false
+
+[node name="WanderPoint6" parent="wander_points" unique_id=273588424 instance=ExtResource("15_6p8of")]
+position = Vector2(864, -384)
+up = true
+queue_free_wanderer = false
+
+[node name="WanderPoint7" parent="wander_points" unique_id=1900688713 instance=ExtResource("15_6p8of")]
+position = Vector2(864, -624)
+right = true
+queue_free_wanderer = false
+
+[node name="WanderPoint8" parent="wander_points" unique_id=420051131 instance=ExtResource("15_6p8of")]
+position = Vector2(1632, -624)
+up = true
+queue_free_wanderer = false
+
+[node name="WanderPoint9" parent="wander_points" unique_id=1368832209 instance=ExtResource("15_6p8of")]
+position = Vector2(1632, -672)
+right = true
+queue_free_wanderer = false
+
+[node name="WanderPoint4" parent="wander_points" unique_id=1113989164 instance=ExtResource("15_6p8of")]
+position = Vector2(1704, -672)
+queue_free_wanderer = true
+
+[node name="old_man_anchor" type="Node2D" parent="." unique_id=1555918463 groups=["old_man_hook"]]
+y_sort_enabled = true
+position = Vector2(576, -24)
+
+[node name="old_man2" parent="." unique_id=720695848 instance=ExtResource("14_hftg1")]
+position = Vector2(576, 144)

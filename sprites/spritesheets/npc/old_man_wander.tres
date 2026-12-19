@@ -141,6 +141,17 @@ animations = [{
 "texture": SubResource("AtlasTexture_pxcjj")
 }],
 "loop": 1,
+"name": &"default",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0og1v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxcjj")
+}],
+"loop": 1,
 "name": &"stand_down",
 "speed": 1.0
 }, {

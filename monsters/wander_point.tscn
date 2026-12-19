@@ -11,6 +11,8 @@ size = Vector2(24, 24)
 collision_layer = 0
 collision_mask = 32
 script = ExtResource("1_rug0k")
+queue_free_wanderer = null
+npc_only = null
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1961159528]
 position = Vector2(12, 12)

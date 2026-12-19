@@ -108,3 +108,5 @@ res://npc/footprints.tscn
 res://scripts/character/npc/footprint_printer.gd
 res://monsters/wander_point.tscn
 res://scripts/character/monster/wander_point.gd
+res://locations/zones/coal_mines/coal_mines_L4.tscn
+res://npc/old_man.tscn
