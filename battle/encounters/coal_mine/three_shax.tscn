@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://d6wu1yoxlerq"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_u8gu2"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_l5r7l"]
+[ext_resource type="PackedScene" uid="uid://73r7ol0x5qyq" path="res://familiars/base/L2_shax.tscn" id="3_nmunp"]
+
+[node name="three_shax" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_u8gu2")
+opponents = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L2shax3")]
+music = ExtResource("2_l5r7l")
+can_escape = false
+
+[node name="L2shax" parent="." unique_id=749472024 instance=ExtResource("3_nmunp")]
+max_hp = 50
+current_hp = 50
+attack = 10
+defense = 10
+action_cadence_0 = Array[String](["ATTACK", "DEFEND", "STAB", "STAB"])
+action_cadence_1 = Array[String](["ATTACK", "DEFEND", "ATTACK", "FEED"])
+action_cadence_2 = Array[String](["STAB", "STAB", "STAB", "STAB"])
+
+[node name="L2shax2" parent="." unique_id=956544540 instance=ExtResource("3_nmunp")]
+max_hp = 50
+current_hp = 50
+attack = 10
+defense = 10
+action_cadence_0 = Array[String](["ATTACK", "DEFEND", "STAB", "STAB"])
+action_cadence_1 = Array[String](["ATTACK", "DEFEND", "ATTACK", "FEED"])
+action_cadence_2 = Array[String](["STAB", "STAB", "STAB", "STAB"])
+
+[node name="L2shax3" parent="." unique_id=1945628851 instance=ExtResource("3_nmunp")]
+max_hp = 50
+current_hp = 50
+attack = 10
+defense = 10
+action_cadence_0 = Array[String](["ATTACK", "DEFEND", "STAB", "STAB"])
+action_cadence_1 = Array[String](["ATTACK", "DEFEND", "ATTACK", "FEED"])
+action_cadence_2 = Array[String](["STAB", "STAB", "STAB", "STAB"])

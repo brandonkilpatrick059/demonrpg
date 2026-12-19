@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dahfd6fax5tr1"]
+
+[ext_resource type="Script" uid="uid://sntfowogme2l" path="res://scripts/character/npc/wandering_npc.gd" id="1_fw7q5"]
+[ext_resource type="SpriteFrames" uid="uid://danuu0trtklgp" path="res://sprites/spritesheets/npc/old_man_wander.tres" id="2_ove2g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lrpau"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3wst"]
+size = Vector2(24, 24)
+
+[node name="WanderingNpc" type="StaticBody2D" unique_id=1967746602 groups=["wandering_monster"]]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_fw7q5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=485845641]
+sprite_frames = ExtResource("2_ove2g")
+animation = &"stand_down"
+frame_progress = 0.3145715
+offset = Vector2(12, -16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1530527018]
+position = Vector2(12, -12)
+shape = SubResource("RectangleShape2D_lrpau")
+
+[node name="Timer" type="Timer" parent="." unique_id=11880956]
+one_shot = true
+
+[node name="wander_point_collider" type="Area2D" parent="." unique_id=449831863]
+collision_layer = 32
+collision_mask = 32
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="wander_point_collider" unique_id=203198204]
+position = Vector2(12, -12)
+shape = SubResource("RectangleShape2D_n3wst")
+debug_color = Color(0.72832674, 0.47490746, 0, 0.41960785)

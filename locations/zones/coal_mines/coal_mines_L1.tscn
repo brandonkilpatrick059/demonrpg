@@ -8,8 +8,19 @@
 [ext_resource type="Script" uid="uid://cplgclpqe7oqt" path="res://scripts/utility/visible_on_ready.gd" id="7_nesq5"]
 [ext_resource type="PackedScene" uid="uid://dpqmv45524rq6" path="res://utility/ladder_area.tscn" id="10_e1do8"]
 [ext_resource type="PackedScene" uid="uid://0vkyde2rl1nk" path="res://utility/location_text.tscn" id="10_yidpf"]
+[ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="11_16lmf"]
 [ext_resource type="Script" uid="uid://jmycwf28f4i8" path="res://scripts/interface/altar.gd" id="11_iarni"]
 [ext_resource type="Texture2D" uid="uid://l77vpgovl8o0" path="res://sprites/props/exterior/altar.png" id="12_b7f5e"]
+[ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="12_v13gg"]
+[ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="13_nesq5"]
+[ext_resource type="PackedScene" uid="uid://d6wu1yoxlerq" path="res://battle/encounters/coal_mine/three_shax.tscn" id="14_v13gg"]
+[ext_resource type="PackedScene" uid="uid://dnrfikusfx65d" path="res://battle/encounters/coal_mine/three_shax_stalker.tscn" id="15_nesq5"]
+[ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="16_y5mmw"]
+[ext_resource type="Script" uid="uid://vwa6870wpx2h" path="res://scripts/utility/interactable_script_area.gd" id="17_e1do8"]
+[ext_resource type="SpriteFrames" uid="uid://danuu0trtklgp" path="res://sprites/spritesheets/npc/old_man_wander.tres" id="18_r6lym"]
+[ext_resource type="Script" uid="uid://cu6nuc4jrx60v" path="res://scripts/utility/run_scripts/instantiate_and_add.gd" id="19_hxufp"]
+[ext_resource type="PackedScene" uid="uid://dhpxsl28ad8q7" path="res://npc/wandering_old_man.tscn" id="20_i2psp"]
+[ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="21_e4isi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -31,6 +42,9 @@ size = Vector2(9, 143)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_16lmf"]
 size = Vector2(48, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nuh74"]
+size = Vector2(24, 24)
 
 [node name="ZoneCoalMineL1" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links", "dark_canvas_mod")]
 script = ExtResource("1_yidpf")
@@ -217,3 +231,110 @@ z_index = 1
 tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAACAAAAEAAAAAAAAAACA=")
 tile_set = ExtResource("3_iarni")
 collision_enabled = false
+
+[node name="encounters2" type="Node2D" parent="." unique_id=441499755]
+
+[node name="ShadeMonster_four_wraiths" parent="encounters2" unique_id=331820355 instance=ExtResource("11_16lmf")]
+z_index = 2
+position = Vector2(456, 480)
+encounter = ExtResource("12_v13gg")
+sprite_frames = ExtResource("13_nesq5")
+
+[node name="ShadeMonster_four_wraiths3" parent="encounters2" unique_id=681420097 instance=ExtResource("11_16lmf")]
+z_index = 2
+position = Vector2(1128, 624)
+encounter = ExtResource("12_v13gg")
+sprite_frames = ExtResource("13_nesq5")
+
+[node name="ShadeMonster_four_wraiths2" parent="encounters2" unique_id=1343997126 instance=ExtResource("11_16lmf")]
+z_index = 2
+position = Vector2(1224, 96)
+encounter = ExtResource("12_v13gg")
+sprite_frames = ExtResource("13_nesq5")
+
+[node name="ShadeMonster_three_shax" parent="encounters2" unique_id=1054308354 instance=ExtResource("11_16lmf")]
+z_index = 2
+position = Vector2(192, 192)
+encounter = ExtResource("14_v13gg")
+sprite_frames = ExtResource("13_nesq5")
+
+[node name="ShadeMonster_three_shax2" parent="encounters2" unique_id=1511695380 instance=ExtResource("11_16lmf")]
+z_index = 2
+position = Vector2(1104, 408)
+encounter = ExtResource("14_v13gg")
+sprite_frames = ExtResource("13_nesq5")
+
+[node name="ShadeMonster_three_shax_stalker" parent="encounters2" unique_id=753734300 instance=ExtResource("11_16lmf")]
+z_index = 2
+position = Vector2(1344, -192)
+encounter = ExtResource("15_nesq5")
+sprite_frames = ExtResource("13_nesq5")
+
+[node name="wander_points" type="Node2D" parent="." unique_id=693890681]
+
+[node name="WanderPoint" parent="wander_points" unique_id=1195967833 instance=ExtResource("16_y5mmw")]
+position = Vector2(936, -24)
+down = true
+
+[node name="WanderPoint2" parent="wander_points" unique_id=450012374 instance=ExtResource("16_y5mmw")]
+position = Vector2(936, 48)
+right = true
+
+[node name="WanderPoint3" parent="wander_points" unique_id=1642719225 instance=ExtResource("16_y5mmw")]
+position = Vector2(984, -48)
+right = true
+
+[node name="WanderPoint5" parent="wander_points" unique_id=1639861529 instance=ExtResource("16_y5mmw")]
+position = Vector2(1224, -48)
+up = true
+
+[node name="WanderPoint6" parent="wander_points" unique_id=1384324541 instance=ExtResource("16_y5mmw")]
+position = Vector2(1224, -216)
+right = true
+
+[node name="WanderPoint7" parent="wander_points" unique_id=87249138 instance=ExtResource("16_y5mmw")]
+position = Vector2(1464, -216)
+up = true
+
+[node name="WanderPoint8" parent="wander_points" unique_id=1981326442 instance=ExtResource("16_y5mmw")]
+position = Vector2(1464, -288)
+right = true
+
+[node name="WanderPoint9" parent="wander_points" unique_id=2019345433 instance=ExtResource("16_y5mmw")]
+position = Vector2(1560, -288)
+down = true
+
+[node name="WanderPoint4" parent="wander_points" unique_id=1768143353 instance=ExtResource("16_y5mmw")]
+position = Vector2(984, 48)
+up = true
+
+[node name="old_man" type="StaticBody2D" parent="." unique_id=21738708 node_paths=PackedStringArray("scripts") groups=["interactable"]]
+position = Vector2(600, 168)
+collision_layer = 9
+script = ExtResource("17_e1do8")
+scripts = [NodePath("add_old_man"), NodePath("q_free_trigger")]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="old_man" unique_id=1229916315]
+z_index = 1
+position = Vector2(0, -168)
+sprite_frames = ExtResource("18_r6lym")
+animation = &"stand_down"
+offset = Vector2(12, -16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="old_man" unique_id=1452221347]
+position = Vector2(12, -180)
+shape = SubResource("RectangleShape2D_nuh74")
+debug_color = Color(0.65045315, 0.51866364, 0.095897846, 0.41960785)
+
+[node name="add_old_man" type="Node2D" parent="old_man" unique_id=1384436767 node_paths=PackedStringArray("parent_node")]
+script = ExtResource("19_hxufp")
+scene = ExtResource("20_i2psp")
+parent_node = NodePath("../../old_man_anchor")
+
+[node name="q_free_trigger" type="Node" parent="old_man" unique_id=1773507068 node_paths=PackedStringArray("nodes")]
+script = ExtResource("21_e4isi")
+nodes = [NodePath("..")]
+
+[node name="old_man_anchor" type="Node2D" parent="." unique_id=1232168243]
+y_sort_enabled = true
+position = Vector2(600, 0)

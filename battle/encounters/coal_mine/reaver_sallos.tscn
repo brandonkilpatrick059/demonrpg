@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cfvn72p1i8yt3"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_ldqfh"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_o0lmd"]
+[ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="3_k22gm"]
+[ext_resource type="PackedScene" uid="uid://dnrbnnbfbm67h" path="res://familiars/base/L3_sallos.tscn" id="4_ldqfh"]
+
+[node name="reaver_sallos" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_ldqfh")
+opponents = [NodePath("L2reaver"), NodePath("L2reaver2"), NodePath("L2reaver3"), NodePath("L3sallos")]
+music = ExtResource("2_o0lmd")
+can_escape = false
+
+[node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("3_k22gm")]
+max_hp = 55
+current_hp = 55
+attack = 15
+defense = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "FEED"])
+
+[node name="L2reaver2" parent="." unique_id=2083975251 instance=ExtResource("3_k22gm")]
+max_hp = 55
+current_hp = 55
+attack = 15
+defense = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "FEED"])
+
+[node name="L2reaver3" parent="." unique_id=591360387 instance=ExtResource("3_k22gm")]
+max_hp = 55
+current_hp = 55
+attack = 15
+defense = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "FEED"])
+
+[node name="L3sallos" parent="." unique_id=2121275838 instance=ExtResource("4_ldqfh")]
+max_hp = 70
+current_hp = 70
+speed = 8
+magic = 15
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "FIRE"])
+action_cadence_1 = Array[String](["BLIGHT", "BLIND", "EVIL EYE", "SICKEN"])
+action_cadence_2 = Array[String](["BLIGHT", "BLIND", "EVIL EYE", "SICKEN"])

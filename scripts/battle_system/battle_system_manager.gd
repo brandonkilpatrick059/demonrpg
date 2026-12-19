@@ -727,24 +727,30 @@ func get_two_adjacent_index(idx : int) -> Array[Familiar]:
 		0:
 			if(opponent_positions[0].get_child_count() > 0):
 				var pos_0_fam : Familiar = opponent_positions[0].get_child(0)
-				idx_targets.append(pos_0_fam)
+				if(not pos_0_fam.is_dead()):
+					idx_targets.append(pos_0_fam)
 			if(opponent_positions[1].get_child_count() > 0):
 				var pos_1_fam : Familiar = opponent_positions[1].get_child(0)
-				idx_targets.append(pos_1_fam)
+				if(not pos_1_fam.is_dead()):
+					idx_targets.append(pos_1_fam)
 		1:
 			if(opponent_positions[1].get_child_count() > 0):
 				var pos_1_fam : Familiar = opponent_positions[1].get_child(0)
-				idx_targets.append(pos_1_fam)
+				if(not pos_1_fam.is_dead()):
+					idx_targets.append(pos_1_fam)
 			if(opponent_positions[2].get_child_count() > 0):
 				var pos_2_fam : Familiar = opponent_positions[2].get_child(0)
-				idx_targets.append(pos_2_fam)
+				if(not pos_2_fam.is_dead()):
+					idx_targets.append(pos_2_fam)
 		2:
 			if(opponent_positions[2].get_child_count() > 0):
 				var pos_2_fam : Familiar = opponent_positions[2].get_child(0)
-				idx_targets.append(pos_2_fam)
+				if(not pos_2_fam.is_dead()):
+					idx_targets.append(pos_2_fam)
 			if(opponent_positions[3].get_child_count() > 0):
 				var pos_3_fam : Familiar = opponent_positions[3].get_child(0)
-				idx_targets.append(pos_3_fam)
+				if(not pos_3_fam.is_dead()):
+					idx_targets.append(pos_3_fam)
 	return idx_targets
 
 func get_viable_two_adjacent_indexes():
