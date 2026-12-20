@@ -17,13 +17,14 @@ max_hp = 50
 current_hp = 50
 attack = 10
 defense = 10
-action_cadence_0 = Array[String](["STAB", "STAB", "STAB", "STAB", "STAB", "FEED"])
+action_cadence_0 = Array[String](["ATTACK", "ATTACK", "BLOCK", "STAB", "ATTACK", "FEED"])
 
 [node name="L2garn2" parent="." unique_id=848691982 instance=ExtResource("3_7salr")]
 max_hp = 50
 current_hp = 50
 attack = 10
 defense = 10
+action_cadence_0 = Array[String](["ATTACK", "ATTACK", "STAB", "BLOCK", "ATTACK", "FEED"])
 
 [node name="L2gorith" parent="." unique_id=350619396 instance=ExtResource("4_vhtg0")]
 max_hp = 80
@@ -32,7 +33,7 @@ defense = 20
 action_cadence_0 = Array[String](["BLOCK", "BLOCK", "DEFLECT", "ATTACK"])
 
 [node name="L3moloch" parent="." unique_id=1170432072 instance=ExtResource("5_kwcp5")]
-max_hp = 50
-current_hp = 50
+max_hp = 70
+current_hp = 70
 magic = 20
 action_cadence_0 = Array[String](["HEAL", "BLIGHT", "BLIGHT", "HEAL"])

@@ -11,6 +11,7 @@ size = Vector2(24, 24)
 size = Vector2(24, 24)
 
 [node name="WanderingOldMan" type="Area2D" unique_id=1293968430 groups=["old_man", "wandering_monster"]]
+z_index = 2
 collision_layer = 0
 collision_mask = 0
 script = ExtResource("1_ymc6i")
@@ -19,7 +20,7 @@ facing_direction = "down"
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=485845641]
 sprite_frames = ExtResource("2_4cvsw")
 animation = &"stand_down"
-frame_progress = 0.5375209
+frame_progress = 0.92414075
 offset = Vector2(12, -16)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1530527018]

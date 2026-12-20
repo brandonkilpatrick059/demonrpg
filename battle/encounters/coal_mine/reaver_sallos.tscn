@@ -12,22 +12,22 @@ music = ExtResource("2_o0lmd")
 can_escape = false
 
 [node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("3_k22gm")]
-max_hp = 55
-current_hp = 55
+max_hp = 60
+current_hp = 60
 attack = 15
 defense = 8
 action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "FEED"])
 
 [node name="L2reaver2" parent="." unique_id=2083975251 instance=ExtResource("3_k22gm")]
-max_hp = 55
-current_hp = 55
+max_hp = 60
+current_hp = 60
 attack = 15
 defense = 8
 action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "FEED"])
 
 [node name="L2reaver3" parent="." unique_id=591360387 instance=ExtResource("3_k22gm")]
-max_hp = 55
-current_hp = 55
+max_hp = 60
+current_hp = 60
 attack = 15
 defense = 8
 action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "SLICE", "FEED"])

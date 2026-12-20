@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bw1eqipm3s30h"]
+
+[ext_resource type="Script" uid="uid://ds3mb25b651ui" path="res://scripts/familiars/familiar.gd" id="1_mnmuo"]
+[ext_resource type="SpriteFrames" uid="uid://b8r4egnart1tu" path="res://sprites/spritesheets/familiars/L3_miner.tres" id="2_mnmuo"]
+[ext_resource type="PackedScene" uid="uid://dp3w8es7pgt6h" path="res://battle/actions/action_attack.tscn" id="3_b6w2x"]
+[ext_resource type="PackedScene" uid="uid://bhfmqt6lxewql" path="res://battle/actions/action_block.tscn" id="5_m1y2k"]
+[ext_resource type="PackedScene" uid="uid://btx4n18e1bux4" path="res://familiars/familiar_types/type_devil.tscn" id="7_5fqhv"]
+[ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="7_i4s0r"]
+
+[node name="L3miner" type="Node2D" unique_id=350619396 node_paths=PackedStringArray("type")]
+script = ExtResource("1_mnmuo")
+packedscene_path = "res://familiars/base/L3_minotar.tscn"
+familiar_name = "Miner"
+max_hp = 15
+current_hp = 15
+attack = 5
+defense = 5
+speed = 5
+magic = 5
+num_actions = 2
+type = NodePath("TypeDevil")
+evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
+level = 3
+capture_hp_percent = 0.2
+action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "DEFLECT"])
+action_cadence_1 = Array[String](["ATTACK", "FEED", "BLOCK", "SLICE"])
+action_cadence_2 = Array[String](["ATTACK", "SLICE", "ATTACK", "SLITE"])
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2095233212]
+sprite_frames = ExtResource("2_mnmuo")
+animation = &"attack"
+frame_progress = 0.9938756
+
+[node name="actions" type="Node" parent="." unique_id=1673258989]
+
+[node name="ActionAttack" parent="actions" unique_id=1995895392 instance=ExtResource("3_b6w2x")]
+opponent_choice_weight = 0.4
+
+[node name="ActionBlock" parent="actions" unique_id=78442017 instance=ExtResource("5_m1y2k")]
+opponent_choice_weight = 0.5
+
+[node name="ActionFeed" parent="actions" unique_id=9123841 instance=ExtResource("7_i4s0r")]
+
+[node name="evolutions" type="Node" parent="." unique_id=302644815]
+
+[node name="TypeDevil" parent="." unique_id=696639826 instance=ExtResource("7_5fqhv")]

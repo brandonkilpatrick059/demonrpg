@@ -15,6 +15,9 @@
 [ext_resource type="PackedScene" uid="uid://dnrfikusfx65d" path="res://battle/encounters/coal_mine/three_shax_stalker.tscn" id="13_wjisx"]
 [ext_resource type="PackedScene" uid="uid://c11kduskhcqdt" path="res://npc/old_man.tscn" id="14_hftg1"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="15_6p8of"]
+[ext_resource type="Script" uid="uid://ujy8j2xhnrac" path="res://scripts/utility/run_scripts/adjust_game_state.gd" id="16_6p8of"]
+[ext_resource type="Script" uid="uid://cfnev2ya653it" path="res://scripts/utility/ready_run_scripts.gd" id="17_wjisx"]
+[ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="18_rx5em"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -308,5 +311,22 @@ queue_free_wanderer = true
 y_sort_enabled = true
 position = Vector2(576, -24)
 
-[node name="old_man2" parent="." unique_id=720695848 instance=ExtResource("14_hftg1")]
+[node name="old_man2" parent="." unique_id=720695848 node_paths=PackedStringArray("scripts") instance=ExtResource("14_hftg1")]
 position = Vector2(576, 144)
+scripts = [NodePath("add_old_man"), NodePath("q_free_trigger"), NodePath("play_laugh"), NodePath("send_to_L4")]
+
+[node name="send_to_L4" type="Node" parent="old_man2" unique_id=1301217578]
+script = ExtResource("16_6p8of")
+game_state_key = "OLD_MAN"
+to_value = "L4"
+
+[node name="ready_run_old_man" type="Node" parent="." unique_id=186428509 node_paths=PackedStringArray("scripts")]
+script = ExtResource("17_wjisx")
+gamestate_key = "OLD_MAN"
+run_if_state = "L3"
+scripts = [NodePath("q_free_old_man")]
+run_if_not = true
+
+[node name="q_free_old_man" type="Node" parent="ready_run_old_man" unique_id=1173519936 node_paths=PackedStringArray("nodes")]
+script = ExtResource("18_rx5em")
+nodes = [NodePath("../../old_man2")]

@@ -32,5 +32,6 @@ frame_progress = 0.66540396
 opponent_choice_weight = 0.5
 
 [node name="EvilEye" parent="actions" unique_id=1478521684 instance=ExtResource("4_kprac")]
+opponent_choice_weight = 0.4
 
 [node name="TypeIncorporeal" parent="." unique_id=696639826 instance=ExtResource("5_kprac")]

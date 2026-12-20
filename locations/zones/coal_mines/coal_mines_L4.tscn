@@ -9,9 +9,12 @@
 [ext_resource type="PackedScene" uid="uid://dpqmv45524rq6" path="res://utility/ladder_area.tscn" id="7_54q1q"]
 [ext_resource type="PackedScene" uid="uid://dgqwt6wvryvk2" path="res://monsters/wandering_monster.tscn" id="8_ph03d"]
 [ext_resource type="PackedScene" uid="uid://bpwckup813qhn" path="res://battle/encounters/ghost_town/ruined_estate/geist_encounter.tscn" id="9_j2ns4"]
+[ext_resource type="Script" uid="uid://ujy8j2xhnrac" path="res://scripts/utility/run_scripts/adjust_game_state.gd" id="10_54q1q"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="10_fvyq3"]
 [ext_resource type="Texture2D" uid="uid://cqrsao04ikl5c" path="res://sprites/spritesheets/player/no_light.png" id="10_j2ns4"]
 [ext_resource type="PackedScene" uid="uid://c11kduskhcqdt" path="res://npc/old_man.tscn" id="12_fvyq3"]
+[ext_resource type="Script" uid="uid://cfnev2ya653it" path="res://scripts/utility/ready_run_scripts.gd" id="14_dqbln"]
+[ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="15_qrxyu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -449,8 +452,14 @@ second_check_group = "old_man"
 y_sort_enabled = true
 position = Vector2(576, -24)
 
-[node name="old_man2" parent="." unique_id=720695848 instance=ExtResource("12_fvyq3")]
+[node name="old_man2" parent="." unique_id=720695848 node_paths=PackedStringArray("scripts") instance=ExtResource("12_fvyq3")]
 position = Vector2(576, 144)
+scripts = [NodePath("add_old_man"), NodePath("q_free_trigger"), NodePath("play_laugh"), NodePath("send_to_L5")]
+
+[node name="send_to_L5" type="Node" parent="old_man2" unique_id=1643705059]
+script = ExtResource("10_54q1q")
+game_state_key = "OLD_MAN"
+to_value = "L5"
 
 [node name="WanderingMonster" parent="." unique_id=331820355 groups=["geist"] instance=ExtResource("8_ph03d")]
 position = Vector2(48, 72)
@@ -469,3 +478,14 @@ encounter = ExtResource("9_j2ns4")
 position = Vector2(12, -14)
 energy = 0.2
 texture = ExtResource("10_j2ns4")
+
+[node name="ready_run_old_man" type="Node" parent="." unique_id=680789842 node_paths=PackedStringArray("scripts")]
+script = ExtResource("14_dqbln")
+gamestate_key = "OLD_MAN"
+run_if_state = "L4"
+scripts = [NodePath("q_free_old_man")]
+run_if_not = true
+
+[node name="q_free_old_man" type="Node" parent="ready_run_old_man" unique_id=126199485 node_paths=PackedStringArray("nodes")]
+script = ExtResource("15_qrxyu")
+nodes = [NodePath("../../old_man2")]

@@ -8,5 +8,6 @@ func run_script():
 	var text_strings : Array[String] = []
 	for text in texts:
 		text_strings.append(text.get_text("english"))
-	interact_node.set_queued_texts(text_strings)
+	if(texts.size() > 0):
+		interact_node.set_queued_texts(text_strings)
 	player.interact_with(interact_node)

@@ -10,8 +10,14 @@
 [ext_resource type="PackedScene" uid="uid://bykxxqqxbkcrq" path="res://npc/npc_old_man.tscn" id="8_exnh8"]
 [ext_resource type="Texture2D" uid="uid://iphi2v0othgh" path="res://sprites/props/interior/bed.png" id="9_sivjp"]
 [ext_resource type="Texture2D" uid="uid://ckyygcbh2ppv7" path="res://sprites/props/interior/table.png" id="10_neh4o"]
+[ext_resource type="Texture2D" uid="uid://dvxqo2xcodbhs" path="res://sprites/props/interior/chair.png" id="11_21gyd"]
+[ext_resource type="PackedScene" uid="uid://dotd35hsfuemv" path="res://npc/npc_old_man_photo.tscn" id="12_u0opy"]
+[ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="13_l8ijj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u0opy"]
 size = Vector2(24, 24)
 
 [node name="ZoneTrailerInterior" type="Node2D" unique_id=797840269 node_paths=PackedStringArray("zone_links")]
@@ -113,3 +119,62 @@ texture = ExtResource("9_sivjp")
 [node name="bed2" type="Sprite2D" parent="props" unique_id=815100347]
 position = Vector2(-48, 216)
 texture = ExtResource("10_neh4o")
+
+[node name="empty_chair" type="StaticBody2D" parent="." unique_id=173158668]
+position = Vector2(-240, 216)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="empty_chair" unique_id=1211818096]
+position = Vector2(12, -12)
+shape = SubResource("RectangleShape2D_u0opy")
+
+[node name="Sprite2D" type="Sprite2D" parent="empty_chair" unique_id=279350862]
+texture = ExtResource("11_21gyd")
+offset = Vector2(12, -16)
+
+[node name="NPC_old_man_photo" parent="." unique_id=189169381 instance=ExtResource("12_u0opy")]
+position = Vector2(-240, 216)
+
+[node name="ready_run_old_man" type="Node" parent="." unique_id=881094792 node_paths=PackedStringArray("scripts")]
+script = ExtResource("5_aoebq")
+gamestate_key = "PHOTOGRAPH"
+run_if_state = "GATHERED"
+scripts = [NodePath("q_free_old_man")]
+
+[node name="q_free_old_man" type="Node" parent="ready_run_old_man" unique_id=1590920282 node_paths=PackedStringArray("nodes")]
+script = ExtResource("13_l8ijj")
+nodes = [NodePath("../../NPC_old_man")]
+
+[node name="ready_run_old_man_photo" type="Node" parent="." unique_id=1596079795 node_paths=PackedStringArray("scripts")]
+script = ExtResource("5_aoebq")
+gamestate_key = "PHOTOGRAPH"
+run_if_state = "GATHERED"
+scripts = [NodePath("q_free_old_man_photo")]
+run_if_not = true
+
+[node name="q_free_old_man_photo" type="Node" parent="ready_run_old_man_photo" unique_id=314645220 node_paths=PackedStringArray("nodes")]
+script = ExtResource("13_l8ijj")
+nodes = [NodePath("../../NPC_old_man_photo")]
+
+[node name="ready_run_old_man_trailer" type="Node" parent="." unique_id=1403993146 node_paths=PackedStringArray("scripts")]
+script = ExtResource("5_aoebq")
+gamestate_key = "OLD_MAN"
+run_if_state = "TRAILER"
+scripts = [NodePath("q_free_old_man_photo"), NodePath("q_free_old_man2")]
+
+[node name="q_free_old_man_photo" type="Node" parent="ready_run_old_man_trailer" unique_id=2100631418 node_paths=PackedStringArray("nodes")]
+script = ExtResource("13_l8ijj")
+nodes = [NodePath("../../NPC_old_man_photo")]
+
+[node name="q_free_old_man2" type="Node" parent="ready_run_old_man_trailer" unique_id=1277227303 node_paths=PackedStringArray("nodes")]
+script = ExtResource("13_l8ijj")
+nodes = [NodePath("../../NPC_old_man")]
+
+[node name="ready_run_chair" type="Node" parent="." unique_id=1121846878 node_paths=PackedStringArray("scripts")]
+script = ExtResource("5_aoebq")
+gamestate_key = "OLD_MAN"
+run_if_state = "NONE"
+scripts = [NodePath("q_free_empty_chair")]
+
+[node name="q_free_empty_chair" type="Node" parent="ready_run_chair" unique_id=1730344689 node_paths=PackedStringArray("nodes")]
+script = ExtResource("13_l8ijj")
+nodes = [NodePath("../../empty_chair")]
