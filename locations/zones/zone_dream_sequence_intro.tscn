@@ -157,7 +157,7 @@ visible = false
 z_index = 50
 color = Color(0.44313726, 0.44313726, 0.44313726, 1)
 
-[node name="music2" type="AudioStreamPlayer2D" parent="." unique_id=2021374910 groups=["main_music_player"]]
+[node name="music2" type="AudioStreamPlayer2D" parent="." unique_id=2021374910 groups=["global_music_player"]]
 position = Vector2(24, 72)
 stream = ExtResource("11_ncc4n")
 volume_db = 6.0
@@ -260,7 +260,7 @@ time_step = 0.2
 start_after_wait = 5.0
 q_free_parent_when_done = true
 
-[node name="wind" type="AudioStreamPlayer" parent="." unique_id=462273580 groups=["main_music_player"]]
+[node name="wind" type="AudioStreamPlayer" parent="." unique_id=462273580 groups=["global_music_player"]]
 stream = ExtResource("21_7mgjs")
 bus = &"effects"
 script = ExtResource("23_1h6ss")

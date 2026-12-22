@@ -1,7 +1,8 @@
-AudioStreamPlayer
+Label
 Node
 Node2D
 AnimatedSprite2D
+AudioStreamPlayer
 StaticBody2D
 CollisionShape2D
 Text

@@ -5,7 +5,7 @@ var ready_to_transition : bool = false
 func run_script():
 	#var main_music_player = get_tree().get_first_node_in_group("main_music_player")
 	#main_music_player.stop()
-	for sound_player in get_tree().get_nodes_in_group("main_music_player"):
+	for sound_player in get_tree().get_nodes_in_group("global_music_player"):
 		sound_player.queue_free()
 	visible = true
 	ready_to_transition = true
@@ -20,5 +20,5 @@ func _physics_process(delta: float) -> void:
 	var camera : Camera2D = get_tree().get_first_node_in_group("camera")
 	global_position = camera.get_screen_center_position()
 	if($Label.get_child_count() == 0 and ready_to_transition):
-		var transition_to_scene = "res://locations/zone_manager_start.tscn"
+		var transition_to_scene = "res://menu/main_menu.tscn"
 		get_tree().change_scene_to_packed(load(transition_to_scene))

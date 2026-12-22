@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://oltk2caih1qf"]
+
+[ext_resource type="Script" uid="uid://dxirl64x2x7gn" path="res://scripts/interface/title_card.gd" id="1_huwov"]
+[ext_resource type="AudioStream" uid="uid://djmqo105c3hge" path="res://audio/music/echo_snare.ogg" id="2_sc8re"]
+[ext_resource type="FontFile" uid="uid://cpdvqi7wcf0um" path="res://fonts/georgia.ttf" id="4_sc8re"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ncc4n"]
+light_mode = 1
+
+[sub_resource type="LabelSettings" id="LabelSettings_cea73"]
+font = ExtResource("4_sc8re")
+font_color = Color(1, 0, 0, 1)
+
+[node name="continued_card" type="Node2D" unique_id=2105510505]
+script = ExtResource("1_huwov")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=2051803367]
+z_index = 10
+material = SubResource("CanvasItemMaterial_ncc4n")
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-240, -168, 264, -168, 264, 168, -240, 168)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1140286273]
+stream = ExtResource("2_sc8re")
+
+[node name="Label" type="Label" parent="." unique_id=310799269]
+z_index = 11
+material = SubResource("CanvasItemMaterial_ncc4n")
+offset_left = -73.0
+offset_top = -11.0
+offset_right = 75.0
+offset_bottom = 12.0
+text = "TO BE CONTINUED"
+label_settings = SubResource("LabelSettings_cea73")
+horizontal_alignment = 1
+vertical_alignment = 1

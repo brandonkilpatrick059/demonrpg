@@ -35,6 +35,7 @@
 [ext_resource type="PackedScene" uid="uid://dphokbamjc8h2" path="res://familiars/base/L3_minotar.tscn" id="22_228si"]
 [ext_resource type="PackedScene" uid="uid://c8d0cjx0820qa" path="res://familiars/base/L2_hound.tscn" id="22_o4gkv"]
 [ext_resource type="PackedScene" uid="uid://nguc05nbr7sn" path="res://familiars/base/L3_geist.tscn" id="24_1dgur"]
+[ext_resource type="PackedScene" uid="uid://bw1eqipm3s30h" path="res://familiars/base/L3_miner.tscn" id="32_rydoc"]
 
 [node name="FamiliarRoster" type="Node2D" unique_id=584300725 groups=["familiar_roster"]]
 visible = false
@@ -107,6 +108,8 @@ attack = 1
 defense = 1
 speed = 1
 num_actions = 1
+
+[node name="L3miner" parent="roster" unique_id=747548206 instance=ExtResource("32_rydoc")]
 
 [node name="L0Damned" parent="roster" unique_id=1463494378 instance=ExtResource("17_228si")]
 attack = 1

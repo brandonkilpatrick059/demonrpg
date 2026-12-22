@@ -1,0 +1,25 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://doiw13lcgeaom"]
+
+[ext_resource type="Texture2D" uid="uid://dhw4fqid5htun" path="res://sprites/spritesheets/npc/miner.png" id="1_3aa7a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rkagg"]
+atlas = ExtResource("1_3aa7a")
+region = Rect2(0, 0, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wsq3l"]
+atlas = ExtResource("1_3aa7a")
+region = Rect2(24, 0, 24, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rkagg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsq3l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]

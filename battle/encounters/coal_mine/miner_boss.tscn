@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dbdji11tlonj6"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_vsbxj"]
+[ext_resource type="AudioStream" uid="uid://dca1kypkrmcab" path="res://audio/music/battle_3.ogg" id="2_vsbxj"]
+[ext_resource type="PackedScene" uid="uid://bw1eqipm3s30h" path="res://familiars/base/L3_miner.tscn" id="3_vsbxj"]
+
+[node name="miner" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_vsbxj")
+opponents = [NodePath("L3miner")]
+music = ExtResource("2_vsbxj")
+can_escape = false
+
+[node name="L3miner" parent="." unique_id=350619396 instance=ExtResource("3_vsbxj")]
+max_hp = 150
+current_hp = 150
+attack = 25
+defense = 20
+speed = 15
+action_cadence_0 = Array[String](["BLOCK", "ATTACK", "ATTACK", "DEFLECT"])
+action_cadence_1 = Array[String](["BLOCK", "FEED", "ATTACK", "ATTACK"])
+action_cadence_2 = Array[String](["BLOCK", "ATTACK", "ATTACK", "DEFLECT"])

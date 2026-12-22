@@ -405,9 +405,10 @@ func return_to_overworld():
 	var global_modulate = get_tree().get_first_node_in_group("global_modulate")
 	if(global_modulate != null):
 		global_modulate.visible = true
-	var global_music = get_tree().get_first_node_in_group("global_music_player")
-	if(global_music != null):
-		global_music.play()
+	var global_music = get_tree().get_nodes_in_group("global_music_player")
+	for music in global_music:
+		if(not music.is_in_group("no_restart")):
+			music.play()
 	set_active()
 	can_move = true
 	fade_in()
@@ -416,9 +417,9 @@ func disable_overworld():
 	var global_modulate = get_tree().get_first_node_in_group("global_modulate")
 	if(global_modulate != null):
 		global_modulate.visible = false
-	var global_music = get_tree().get_first_node_in_group("global_music_player")
-	if(global_music != null):
-		global_music.stop()
+	var global_music = get_tree().get_nodes_in_group("global_music_player")
+	for music in global_music:
+		music.stop()
 
 func fade_in(start_faded_out : bool = false):
 	if(start_faded_out):
@@ -469,7 +470,7 @@ func handle_movement():
 	if(grid_aligned()):
 		grid_aligned_callback()
 	if(walking && can_move):
-		var speed : float = 1.5
+		var speed : float = 1.0
 		if(grid_aligned() && can_move):
 			match facing_direction:
 				"up":

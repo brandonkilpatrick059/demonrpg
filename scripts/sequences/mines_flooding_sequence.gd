@@ -31,6 +31,7 @@ func _physics_process(delta: float) -> void:
 	if(timer.is_stopped() and can_run):
 		if(sequence_state == 0):
 			player_ref.play_texts([$drowning_text_1])
+			$music_player_1.play()
 			sequence_state = 1
 			can_run = false
 			$tunnel_plug.visible = true
@@ -68,6 +69,15 @@ func _physics_process(delta: float) -> void:
 			sequence_state = 4
 		elif(sequence_state == 4):
 			player_ref.fade_out()
+			can_run = true
+			start_timer_amt = 3.0
+			timer.start(start_timer_amt)
+			sequence_state = 5
+		elif(sequence_state == 5):
+			$continued_card.global_position = player_ref.global_position
+			$continued_card.visible = true
+			$continued_card.run_script()
+			sequence_state = 6
 	if(player_ref != null and not player_ref.input_is_frozen() and can_run == false):
 		can_run = true
 		timer.start(start_timer_amt)

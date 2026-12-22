@@ -1,3 +1,5 @@
+res://scripts/utility/
+res://sprites/spritesheets/npc/
 res://sprites/spritesheets/player/
 res://scripts/sequences/
 res://effects/
@@ -6,10 +8,8 @@ res://sprites/spritesheets/familiars/
 res://npc/
 res://scripts/character/npc/
 res://sprites/spritesheets/effects/
-res://sprites/spritesheets/npc/
 res://battle/actions/
 res://utility/
-res://scripts/utility/
 res://scripts/utility/run_scripts/
 res://scripts/interface/
 res://sprites/spritesheets/equip_items/
