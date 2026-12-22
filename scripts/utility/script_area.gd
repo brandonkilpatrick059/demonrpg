@@ -24,6 +24,6 @@ func run_script():
 func _on_body_entered(body: Node2D) -> void:
 	var gamestate : GlobalGamestate = get_tree().get_first_node_in_group("gamestate")
 	var map_value = gamestate.get_state_map_value(gamestate_key)
-	if(map_value == run_if_state):
+	if(map_value == run_if_state || gamestate_key == ""):
 		if(body.is_in_group("player")):
 			body.set_grid_aligned_callback(self)

@@ -18,6 +18,7 @@
 [ext_resource type="Script" uid="uid://ujy8j2xhnrac" path="res://scripts/utility/run_scripts/adjust_game_state.gd" id="16_6p8of"]
 [ext_resource type="Script" uid="uid://cfnev2ya653it" path="res://scripts/utility/ready_run_scripts.gd" id="17_wjisx"]
 [ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="18_rx5em"]
+[ext_resource type="PackedScene" uid="uid://dvrmceyfnyb6c" path="res://effects/water_dripping.tscn" id="19_rx5em"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -330,3 +331,29 @@ run_if_not = true
 [node name="q_free_old_man" type="Node" parent="ready_run_old_man" unique_id=1173519936 node_paths=PackedStringArray("nodes")]
 script = ExtResource("18_rx5em")
 nodes = [NodePath("../../old_man2")]
+
+[node name="props" type="Node2D" parent="." unique_id=1487545121]
+
+[node name="water_dripping" parent="props" unique_id=2054320277 instance=ExtResource("19_rx5em")]
+position = Vector2(840, -144)
+
+[node name="water_dripping2" parent="props" unique_id=1371901994 instance=ExtResource("19_rx5em")]
+position = Vector2(1200, -336)
+
+[node name="water_dripping3" parent="props" unique_id=611103039 instance=ExtResource("19_rx5em")]
+position = Vector2(1488, -240)
+
+[node name="water_dripping4" parent="props" unique_id=1637973407 instance=ExtResource("19_rx5em")]
+position = Vector2(1776, -384)
+
+[node name="water_dripping5" parent="props" unique_id=485443608 instance=ExtResource("19_rx5em")]
+position = Vector2(960, 192)
+
+[node name="water_dripping6" parent="props" unique_id=945815869 instance=ExtResource("19_rx5em")]
+position = Vector2(1056, -144)
+
+[node name="water_dripping7" parent="props" unique_id=1291457656 instance=ExtResource("19_rx5em")]
+position = Vector2(1512, -480)
+
+[node name="water_dripping8" parent="props" unique_id=1783788439 instance=ExtResource("19_rx5em")]
+position = Vector2(1176, -600)

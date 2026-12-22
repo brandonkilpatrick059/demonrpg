@@ -1,10 +1,13 @@
+res://sprites/spritesheets/player/
+res://scripts/sequences/
+res://effects/
+res://
 res://sprites/spritesheets/familiars/
 res://npc/
 res://scripts/character/npc/
 res://sprites/spritesheets/effects/
 res://sprites/spritesheets/npc/
 res://battle/actions/
-res://sprites/spritesheets/player/
 res://utility/
 res://scripts/utility/
 res://scripts/utility/run_scripts/
@@ -17,9 +20,6 @@ res://mechanism/
 res://shaders/
 res://sprites/spritesheets/props/structure/
 res://sprites/
-res://interface/
-res://scripts/grimoire/
-res://sprites/spritesheets/battle/actions/
 C:/dev/demon_rpg_web_test_16/
 C:/dev/demon_rpg_web_test_15/
 C:/dev/

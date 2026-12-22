@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://brsidydfchj4s" path="res://sprites/props/interior/shelf.png" id="14_0emk2"]
 [ext_resource type="Texture2D" uid="uid://b53ln4rammyg4" path="res://sprites/props/interior/table_overturned.png" id="14_jsd2c"]
 [ext_resource type="Script" uid="uid://ujy8j2xhnrac" path="res://scripts/utility/run_scripts/adjust_game_state.gd" id="15_cgafi"]
+[ext_resource type="PackedScene" uid="uid://dvrmceyfnyb6c" path="res://effects/water_dripping.tscn" id="16_a0r67"]
 [ext_resource type="Script" uid="uid://d226twibnsv4w" path="res://scripts/utility/run_scripts/run_gate.gd" id="16_g2h45"]
 [ext_resource type="Script" uid="uid://ctl8j5f47ohhg" path="res://scripts/utility/run_scripts/q_free_nodes.gd" id="17_ukj4j"]
 [ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="18_7xcad"]
@@ -935,6 +936,11 @@ texture = ExtResource("14_jsd2c")
 [node name="table4" type="Sprite2D" parent="props" unique_id=1875146631]
 position = Vector2(888, 240)
 texture = ExtResource("13_rnyrv")
+
+[node name="effects" type="Node2D" parent="props" unique_id=1627422443]
+
+[node name="water_dripping" parent="props" unique_id=2054320277 instance=ExtResource("16_a0r67")]
+position = Vector2(-408, 192)
 
 [node name="interactable_area_bookshelf" type="StaticBody2D" parent="." unique_id=2058086636 node_paths=PackedStringArray("scripts") groups=["interactable"]]
 z_index = 3

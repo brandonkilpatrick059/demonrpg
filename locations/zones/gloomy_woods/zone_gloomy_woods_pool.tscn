@@ -60,7 +60,7 @@ tile_map_data = PackedByteArray("AACFAJf/AQAAAAUAAACFAJb/AQAAAAQAAACFAJX/AQAAAAQ
 tile_set = ExtResource("2_nj4nl")
 
 [node name="TileMapLayer_water" type="TileMapLayer" parent="." unique_id=1465578885]
-modulate = Color(0.22368968, 0.524908, 0.5662427, 1)
+modulate = Color(0.22352941, 0.5254902, 0.5647059, 1)
 z_index = -1
 tile_map_data = PackedByteArray("AACEAJX/AQACAAAAAACEAJT/AQACAAAAAACDAJT/AQACAAAAAACFAJT/AQACAAAAAACDAJP/AQACAAAAAACEAJP/AQACAAAAAACFAJP/AQACAAAAAACGAJP/AQACAAAAAACHAJP/AQACAAAAAACHAJL/AQACAAAAAACGAJL/AQACAAAAAACFAJL/AQACAAAAAACEAJL/AQACAAAAAACDAJL/AQACAAAAAACIAJH/AQACAAAAAACHAJH/AQACAAAAAACGAJH/AQACAAAAAACFAJH/AQACAAAAAACEAJH/AQACAAAAAACDAJH/AQACAAAAAACCAJH/AQACAAAAAACBAJH/AQACAAAAAAB+AJD/AQACAAAAAAB/AJD/AQACAAAAAACAAJD/AQACAAAAAACBAJD/AQACAAAAAACCAJD/AQACAAAAAACDAJD/AQACAAAAAACEAJD/AQACAAAAAACFAJD/AQACAAAAAACGAJD/AQACAAAAAACHAJD/AQACAAAAAACIAJD/AQACAAAAAACJAJD/AQACAAAAAACKAJD/AQACAAAAAACLAJD/AQACAAAAAACMAJD/AQACAAAAAAB+AI//AQACAAAAAAB/AI//AQACAAAAAACAAI//AQACAAAAAACBAI//AQACAAAAAACCAI//AQACAAAAAACDAI//AQACAAAAAACEAI//AQACAAAAAACFAI//AQACAAAAAACGAI//AQACAAAAAACHAI//AQACAAAAAACIAI//AQACAAAAAACJAI//AQACAAAAAACKAI//AQACAAAAAACLAI//AQACAAAAAACMAI//AQACAAAAAACMAI7/AQACAAAAAACLAI7/AQACAAAAAACKAI7/AQACAAAAAACJAI7/AQACAAAAAACIAI7/AQACAAAAAACHAI7/AQACAAAAAACGAI7/AQACAAAAAACFAI7/AQACAAAAAACEAI7/AQACAAAAAACDAI7/AQACAAAAAACCAI7/AQACAAAAAACBAI7/AQACAAAAAACAAI7/AQACAAAAAAB/AI7/AQACAAAAAAB+AI7/AQACAAAAAAB+AI3/AQACAAAAAAB/AI3/AQACAAAAAACAAI3/AQACAAAAAACBAI3/AQACAAAAAACCAI3/AQACAAAAAACDAI3/AQACAAAAAACEAI3/AQACAAAAAACFAI3/AQACAAAAAACGAI3/AQACAAAAAACHAI3/AQACAAAAAACIAI3/AQACAAAAAACJAI3/AQACAAAAAACKAI3/AQACAAAAAACLAI3/AQACAAAAAACMAI3/AQACAAAAAACNAI3/AQACAAAAAACNAI7/AQACAAAAAACNAI//AQACAAAAAACNAJD/AQACAAAAAACOAI3/AQACAAAAAACOAI7/AQACAAAAAACOAI//AQACAAAAAACOAJD/AQACAAAAAACPAI3/AQACAAAAAACPAI7/AQACAAAAAACPAI//AQACAAAAAACPAJD/AQACAAAAAACQAI3/AQACAAAAAACQAI7/AQACAAAAAACQAI//AQACAAAAAACQAJD/AQACAAAAAACEAJb/AQACAAAAAACDAJb/AQACAAAAAACDAJX/AQACAAAAAAA=")
 tile_set = ExtResource("2_nj4nl")
@@ -184,42 +184,42 @@ position = Vector2(1824, -1224)
 [node name="water_fall_water3" type="AnimatedSprite2D" parent="water_fall" unique_id=1288174380]
 position = Vector2(1320, -1272)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water4" type="AnimatedSprite2D" parent="water_fall" unique_id=1903701871]
 position = Vector2(1344, -1272)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water5" type="AnimatedSprite2D" parent="water_fall" unique_id=1707571961]
 position = Vector2(1320, -1296)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water6" type="AnimatedSprite2D" parent="water_fall" unique_id=771170838]
 position = Vector2(1344, -1296)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water7" type="AnimatedSprite2D" parent="water_fall" unique_id=209024506]
 position = Vector2(1320, -1320)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water8" type="AnimatedSprite2D" parent="water_fall" unique_id=2005903468]
 position = Vector2(1344, -1320)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
@@ -227,7 +227,7 @@ script = ExtResource("19_gntnr")
 modulate = Color(2.9841065e-06, 0.6563374, 0.6896772, 1)
 position = Vector2(1320, -1176)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
@@ -235,7 +235,7 @@ script = ExtResource("19_gntnr")
 modulate = Color(2.9841065e-06, 0.6563374, 0.6896772, 1)
 position = Vector2(1344, -1176)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
@@ -243,7 +243,7 @@ script = ExtResource("19_gntnr")
 modulate = Color(0.288518, 0.28851798, 0.28851798, 1)
 position = Vector2(1320, -1152)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
@@ -251,7 +251,7 @@ script = ExtResource("19_gntnr")
 modulate = Color(0.288518, 0.28851798, 0.28851798, 1)
 position = Vector2(1344, -1152)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
@@ -259,7 +259,7 @@ script = ExtResource("19_gntnr")
 modulate = Color(0.1728327, 0.17283267, 0.17283267, 1)
 position = Vector2(1320, -1128)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
@@ -267,35 +267,35 @@ script = ExtResource("19_gntnr")
 modulate = Color(0.1728327, 0.17283267, 0.17283267, 1)
 position = Vector2(1344, -1128)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water63" type="AnimatedSprite2D" parent="water_fall" unique_id=198053837]
 position = Vector2(1320, -1224)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water64" type="AnimatedSprite2D" parent="water_fall" unique_id=840747895]
 position = Vector2(1344, -1224)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water65" type="AnimatedSprite2D" parent="water_fall" unique_id=1135573964]
 position = Vector2(1320, -1200)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water66" type="AnimatedSprite2D" parent="water_fall" unique_id=1260777906]
 position = Vector2(1344, -1200)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.64627916
+frame_progress = 0.26068726
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
@@ -314,14 +314,14 @@ bus = &"effects"
 [node name="water_fall_water61" type="AnimatedSprite2D" parent="water_fall" unique_id=1659876462]
 position = Vector2(1320, -1248)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.123751596
+frame_progress = 0.7381601
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 
 [node name="water_fall_water62" type="AnimatedSprite2D" parent="water_fall" unique_id=1722585529]
 position = Vector2(1344, -1248)
 sprite_frames = ExtResource("18_ipu5t")
-frame_progress = 0.123751596
+frame_progress = 0.7381601
 offset = Vector2(12, 12)
 script = ExtResource("19_gntnr")
 

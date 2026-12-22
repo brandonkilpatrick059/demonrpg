@@ -18,6 +18,7 @@ var moving : bool = false
 @onready var location_label : Label = $location_label
 
 var climbing : bool = false
+var in_water : bool = false
 
 var move_speed_vect : Vector2 = Vector2(0,0)
 var input_frozen = false
@@ -242,6 +243,12 @@ func start_climbing():
 func stop_climbing():
 	climbing = false
 
+func start_in_water():
+	in_water = true
+
+func end_in_water():
+	in_water = false
+
 func handle_animation():
 	var animation_name : String = ""
 	if(moving):
@@ -250,6 +257,8 @@ func handle_animation():
 			animation_name =str("walk_",facing_direction)
 		else:
 			animation_name = "climbing"
+		if(in_water):
+			animation_name = str(animation_name,"_water")
 		if(body.animation != animation_name):
 			body.play(animation_name)
 			body.frame = 0
@@ -264,6 +273,8 @@ func handle_animation():
 		head.speed_scale = 1.0
 		if(not climbing):
 			animation_name =str("stand_",facing_direction)
+			if(in_water):
+				animation_name = str(animation_name,"_water")
 		else:
 			animation_name = "climbing_stationary"
 		if(body.animation != animation_name):
@@ -338,13 +349,21 @@ func end_battle(end_player_familiars : Array[Familiar]):
 		return_to_overworld()
 		battle_underway = false
 
-func set_body_invisible():
+func set_body_invisible(body_only : bool = false):
 	$body.visible = false
-	$head.visible = false
+	if(not body_only):
+		$head.visible = false
 
 func set_body_visible():
 	$body.visible = true
 	$head.visible = true
+
+
+func play_body_animation(name : String):
+	body.play(name)
+
+func play_head_animation(name : String):
+	head.play(name)
 
 func check_and_handle_evolutions():
 	var evolving_familiars : Array[Familiar] = get_familiars_ready_to_evolve()
@@ -436,7 +455,7 @@ func handle_movement():
 	if(grid_aligned()):
 		grid_aligned_callback()
 	if(walking && can_move):
-		var speed : float = 1
+		var speed : float = 1.5
 		if(grid_aligned() && can_move):
 			match facing_direction:
 				"up":

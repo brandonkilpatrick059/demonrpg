@@ -7,7 +7,7 @@ class_name WanderingNPC extends Area2D
 var moving : bool = false
 
 var grid_velocity : Vector2 = Vector2(0,0)
-var move_speed : float = 1.5
+var move_speed : float = 2.0
 
 var climbing = false
 
