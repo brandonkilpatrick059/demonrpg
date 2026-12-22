@@ -1,8 +1,9 @@
+AudioStreamPlayer
+Node
+Node2D
 AnimatedSprite2D
 StaticBody2D
 CollisionShape2D
-Node2D
-Node
 Text
 Timer
 CollisionPolygon2D
@@ -10,5 +11,4 @@ Area2D
 AudioStreamPlayer2D
 Sprite2D
 PointLight2D
-AudioStreamPlayer
 RichTextLabel

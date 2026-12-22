@@ -3,7 +3,8 @@ extends Node2D
 #-1 = off (sequence not started)
 #0 = beginning (light flooding)
 #1 = middle (medium flooding)
-#2 = end (high flooding, player frozen, animates, fade-out)
+#2 = middle two (higher flooding)
+#3 = end (highest flooding, player frozen, animates, fade-out)
 
 var sequence_state : int = -1
 var player_ref : Player = null
@@ -40,23 +41,32 @@ func _physics_process(delta: float) -> void:
 			player_ref.play_texts(texts)
 			player_ref.start_in_water()
 			$TileMapLayer_water2.visible = true
+			$music_player_2.play()
 			$water_area.set_active()
 			sequence_state = 2
 			start_timer_amt = 10.0
 			can_run = false
 		elif(sequence_state == 2):
-			player_ref.stop()
-			player_ref.freeze_input()
 			$TileMapLayer_water3.visible = true
-			player_ref.set_body_invisible()
-			$drowning_head.visible = true
-			$drowning_head.play("drown")
-			sequence_state = 3
-			start_timer_amt = 5.0
+			player_ref.start_in_high_water()
 			can_run = true
 			timer.start(start_timer_amt)
+			$music_player_4.play()
+			sequence_state = 3
+			start_timer_amt = 10.0
 		elif(sequence_state == 3):
+			player_ref.stop()
+			player_ref.freeze_input()
+			player_ref.set_body_invisible()
+			$TileMapLayer_water4.visible = true
+			$drowning_head.visible = true
+			$music_player_3.play()
+			$drowning_head.play("drown")
+			can_run = true
+			start_timer_amt = 5.0
+			timer.start(start_timer_amt)
 			sequence_state = 4
+		elif(sequence_state == 4):
 			player_ref.fade_out()
 	if(player_ref != null and not player_ref.input_is_frozen() and can_run == false):
 		can_run = true

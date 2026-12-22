@@ -19,6 +19,7 @@ var moving : bool = false
 
 var climbing : bool = false
 var in_water : bool = false
+var in_high_water : bool = false
 
 var move_speed_vect : Vector2 = Vector2(0,0)
 var input_frozen = false
@@ -248,6 +249,16 @@ func start_in_water():
 
 func end_in_water():
 	in_water = false
+	end_in_high_water()
+
+func start_in_high_water():
+	in_high_water = true
+	var except_head : bool = true
+	set_body_invisible(except_head)
+
+func end_in_high_water():
+	in_high_water = false
+	set_body_visible()
 
 func handle_animation():
 	var animation_name : String = ""
@@ -279,11 +290,14 @@ func handle_animation():
 			animation_name = "climbing_stationary"
 		if(body.animation != animation_name):
 			body.play(animation_name)
-	if(head.animation != facing_direction):
+	var head_animation_name : String = facing_direction
+	if(in_high_water):
+		head_animation_name = str(head_animation_name,"_water")
+	if(head.animation != head_animation_name):
 		var keep_frame : int = head.frame
 		var keep_progress : float = head.frame_progress
 		if(not climbing):
-			head.play(facing_direction)
+			head.play(head_animation_name)
 		else:
 			head.play("up")
 		head.frame = keep_frame
