@@ -104,7 +104,7 @@ tile_set = ExtResource("4_ph03d")
 [node name="TileMapLayer_black" type="TileMapLayer" parent="." unique_id=1193161970]
 modulate = Color(0, 0, 0, 1)
 z_index = 10
-tile_map_data = PackedByteArray("AAAJACMAAQADAAMAAAAKACIAAQADAAMAAAAKACMAAQADAAQAAAALACIAAQADAAMAAAALACMAAQADAAQAAAAMACIAAQADAAMAAAAMACMAAQADAAQAAAANACIAAQADAAMAAAANACMAAQADAAQAAAAOACMAAQADAAMAAAAPACIAAQADAAMAAAAPACMAAQADAAQAAAA=")
+tile_map_data = PackedByteArray("AAAJACMAAQADAAMAAAAKACIAAQADAAMAAAAKACMAAQADAAQAAAALACIAAQADAAMAAAALACMAAQADAAQAAAAMACIAAQADAAMAAAAMACMAAQADAAQAAAANACIAAQADAAMAAAANACMAAQADAAQAAAAOACMAAQADAAMAAAAPACIAAQADAAMAAAAPACMAAQADAAQAAAD9/+7/AQAKAAUAAADs//n/AQAKAAUAAAD3//f/AQAKAAUAAADx/wUAAQAKAAUAAAD9/xIAAQAKAAUAAAAIAAkAAQAKAAUAAAD6/wAAAQAKAAUAAAAQABIAAQAKAAUAAAA=")
 tile_set = ExtResource("4_ph03d")
 
 [node name="TileMapLayer_black_below" type="TileMapLayer" parent="." unique_id=1898070725]
@@ -114,7 +114,7 @@ tile_set = ExtResource("4_ph03d")
 
 [node name="ZoneLink_exit" parent="." unique_id=1949810265 node_paths=PackedStringArray("teleport_spot", "stop_point") instance=ExtResource("5_j2ns4")]
 position = Vector2(288, 792)
-link_zone_scene_path = "res://locations/zones/ghost_town/interiors/ghost_town_interiors_L1.tscn"
+link_zone_scene_path = "res://locations/zones/coal_mines/coal_mines_L5.tscn"
 link_name = "EXIT"
 teleport_spot = NodePath("load_in")
 stop_point = NodePath("stop_point")
@@ -150,6 +150,7 @@ position = Vector2(24, 360)
 position = Vector2(24, 432)
 
 [node name="walls" type="StaticBody2D" parent="." unique_id=567641062]
+visible = false
 z_index = 10
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="walls" unique_id=74316008]
@@ -523,28 +524,28 @@ nodes = [NodePath("../../old_man2")]
 [node name="props" type="Node2D" parent="." unique_id=301943220]
 
 [node name="water_dripping" parent="props" unique_id=2054320277 instance=ExtResource("16_qrxyu")]
-position = Vector2(-72, -360)
+position = Vector2(-72, -384)
 
 [node name="water_dripping2" parent="props" unique_id=497081785 instance=ExtResource("16_qrxyu")]
-position = Vector2(-144, 72)
+position = Vector2(-144, 48)
 
 [node name="water_dripping3" parent="props" unique_id=1971325662 instance=ExtResource("16_qrxyu")]
-position = Vector2(-360, 192)
+position = Vector2(-360, 168)
 
 [node name="water_dripping4" parent="props" unique_id=1712273816 instance=ExtResource("16_qrxyu")]
-position = Vector2(-480, -96)
+position = Vector2(-480, -120)
 
 [node name="water_dripping5" parent="props" unique_id=899627031 instance=ExtResource("16_qrxyu")]
-position = Vector2(-72, 504)
+position = Vector2(-72, 480)
 
 [node name="water_dripping6" parent="props" unique_id=2097416390 instance=ExtResource("16_qrxyu")]
-position = Vector2(240, 264)
+position = Vector2(192, 264)
 
 [node name="water_dripping7" parent="props" unique_id=1540481111 instance=ExtResource("16_qrxyu")]
-position = Vector2(-168, -144)
+position = Vector2(-216, -168)
 
 [node name="water_dripping8" parent="props" unique_id=382277261 instance=ExtResource("16_qrxyu")]
-position = Vector2(384, 504)
+position = Vector2(384, 480)
 
 [node name="altar" type="StaticBody2D" parent="." unique_id=1511979290 groups=["interactable"]]
 position = Vector2(48, 1056)
@@ -576,3 +577,9 @@ location_text = "DEEP COAL MINES"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="LocationText" unique_id=853543495]
 position = Vector2(72, 336)
 shape = SubResource("RectangleShape2D_0wphn")
+
+[node name="TileMapLayer_water" type="TileMapLayer" parent="." unique_id=1314246885]
+modulate = Color(0.22352941, 0.5254902, 0.5647059, 1)
+z_index = -1
+tile_map_data = PackedByteArray("AAD9/xQAAQAKAAUAAAD9/xUAAQAKAAYAAAD+/xQAAQAJAAUAABDz/wUAAQAKAAQAAADz/wgAAQAKAAYAAADz/wYAAQAKAAUAAADz/wcAAQAKAAUAAADy/wcAAQAKAAUAAADx/wcAAQAKAAUAAADw/wcAAQAJAAUAAAD5/wIAAQAJAAUAAAD6/wIAAQAKAAUAAAD7/wIAAQAKAAUAAAD8/wIAAQAKAAUAAAD8/wEAAQAKAAUAAAD8/wMAAQAKAAUAAAD9/wAAAQAJAAQAABD9/wQAAQAJAAYAABD8/wQAAQAKAAYAAAD8/wAAAQAKAAQAAAD9/wMAAQAJAAUAABD9/wIAAQAJAAUAABD9/wEAAQAJAAUAABD4//n/AQAKAAUAAAD3//n/AQAKAAUAAAD2//n/AQAKAAUAAAD2//r/AQAKAAUAAAD5//n/AQAJAAUAABD2//v/AQAKAAYAAADs//z/AQAKAAUAAADs//v/AQAKAAUAAADt//v/AQAKAAUAAADu//v/AQAJAAUAABDs//3/AQAKAAYAAAD+//D/AQAKAAUAAAD9//D/AQAKAAUAAAD8//D/AQAKAAUAAAD7//D/AQAJAAUAAAD///D/AQAJAAUAABAGAAsAAQAJAAUAAAAHAAsAAQAKAAUAAAAIAAsAAQAKAAUAAAAJAAsAAQAKAAUAAAAKAAsAAQAJAAUAABAKAAoAAQAJAAQAABAQABQAAQAKAAUAAAAPABQAAQAKAAUAAAAOABQAAQAJAAUAAAA=")
+tile_set = ExtResource("4_ph03d")

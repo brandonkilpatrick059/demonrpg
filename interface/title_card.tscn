@@ -6,6 +6,7 @@
 
 [node name="title_card" type="Node2D" unique_id=2105510505]
 script = ExtResource("1_25sv1")
+transition_to_scene_path = "res://locations/zone_manager_start.tscn"
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=2051803367]
 z_index = 10

@@ -13,6 +13,7 @@ font_color = Color(1, 0, 0, 1)
 
 [node name="continued_card" type="Node2D" unique_id=2105510505]
 script = ExtResource("1_huwov")
+transition_to_scene_path = "res://menu/main_menu.tscn"
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=2051803367]
 z_index = 10

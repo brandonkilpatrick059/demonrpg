@@ -96,7 +96,7 @@ tile_set = ExtResource("4_1yg8t")
 [node name="TileMapLayer_black" type="TileMapLayer" parent="." unique_id=1193161970]
 modulate = Color(0, 0, 0, 1)
 z_index = 10
-tile_map_data = PackedByteArray("AABFAOn/AQADAAMAAABGAOj/AQADAAMAAABGAOn/AQADAAQAAABHAOj/AQADAAMAAABHAOn/AQADAAQAAABIAOj/AQADAAMAAABIAOn/AQADAAQAAABJAOj/AQADAAMAAABJAOn/AQADAAQAAABKAOn/AQADAAMAAABLAOj/AQADAAMAAABLAOn/AQADAAQAAAA=")
+tile_map_data = PackedByteArray("AABFAOn/AQADAAMAAABGAOj/AQADAAMAAABGAOn/AQADAAQAAABHAOj/AQADAAMAAABHAOn/AQADAAQAAABIAOj/AQADAAMAAABIAOn/AQADAAQAAABJAOj/AQADAAMAAABJAOn/AQADAAQAAABKAOn/AQADAAMAAABLAOj/AQADAAMAAABLAOn/AQADAAQAAAAoAAUAAQAKAAUAAAA+APP/AQAKAAUAAABKAO3/AQAKAAUAAAAxAOT/AQAKAAUAAAA/AOn/AQAKAAUAAAAyAO//AQAKAAUAAAAjAPf/AQAKAAUAAAAsAPf/AQAKAAUAAAA=")
 tile_set = ExtResource("4_1yg8t")
 
 [node name="TileMapLayer_black_below" type="TileMapLayer" parent="." unique_id=1898070725]
@@ -143,6 +143,7 @@ position = Vector2(24, 360)
 position = Vector2(24, 432)
 
 [node name="walls" type="StaticBody2D" parent="." unique_id=567641062]
+visible = false
 z_index = 10
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="walls" unique_id=74316008]
@@ -335,25 +336,30 @@ nodes = [NodePath("../../old_man2")]
 [node name="props" type="Node2D" parent="." unique_id=1487545121]
 
 [node name="water_dripping" parent="props" unique_id=2054320277 instance=ExtResource("19_rx5em")]
-position = Vector2(840, -144)
+position = Vector2(840, -168)
 
 [node name="water_dripping2" parent="props" unique_id=1371901994 instance=ExtResource("19_rx5em")]
-position = Vector2(1200, -336)
+position = Vector2(1200, -360)
 
 [node name="water_dripping3" parent="props" unique_id=611103039 instance=ExtResource("19_rx5em")]
-position = Vector2(1488, -240)
+position = Vector2(1488, -264)
 
 [node name="water_dripping4" parent="props" unique_id=1637973407 instance=ExtResource("19_rx5em")]
-position = Vector2(1776, -384)
+position = Vector2(1776, -408)
 
 [node name="water_dripping5" parent="props" unique_id=485443608 instance=ExtResource("19_rx5em")]
-position = Vector2(960, 192)
+position = Vector2(960, 168)
 
 [node name="water_dripping6" parent="props" unique_id=945815869 instance=ExtResource("19_rx5em")]
-position = Vector2(1056, -144)
+position = Vector2(1056, -168)
 
 [node name="water_dripping7" parent="props" unique_id=1291457656 instance=ExtResource("19_rx5em")]
-position = Vector2(1512, -480)
+position = Vector2(1512, -504)
 
 [node name="water_dripping8" parent="props" unique_id=1783788439 instance=ExtResource("19_rx5em")]
-position = Vector2(1176, -600)
+position = Vector2(1176, -624)
+
+[node name="TileMapLayer_water" type="TileMapLayer" parent="." unique_id=360251355]
+modulate = Color(0.22352941, 0.5254902, 0.5647059, 1)
+z_index = -1
+tile_set = ExtResource("4_1yg8t")

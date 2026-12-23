@@ -88,6 +88,11 @@ material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(-192, 0)
 up_left_arrow = true
 down_left_arrow = true
+path_names = Array[String](["Blade", "TEST"])
+
+[node name="Girotar" parent="." unique_id=206668656 instance=ExtResource("1_e8v85")]
+material = SubResource("CanvasItemMaterial_3iwel")
+position = Vector2(-288, 96)
 
 [node name="Garn" parent="." unique_id=573786157 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")

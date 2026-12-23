@@ -96,7 +96,7 @@ tile_set = ExtResource("4_nivfl")
 [node name="TileMapLayer_black" type="TileMapLayer" parent="." unique_id=1193161970]
 modulate = Color(0, 0, 0, 1)
 z_index = 10
-tile_map_data = PackedByteArray("AAD1/x0AAQADAAMAAAD2/x0AAQADAAMAAAD3/x0AAQADAAMAAAD4/x0AAQADAAMAAAD6/x0AAQADAAMAAAD0/x4AAQADAAMAAAD1/x4AAQADAAQAAAD2/x4AAQADAAQAAAD3/x4AAQADAAQAAAD4/x4AAQADAAQAAAD5/x4AAQADAAMAAAD6/x4AAQADAAQAAAA=")
+tile_map_data = PackedByteArray("AAD1/x0AAQADAAMAAAD2/x0AAQADAAMAAAD3/x0AAQADAAMAAAD4/x0AAQADAAMAAAD6/x0AAQADAAMAAAD0/x4AAQADAAMAAAD1/x4AAQADAAQAAAD2/x4AAQADAAQAAAD3/x4AAQADAAQAAAD4/x4AAQADAAQAAAD5/x4AAQADAAMAAAD6/x4AAQADAAQAAADo/wQAAQAKAAUAAAD3//j/AQAKAAUAAAD0//X/AQAKAAUAAAD7/woAAQAKAAUAAAAKAAgAAQAKAAUAAAAUAAUAAQAKAAUAAAALABMAAQAKAAUAAAA=")
 tile_set = ExtResource("4_nivfl")
 
 [node name="TileMapLayer_black_below" type="TileMapLayer" parent="." unique_id=1898070725]
@@ -321,22 +321,22 @@ nodes = [NodePath("../../old_man")]
 position = Vector2(264, -120)
 
 [node name="water_dripping2" parent="props" unique_id=1539220854 instance=ExtResource("19_8ccxv")]
-position = Vector2(-288, -192)
+position = Vector2(-288, -216)
 
 [node name="water_dripping3" parent="props" unique_id=142518459 instance=ExtResource("19_8ccxv")]
-position = Vector2(480, 192)
+position = Vector2(480, 168)
 
 [node name="water_dripping4" parent="props" unique_id=193318566 instance=ExtResource("19_8ccxv")]
-position = Vector2(-576, 168)
+position = Vector2(-576, 144)
 
 [node name="water_dripping5" parent="props" unique_id=238632618 instance=ExtResource("19_8ccxv")]
-position = Vector2(-120, 312)
+position = Vector2(-120, 288)
 
 [node name="water_dripping6" parent="props" unique_id=1968926889 instance=ExtResource("19_8ccxv")]
-position = Vector2(240, 264)
+position = Vector2(240, 240)
 
 [node name="water_dripping7" parent="props" unique_id=1348599297 instance=ExtResource("19_8ccxv")]
-position = Vector2(-216, -120)
+position = Vector2(-216, -144)
 
 [node name="water_dripping8" parent="props" unique_id=1782532688 instance=ExtResource("19_8ccxv")]
-position = Vector2(264, 528)
+position = Vector2(264, 504)
