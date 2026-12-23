@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://qota78qdnkyd" path="res://battle/actions/action_defend.tscn" id="5_a2bnd"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="6_gtuua"]
 [ext_resource type="PackedScene" uid="uid://mqwwndfj3sls" path="res://battle/actions/action_run.tscn" id="7_l4aop"]
-[ext_resource type="PackedScene" uid="uid://c00bxwkmmfi4m" path="res://familiars/familiar_types/type_beast.tscn" id="8_no3a2"]
+[ext_resource type="PackedScene" uid="uid://dcxwgnv5s6qln" path="res://familiars/familiar_types/type_brutebeast.tscn" id="8_qfbsp"]
 
 [node name="L3girotar" type="Node2D" unique_id=749472024 node_paths=PackedStringArray("type")]
 script = ExtResource("1_qfbsp")
@@ -20,7 +20,7 @@ defense = 5
 speed = 5
 magic = 5
 num_actions = 2
-type = NodePath("TypeBeast")
+type = NodePath("TypeBruteBeast")
 evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
 level = 2
 
@@ -43,4 +43,4 @@ opponent_choice_weight = 0.6
 
 [node name="ActionRun" parent="actions" unique_id=550303292 instance=ExtResource("7_l4aop")]
 
-[node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("8_no3a2")]
+[node name="TypeBruteBeast" parent="." unique_id=696639826 instance=ExtResource("8_qfbsp")]

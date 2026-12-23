@@ -21,7 +21,7 @@ text = Array[String](["DEVIL"])
 [node name="description_1" type="Node" parent="." unique_id=197035765]
 script = ExtResource("2_hhb8x")
 language_map = Array[String](["english"])
-text = Array[String]([" [color=yellow]+1[/color] ENERGY ON [color=red]FEED[/color]"])
+text = Array[String]([" [color=yellow]+2[/color] ENERGY ON [color=red]FEED[/color]"])
 
 [node name="description_2" type="Node" parent="." unique_id=1383882342]
 script = ExtResource("2_hhb8x")

@@ -1,5 +1,5 @@
-Label
 Node
+Label
 Node2D
 AnimatedSprite2D
 AudioStreamPlayer
@@ -12,4 +12,3 @@ Area2D
 AudioStreamPlayer2D
 Sprite2D
 PointLight2D
-RichTextLabel

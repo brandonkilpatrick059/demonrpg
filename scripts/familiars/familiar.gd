@@ -423,6 +423,10 @@ func consume_familiar(familiar : Familiar, exp_multiplier : float = 1.0):
 	var increase_stat : String = familiar.get_stat_increase()
 	var value : int = familiar.get_stat_increase_value()
 	var buff_amount : int = get_consume_buff_amount(increase_stat)
+	var feed_buffs : Array[PostFeedBuff] = type.get_post_feed_buffs()
+	for buff in feed_buffs:
+		var energy_recovery : int = buff.get_energy_back_amt()
+		add_energy(energy_recovery)
 	var final_value : int = value + buff_amount
 	match(increase_stat):
 		"max health":
@@ -569,9 +573,9 @@ func clean_energy_buffs():
 		energy_buffs.erase(null)
 
 func add_energy(energy : int) -> int:
-	clean_energy_buffs()
+	clean_energy_buffs() #remove nulls
 	var add_amount = energy
-	for buff in energy_buffs:
+	for buff in energy_buffs: #buffs that increase energy recovery like mageye
 		if(buff != null):
 			add_amount = buff.apply_buff_energy(add_amount,self)
 	current_energy = current_energy + add_amount

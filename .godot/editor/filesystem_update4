@@ -1,6 +1,4 @@
-res://default_bus_layout.tres
-res://sprites/spritesheets/familiars/L3_minotar.tres
-res://familiars/base/L3_girotar.tscn
+res://familiars/familiar_types/type_devil.tscn
 res://sprites/tile_atlas_interior.tres
 res://sprites/tile_atlas_effects.tres
 res://sprites/tile_atlas_terrain.tres
@@ -66,12 +64,16 @@ res://sprites/spritesheets/familiars/L0_worm.tres
 res://sprites/spritesheets/familiars/L3_volac.tres
 res://sprites/spritesheets/familiars/L2_maleye.tres
 res://sprites/spritesheets/familiars/L3_barbas.tres
+res://sprites/spritesheets/familiars/L3_girotar.tres
 res://sprites/spritesheets/familiars/L3_agares.tres
 res://sprites/spritesheets/familiars/L3_dylith.tres
 res://sprites/spritesheets/familiars/unknown.tres
 res://sprites/spritesheets/familiars/L3_thuros.tres
 res://sprites/spritesheets/familiars/L3_gorgon.tres
+res://sprites/spritesheets/familiars/L3_minotar.tres
 res://sprites/spritesheets/familiars/L2_hound.tres
-res://sprites/spritesheets/familiars/L3_girotar.tres
-res://grimoire/familiar_roster.tscn
-res://grimoire/evol_trees/vessel_evol_tree.tscn
+res://scripts/locations/zone_manager.gd
+res://familiars/familiar_types/type_brutebeast.tscn
+res://scripts/familiars/familiar.gd
+res://familiars/base/L3_girotar.tscn
+res://battle/battle_system_sandbox.tscn
