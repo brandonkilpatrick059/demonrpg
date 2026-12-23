@@ -77,3 +77,4 @@ res://familiars/familiar_types/type_brutebeast.tscn
 res://scripts/familiars/familiar.gd
 res://familiars/base/L3_girotar.tscn
 res://battle/battle_system_sandbox.tscn
+res://locations/zone_manager_test.tscn
