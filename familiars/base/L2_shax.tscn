@@ -8,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://bqqcssxtldqrg" path="res://battle/actions/action_stab.tscn" id="6_q316e"]
 [ext_resource type="PackedScene" uid="uid://mqwwndfj3sls" path="res://battle/actions/action_run.tscn" id="7_ytd8o"]
 [ext_resource type="PackedScene" uid="uid://c00bxwkmmfi4m" path="res://familiars/familiar_types/type_beast.tscn" id="8_ffhtu"]
+[ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="9_nuwxe"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="10_q316e"]
 
 [node name="L2shax" type="Node2D" unique_id=749472024 node_paths=PackedStringArray("type")]
 script = ExtResource("1_0cws7")
@@ -45,3 +47,30 @@ opponent_choice_weight = 0.6
 [node name="ActionRun" parent="actions" unique_id=550303292 instance=ExtResource("7_ytd8o")]
 
 [node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("8_ffhtu")]
+
+[node name="evolutions" type="Node" parent="." unique_id=1298700708]
+
+[node name="girotar" type="Node" parent="evolutions" unique_id=1712903334 node_paths=PackedStringArray("path_text")]
+script = ExtResource("9_nuwxe")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_girotar.tscn"
+plus_attack = 2
+plus_magic = 8
+
+[node name="path_text" type="Node" parent="evolutions/girotar" unique_id=10143074]
+script = ExtResource("10_q316e")
+language_map = Array[String](["english"])
+text = Array[String](["Path of the Blade"])
+
+[node name="dyros" type="Node" parent="evolutions" unique_id=1043147310 node_paths=PackedStringArray("path_text")]
+script = ExtResource("9_nuwxe")
+path_text = NodePath("path_text")
+new_base_path = "res://familiars/base/L3_dyros.tscn"
+plus_attack = 2
+plus_speed = 8
+plus_num_acts = 1
+
+[node name="path_text" type="Node" parent="evolutions/dyros" unique_id=507556563]
+script = ExtResource("10_q316e")
+language_map = Array[String](["english"])
+text = Array[String](["Path of the Eagle"])

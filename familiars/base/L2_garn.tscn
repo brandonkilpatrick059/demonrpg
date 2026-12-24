@@ -67,7 +67,7 @@ text = Array[String](["Path of the Ox"])
 [node name="thuros" type="Node" parent="evolutions" unique_id=1968852758 node_paths=PackedStringArray("path_text")]
 script = ExtResource("9_8hmwl")
 path_text = NodePath("path_text")
-new_base_path = "res://familiars/base/L2_garn.tscn"
+new_base_path = "res://familiars/base/L3_thuros.tscn"
 plus_attack = 5
 plus_defense = 5
 plus_num_acts = 1
