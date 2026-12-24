@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dtugdh376j5te"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_3uq3f"]
+[ext_resource type="AudioStream" uid="uid://dwsr4t8ydmprb" path="res://audio/music/battle_1.ogg" id="2_lrifn"]
+[ext_resource type="PackedScene" uid="uid://c8d0cjx0820qa" path="res://familiars/base/L2_hound.tscn" id="3_lrifn"]
+
+[node name="four_hounds" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_3uq3f")
+opponents = [NodePath("L2hound"), NodePath("L2hound2"), NodePath("L2hound3"), NodePath("L2hound4")]
+music = ExtResource("2_lrifn")
+can_escape = false
+
+[node name="L2hound" parent="." unique_id=2025998125 instance=ExtResource("3_lrifn")]
+max_hp = 50
+current_hp = 50
+attack = 10
+action_cadence_0 = Array[String](["BITE", "SLICE", "BITE", "FEED"])
+
+[node name="L2hound2" parent="." unique_id=1546505133 instance=ExtResource("3_lrifn")]
+max_hp = 50
+current_hp = 50
+attack = 10
+action_cadence_0 = Array[String](["BITE", "BITE", "FEED", "SLICE"])
+
+[node name="L2hound3" parent="." unique_id=207864727 instance=ExtResource("3_lrifn")]
+max_hp = 50
+current_hp = 50
+attack = 10
+action_cadence_0 = Array[String](["BITE", "FEED", "SLICE", "BITE"])
+
+[node name="L2hound4" parent="." unique_id=1752184506 instance=ExtResource("3_lrifn")]
+max_hp = 50
+current_hp = 50
+attack = 10
+action_cadence_0 = Array[String](["FEED", "SLICE", "BITE", "BITE"])

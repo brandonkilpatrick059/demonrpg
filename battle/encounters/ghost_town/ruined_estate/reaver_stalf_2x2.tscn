@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c3c5qobg46ewg"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_cabfe"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_arbe2"]
+[ext_resource type="PackedScene" uid="uid://chd5ugll25mm6" path="res://familiars/base/L2_stalf.tscn" id="3_luew5"]
+[ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="4_cabfe"]
+
+[node name="reaver_stalf_2x2" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_cabfe")
+opponents = [NodePath("L2stalf"), NodePath("L2stalf2"), NodePath("L2reaver"), NodePath("L2reaver2")]
+music = ExtResource("2_arbe2")
+can_escape = false
+
+[node name="L2stalf" parent="." unique_id=2121275838 instance=ExtResource("3_luew5")]
+max_hp = 60
+current_hp = 60
+attack = 8
+magic = 15
+action_cadence_0 = Array[String](["ATTACK", "FIRE", "EVIL EYE", "FIRE"])
+
+[node name="L2stalf2" parent="." unique_id=1623234508 instance=ExtResource("3_luew5")]
+max_hp = 60
+current_hp = 60
+attack = 8
+magic = 15
+action_cadence_0 = Array[String](["ATTACK", "FIRE", "EVIL EYE", "FIRE"])
+
+[node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("4_cabfe")]
+max_hp = 50
+current_hp = 50
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])
+
+[node name="L2reaver2" parent="." unique_id=516369183 instance=ExtResource("4_cabfe")]
+max_hp = 50
+current_hp = 50
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])

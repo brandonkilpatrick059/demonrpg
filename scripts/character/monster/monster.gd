@@ -1,6 +1,7 @@
 class_name Monster extends Area2D
 
 @export var encounter : PackedScene
+@export var multi_encounter : Array[PackedScene] = []
 @export var wander_wait_min : float = 2.0
 @export var wander_wait_max : float = 8.0
 @export var sprite_frames : SpriteFrames = null
@@ -179,7 +180,13 @@ func _on_body_entered(body: Node2D) -> void:
 	if(active && body.is_in_group("player") && charging):
 		var player : Player = body
 		if(player.is_active() and not player.fader_is_fading() and not player.input_is_frozen()):
-			var new_encounter : Encounter = encounter.instantiate()
+			var new_encounter : Encounter
+			if(multi_encounter.size() == 0):
+				new_encounter = encounter.instantiate()
+			else:
+				var random_index : int = randi_range(0,multi_encounter.size()-1)
+				var encounter_scene : PackedScene = multi_encounter[random_index]
+				new_encounter = encounter_scene.instantiate()
 			player.start_encounter(new_encounter)
 			$Timer.start(3.0)
 			fade_in()

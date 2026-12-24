@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b4m00tv3bs7up"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_dwk6g"]
+[ext_resource type="AudioStream" uid="uid://dwsr4t8ydmprb" path="res://audio/music/battle_1.ogg" id="2_tl43q"]
+[ext_resource type="PackedScene" uid="uid://ciesw2yn6431o" path="res://familiars/base/L3_thuros.tscn" id="3_dwk6g"]
+
+[node name="one_thuros" type="Node2D" unique_id=1613970360 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_dwk6g")
+opponents = [NodePath("L3thuros")]
+music = ExtResource("2_tl43q")
+can_escape = false
+
+[node name="L3thuros" parent="." unique_id=1722867992 instance=ExtResource("3_dwk6g")]
+max_hp = 80
+current_hp = 80
+attack = 15
+defense = 20
+speed = 8
+action_cadence_0 = Array[String](["ATTACK", "BLOCK", "ATTACK", "ATTACK", "BLOCK", "STAB"])

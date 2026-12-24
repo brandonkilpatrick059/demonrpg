@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://csxt34xj6j7j1"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_65vdd"]
+[ext_resource type="AudioStream" uid="uid://dwsr4t8ydmprb" path="res://audio/music/battle_1.ogg" id="2_2gx25"]
+[ext_resource type="PackedScene" uid="uid://ciesw2yn6431o" path="res://familiars/base/L3_thuros.tscn" id="3_sowjg"]
+[ext_resource type="PackedScene" uid="uid://bvd7qbovoofww" path="res://familiars/base/L3_barbas.tscn" id="4_2gx25"]
+
+[node name="thuros_barbas" type="Node2D" unique_id=1613970360 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_65vdd")
+opponents = [NodePath("L3thuros"), NodePath("L3thuros2"), NodePath("L3barbas")]
+music = ExtResource("2_2gx25")
+can_escape = false
+
+[node name="L3thuros" parent="." unique_id=1722867992 instance=ExtResource("3_sowjg")]
+max_hp = 80
+current_hp = 80
+attack = 15
+defense = 20
+speed = 8
+action_cadence_0 = Array[String](["ATTACK", "BLOCK", "ATTACK", "ATTACK", "BLOCK", "STAB"])
+
+[node name="L3thuros2" parent="." unique_id=656607875 instance=ExtResource("3_sowjg")]
+max_hp = 80
+current_hp = 80
+attack = 15
+defense = 20
+speed = 8
+action_cadence_0 = Array[String](["ATTACK", "BLOCK", "ATTACK", "ATTACK", "BLOCK", "STAB"])
+
+[node name="L3barbas" parent="." unique_id=888126814 instance=ExtResource("4_2gx25")]
+max_hp = 60
+current_hp = 60
+attack = 10
+magic = 15
+action_cadence_0 = Array[String](["ATTACK", "SLICE", "ATTACK", "FIRE", "EVIL EYE", "ATTACK"])

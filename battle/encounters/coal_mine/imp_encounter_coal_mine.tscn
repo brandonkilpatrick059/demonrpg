@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bxuiyspxppxri"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_nlouw"]
+[ext_resource type="AudioStream" uid="uid://dwsr4t8ydmprb" path="res://audio/music/battle_1.ogg" id="2_yfjoh"]
+[ext_resource type="PackedScene" uid="uid://dgil6lq8m0otl" path="res://familiars/base/L1_imp.tscn" id="3_4fugu"]
+
+[node name="ImpEncounter" type="Node2D" unique_id=1613970360 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_nlouw")
+opponents = [NodePath("L1imp")]
+music = ExtResource("2_yfjoh")
+can_escape = false
+
+[node name="L1imp" parent="." unique_id=2120251354 instance=ExtResource("3_4fugu")]
+max_hp = 100
+current_hp = 100
+speed = 10
+magic = 40
+action_cadence_0 = Array[String](["SHIELD", "EVIL EYE", "SUMMON", "SHIELD", "EVIL EYE", "SUMMON", "SHIELD", "EVIL EYE"])
+action_cadence_1 = Array[String](["SHIELD", "EVIL EYE", "SUMMON", "SHIELD", "EVIL EYE", "SUMMON", "SHIELD", "HEAL"])
+action_cadence_2 = Array[String](["SHIELD", "EVIL EYE", "SUMMON", "SHIELD", "EVIL EYE", "SUMMON", "SHIELD", "FEED"])

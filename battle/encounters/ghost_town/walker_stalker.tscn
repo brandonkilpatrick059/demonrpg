@@ -4,10 +4,11 @@
 [ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_xsxqv"]
 [ext_resource type="PackedScene" uid="uid://5cl0snotsklx" path="res://familiars/base/L1_walker.tscn" id="3_ghf2o"]
 [ext_resource type="PackedScene" uid="uid://b027l1myrvvxx" path="res://familiars/base/L2_stalker.tscn" id="4_irfcv"]
+[ext_resource type="PackedScene" uid="uid://cno3ohvy65hc8" path="res://familiars/base/L1_scryer.tscn" id="5_xsxqv"]
 
 [node name="walker_scryer" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
 script = ExtResource("1_irfcv")
-opponents = [NodePath("L1walker"), NodePath("L1walker2"), NodePath("L2stalker")]
+opponents = [NodePath("L1walker"), NodePath("L1walker2"), NodePath("L2stalker"), NodePath("L1scryer")]
 music = ExtResource("2_xsxqv")
 
 [node name="L1walker" parent="." unique_id=2120251354 instance=ExtResource("3_ghf2o")]
@@ -33,3 +34,9 @@ max_hp = 60
 current_hp = 60
 magic = 10
 action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "BLIGHT", "FEED", "SILENCE", "SILENCE"])
+
+[node name="L1scryer" parent="." unique_id=1934228581 instance=ExtResource("5_xsxqv")]
+max_hp = 60
+current_hp = 60
+magic = 12
+action_cadence_0 = Array[String](["WITHER"])

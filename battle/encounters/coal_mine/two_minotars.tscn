@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bkqd5xmjbtcdd"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_rjppb"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_00tdk"]
+[ext_resource type="PackedScene" uid="uid://dphokbamjc8h2" path="res://familiars/base/L3_minotar.tscn" id="3_rjppb"]
+
+[node name="two_minotars" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_rjppb")
+opponents = [NodePath("L3minotar"), NodePath("L3minotar2")]
+music = ExtResource("2_00tdk")
+can_escape = false
+
+[node name="L3minotar" parent="." unique_id=350619396 instance=ExtResource("3_rjppb")]
+max_hp = 80
+current_hp = 80
+attack = 15
+defense = 20
+action_cadence_0 = Array[String](["ATTACK", "ATTACK", "BLOCK", "STAB", "ATTACK", "BLOCK"])
+action_cadence_1 = Array[String](["BLOCK", "ATTACK", "ATTACK", "DEFLECT", "ATTACK", "ATTACK"])
+
+[node name="L3minotar2" parent="." unique_id=1613840112 instance=ExtResource("3_rjppb")]
+max_hp = 80
+current_hp = 80
+attack = 15
+defense = 20
+action_cadence_0 = Array[String](["ATTACK", "ATTACK", "BLOCK", "STAB", "ATTACK", "BLOCK"])
+action_cadence_1 = Array[String](["BLOCK", "ATTACK", "ATTACK", "DEFLECT", "ATTACK", "ATTACK"])

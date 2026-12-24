@@ -44,6 +44,7 @@
 [ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="37_h3wx6"]
 [ext_resource type="PackedScene" uid="uid://cdw07jo5n38uk" path="res://battle/encounters/ghost_town/two_wraiths.tscn" id="38_w2q8d"]
 [ext_resource type="SpriteFrames" uid="uid://b225dtvrgun2k" path="res://sprites/spritesheets/monsters/shade_monster_4.tres" id="39_h3wx6"]
+[ext_resource type="PackedScene" uid="uid://cjydf4p60flh5" path="res://battle/encounters/ghost_town/ruined_estate/wraith_ghost.tscn" id="44_q45no"]
 [ext_resource type="Script" uid="uid://b688cwvrpugwh" path="res://scripts/utility/script_area.gd" id="45_3k4hr"]
 [ext_resource type="Script" uid="uid://d226twibnsv4w" path="res://scripts/utility/run_scripts/run_gate.gd" id="46_e72uc"]
 [ext_resource type="Script" uid="uid://bfoibrdm085gj" path="res://scripts/utility/run_scripts/play_sound.gd" id="47_ptxhe"]
@@ -1446,10 +1447,10 @@ step_time_secs = 0.3
 
 [node name="encounters" type="Node2D" parent="." unique_id=2101505560]
 
-[node name="ShadeMonster_wraiths6" parent="encounters" unique_id=1771857361 instance=ExtResource("37_h3wx6")]
+[node name="ShadeMonster_wraith_ghost3" parent="encounters" unique_id=1771857361 instance=ExtResource("37_h3wx6")]
 z_index = 2
 position = Vector2(1584, 2424)
-encounter = ExtResource("38_w2q8d")
+encounter = ExtResource("44_q45no")
 sprite_frames = ExtResource("39_h3wx6")
 
 [node name="ShadeMonster_wraiths" parent="encounters" unique_id=331820355 instance=ExtResource("37_h3wx6")]
@@ -1458,10 +1459,10 @@ position = Vector2(936, 2064)
 encounter = ExtResource("38_w2q8d")
 sprite_frames = ExtResource("39_h3wx6")
 
-[node name="ShadeMonster_wraiths3" parent="encounters" unique_id=996902140 instance=ExtResource("37_h3wx6")]
+[node name="ShadeMonster_wraith_ghost" parent="encounters" unique_id=996902140 instance=ExtResource("37_h3wx6")]
 z_index = 2
 position = Vector2(1632, 1512)
-encounter = ExtResource("38_w2q8d")
+encounter = ExtResource("44_q45no")
 sprite_frames = ExtResource("39_h3wx6")
 
 [node name="ShadeMonster_wraiths2" parent="encounters" unique_id=1964063789 instance=ExtResource("37_h3wx6")]
@@ -1476,10 +1477,10 @@ position = Vector2(1320, 1536)
 encounter = ExtResource("38_w2q8d")
 sprite_frames = ExtResource("39_h3wx6")
 
-[node name="ShadeMonster_wraiths5" parent="encounters" unique_id=425511279 instance=ExtResource("37_h3wx6")]
+[node name="ShadeMonster_wraith_ghost2" parent="encounters" unique_id=425511279 instance=ExtResource("37_h3wx6")]
 z_index = 2
 position = Vector2(1560, 2088)
-encounter = ExtResource("38_w2q8d")
+encounter = ExtResource("44_q45no")
 sprite_frames = ExtResource("39_h3wx6")
 
 [node name="interactable_area_gate" type="Area2D" parent="." unique_id=2015488251 node_paths=PackedStringArray("run_scripts") groups=["interactable"]]
@@ -1540,7 +1541,6 @@ gamestate_name = "SHARP_FANG_BALCONY"
 item = NodePath("EquipItemSharpFang")
 
 [node name="EquipItemSharpFang" parent="item_pickups/EquipItemPickup_sharp_fang" unique_id=979938698 instance=ExtResource("52_r3xvr")]
-path_to_self = "res://equip_items/equip_item_sharp_fang.tscn"
 
 [node name="EquipItemPickup_iron_cross" parent="item_pickups" unique_id=2068209125 node_paths=PackedStringArray("item") instance=ExtResource("51_umej4")]
 z_index = 2

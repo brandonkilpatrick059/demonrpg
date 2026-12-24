@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://b7lig3c3plh2t"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_pvu2f"]
+[ext_resource type="AudioStream" uid="uid://dwsr4t8ydmprb" path="res://audio/music/battle_1.ogg" id="2_pe4b3"]
+[ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="4_7jwkp"]
+
+[node name="4_reavers" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_pvu2f")
+opponents = [NodePath("L2reaver3"), NodePath("L2reaver4"), NodePath("L2reaver"), NodePath("L2reaver2")]
+music = ExtResource("2_pe4b3")
+can_escape = false
+
+[node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("4_7jwkp")]
+max_hp = 50
+current_hp = 50
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])
+
+[node name="L2reaver2" parent="." unique_id=516369183 instance=ExtResource("4_7jwkp")]
+max_hp = 50
+current_hp = 50
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])
+
+[node name="L2reaver3" parent="." unique_id=1491540363 instance=ExtResource("4_7jwkp")]
+max_hp = 50
+current_hp = 50
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])
+
+[node name="L2reaver4" parent="." unique_id=1404311219 instance=ExtResource("4_7jwkp")]
+max_hp = 50
+current_hp = 50
+attack = 15
+speed = 8
+action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])

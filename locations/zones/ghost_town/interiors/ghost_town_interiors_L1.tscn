@@ -24,13 +24,12 @@
 [ext_resource type="PackedScene" uid="uid://di12j3ry3m6m2" path="res://mechanism/shelf_gate.tscn" id="20_g2h45"]
 [ext_resource type="Script" uid="uid://cfnev2ya653it" path="res://scripts/utility/ready_run_scripts.gd" id="20_ukj4j"]
 [ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="23_t3xoq"]
-[ext_resource type="PackedScene" uid="uid://s6bftvancghb" path="res://battle/encounters/ghost_town/walker_stalf.tscn" id="24_nwvyl"]
 [ext_resource type="PackedScene" uid="uid://bdjob42clmg2b" path="res://battle/encounters/ghost_town/gorith_martyr.tscn" id="24_s4glu"]
 [ext_resource type="SpriteFrames" uid="uid://0niuxcdvgobh" path="res://sprites/spritesheets/monsters/shade_monster_martyr.tres" id="25_dai7j"]
-[ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="25_e4asu"]
-[ext_resource type="PackedScene" uid="uid://dghcn6ea4r6gu" path="res://battle/encounters/ghost_town/garn_reaver_scryer.tscn" id="26_dai7j"]
+[ext_resource type="PackedScene" uid="uid://dghcn6ea4r6gu" path="res://battle/encounters/ghost_town/garn_reaver.tscn" id="26_dai7j"]
 [ext_resource type="PackedScene" uid="uid://cfsbh1v3m3eh0" path="res://battle/encounters/ghost_town/walker_byle.tscn" id="26_nwvyl"]
 [ext_resource type="Script" uid="uid://jmycwf28f4i8" path="res://scripts/interface/altar.gd" id="27_fwl25"]
+[ext_resource type="PackedScene" uid="uid://dslgdul1acjoc" path="res://battle/encounters/ghost_town/walker_stalker.tscn" id="28_cmbnm"]
 [ext_resource type="Texture2D" uid="uid://l77vpgovl8o0" path="res://sprites/props/exterior/altar.png" id="28_csypn"]
 [ext_resource type="PackedScene" uid="uid://0vkyde2rl1nk" path="res://utility/location_text.tscn" id="29_csypn"]
 [ext_resource type="PackedScene" uid="uid://cam847702142m" path="res://monsters/damned.tscn" id="31_52klf"]
@@ -989,77 +988,77 @@ nodes = [NodePath("../../interactable_area_bookshelf")]
 
 [node name="encounters" type="Node2D" parent="." unique_id=1539633035]
 
-[node name="ShadeMonster_gorith_martyr" parent="encounters" unique_id=331820355 instance=ExtResource("23_t3xoq")]
+[node name="ShadeMonster_multi_encounter" parent="encounters" unique_id=1034126645 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(552, 120)
-encounter = ExtResource("24_s4glu")
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
 sprite_frames = ExtResource("25_dai7j")
 
-[node name="ShadeMonster_gorith_martyr2" parent="encounters" unique_id=342053702 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-504, -1008)
-encounter = ExtResource("24_s4glu")
-sprite_frames = ExtResource("25_dai7j")
-
-[node name="ShadeMonster_gorith_martyr3" parent="encounters" unique_id=1338664030 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-432, -2232)
-encounter = ExtResource("24_s4glu")
-sprite_frames = ExtResource("25_dai7j")
-
-[node name="ShadeMonster_carn_reaver_scryer" parent="encounters" unique_id=2055913185 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-384, -1656)
-encounter = ExtResource("26_dai7j")
-sprite_frames = ExtResource("25_dai7j")
-
-[node name="ShadeMonster_carn_reaver_scryer4" parent="encounters" unique_id=669039056 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-360, -2784)
-encounter = ExtResource("26_dai7j")
-sprite_frames = ExtResource("25_dai7j")
-
-[node name="ShadeMonster_carn_reaver_scryer2" parent="encounters" unique_id=1078764786 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(432, -432)
-encounter = ExtResource("26_dai7j")
-sprite_frames = ExtResource("25_dai7j")
-
-[node name="ShadeMonster_walker_scryer7" parent="encounters" unique_id=813707155 instance=ExtResource("23_t3xoq")]
+[node name="ShadeMonster_multi_encounter2" parent="encounters" unique_id=331820355 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(48, 168)
-encounter = ExtResource("24_nwvyl")
-sprite_frames = ExtResource("25_e4asu")
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
 
-[node name="ShadeMonster_walker_scryer2" parent="encounters" unique_id=1067802119 instance=ExtResource("23_t3xoq")]
+[node name="ShadeMonster_multi_encounter3" parent="encounters" unique_id=1783468006 instance=ExtResource("23_t3xoq")]
 z_index = 2
-position = Vector2(360, -1632)
-encounter = ExtResource("24_nwvyl")
-sprite_frames = ExtResource("25_e4asu")
+position = Vector2(432, -432)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
 
-[node name="ShadeMonster_walker_scryer3" parent="encounters" unique_id=327828869 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-72, -1656)
-encounter = ExtResource("24_nwvyl")
-sprite_frames = ExtResource("25_e4asu")
-
-[node name="ShadeMonster_walker_byle6" parent="encounters" unique_id=1304239402 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-432, -2760)
-encounter = ExtResource("26_nwvyl")
-sprite_frames = ExtResource("25_e4asu")
-
-[node name="ShadeMonster_walker_byle5" parent="encounters" unique_id=869148229 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-456, -2160)
-encounter = ExtResource("26_nwvyl")
-sprite_frames = ExtResource("25_e4asu")
-
-[node name="ShadeMonster_walker_byle2" parent="encounters" unique_id=839909435 instance=ExtResource("23_t3xoq")]
+[node name="ShadeMonster_multi_encounter4" parent="encounters" unique_id=1301597176 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(72, -456)
-encounter = ExtResource("26_nwvyl")
-sprite_frames = ExtResource("25_e4asu")
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter5" parent="encounters" unique_id=1907331239 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(-504, -1008)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter6" parent="encounters" unique_id=786308600 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(-72, -1656)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter7" parent="encounters" unique_id=1464380255 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(-384, -1656)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter8" parent="encounters" unique_id=1092709001 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(360, -1632)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter9" parent="encounters" unique_id=1092935773 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(-456, -2160)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter10" parent="encounters" unique_id=970457104 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(-432, -2232)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter11" parent="encounters" unique_id=374513670 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(-432, -2760)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
+
+[node name="ShadeMonster_multi_encounter12" parent="encounters" unique_id=372129983 instance=ExtResource("23_t3xoq")]
+z_index = 2
+position = Vector2(-360, -2784)
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+sprite_frames = ExtResource("25_dai7j")
 
 [node name="monster_fence" type="StaticBody2D" parent="." unique_id=326799641]
 collision_layer = 16

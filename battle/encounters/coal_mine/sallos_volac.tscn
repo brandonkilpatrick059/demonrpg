@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://yxubbphfjlnk"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_uosyu"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_suy4v"]
+[ext_resource type="PackedScene" uid="uid://dnrbnnbfbm67h" path="res://familiars/base/L3_sallos.tscn" id="4_3llbg"]
+[ext_resource type="PackedScene" uid="uid://bmujoy3hf6dor" path="res://familiars/base/L3_volac.tscn" id="4_uosyu"]
+
+[node name="reaver_sallos" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_uosyu")
+opponents = [NodePath("L3sallos"), NodePath("L3sallos2"), NodePath("L3volac")]
+music = ExtResource("2_suy4v")
+can_escape = false
+
+[node name="L3sallos" parent="." unique_id=2121275838 instance=ExtResource("4_3llbg")]
+max_hp = 70
+current_hp = 70
+speed = 8
+magic = 15
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "FIRE", "FIRE"])
+action_cadence_1 = Array[String](["BLIGHT", "SICKEN", "BLIGHT", "BLIGHT", "FIRE", "SICKEN"])
+action_cadence_2 = Array[String](["FIRE", "FIRE", "BLIGHT", "BLIGHT", "BLIND", "SICKEN"])
+
+[node name="L3sallos2" parent="." unique_id=432879535 instance=ExtResource("4_3llbg")]
+max_hp = 70
+current_hp = 70
+speed = 8
+magic = 15
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "FIRE"])
+action_cadence_1 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "BLIGHT", "EVIL EYE", "SICKEN"])
+action_cadence_2 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "BLIGHT", "EVIL EYE", "SICKEN"])
+
+[node name="L3volac" parent="." unique_id=1170432072 instance=ExtResource("4_uosyu")]
+max_hp = 80
+current_hp = 80
+speed = 10
+magic = 20
+action_cadence_0 = Array[String](["LIGHT", "HEAL", "BLIGHT"])

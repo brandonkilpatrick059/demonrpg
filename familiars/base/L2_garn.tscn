@@ -69,7 +69,6 @@ script = ExtResource("9_8hmwl")
 path_text = NodePath("path_text")
 new_base_path = "res://familiars/base/L3_thuros.tscn"
 plus_attack = 5
-plus_defense = 5
 plus_num_acts = 1
 
 [node name="path_text" type="Node" parent="evolutions/thuros" unique_id=643797546]

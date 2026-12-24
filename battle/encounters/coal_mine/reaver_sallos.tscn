@@ -38,5 +38,5 @@ current_hp = 70
 speed = 8
 magic = 15
 action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "FIRE"])
-action_cadence_1 = Array[String](["BLIGHT", "BLIND", "EVIL EYE", "SICKEN"])
-action_cadence_2 = Array[String](["BLIGHT", "BLIND", "EVIL EYE", "SICKEN"])
+action_cadence_1 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "BLIGHT", "EVIL EYE", "SICKEN"])
+action_cadence_2 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "BLIGHT", "EVIL EYE", "SICKEN"])

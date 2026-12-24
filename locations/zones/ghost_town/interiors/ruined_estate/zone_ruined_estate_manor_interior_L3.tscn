@@ -21,7 +21,11 @@
 [ext_resource type="Texture2D" uid="uid://c6jnntedi6fe4" path="res://sprites/props/effects/window_light_thin.png" id="17_ffyr7"]
 [ext_resource type="PackedScene" uid="uid://dytdodqvv1pso" path="res://battle/encounters/ghost_town/ruined_estate/two_wraiths_45hp.tscn" id="18_05uvy"]
 [ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="19_wyv6e"]
-[ext_resource type="PackedScene" uid="uid://dslgdul1acjoc" path="res://battle/encounters/ghost_town/walker_stalker.tscn" id="21_05uvy"]
+[ext_resource type="SpriteFrames" uid="uid://b225dtvrgun2k" path="res://sprites/spritesheets/monsters/shade_monster_4.tres" id="20_wn7qq"]
+[ext_resource type="PackedScene" uid="uid://cjydf4p60flh5" path="res://battle/encounters/ghost_town/ruined_estate/wraith_ghost.tscn" id="21_wn7qq"]
+[ext_resource type="PackedScene" uid="uid://deojlryamdcv2" path="res://battle/encounters/ghost_town/ruined_estate/3_stalf_byle.tscn" id="21_wyv6e"]
+[ext_resource type="PackedScene" uid="uid://c3c5qobg46ewg" path="res://battle/encounters/ghost_town/ruined_estate/reaver_stalf_2x2.tscn" id="24_gpcif"]
+[ext_resource type="PackedScene" uid="uid://b7lig3c3plh2t" path="res://battle/encounters/ghost_town/ruined_estate/4_reavers.tscn" id="25_cv6hr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86vw7"]
 size = Vector2(24, 24)
@@ -617,30 +621,30 @@ offset = Vector2(12, 4)
 z_index = 2
 position = Vector2(192, 216)
 encounter = ExtResource("18_05uvy")
-sprite_frames = ExtResource("19_wyv6e")
+sprite_frames = ExtResource("20_wn7qq")
 
-[node name="ShadeMonster_two_wraiths_46" parent="encounters" unique_id=1135409395 instance=ExtResource("17_dpptv")]
+[node name="ShadeMonster_wraith_ghost" parent="encounters" unique_id=1135409395 instance=ExtResource("17_dpptv")]
 z_index = 2
 position = Vector2(-264, 216)
-encounter = ExtResource("18_05uvy")
-sprite_frames = ExtResource("19_wyv6e")
+encounter = ExtResource("21_wn7qq")
+sprite_frames = ExtResource("20_wn7qq")
 
-[node name="ShadeMonster_walker_stalker" parent="encounters" unique_id=1161107267 instance=ExtResource("17_dpptv")]
+[node name="ShadeMonster_3_stalf_byle" parent="encounters" unique_id=1161107267 instance=ExtResource("17_dpptv")]
 z_index = 2
 position = Vector2(264, -24)
-encounter = ExtResource("21_05uvy")
+encounter = ExtResource("21_wyv6e")
 sprite_frames = ExtResource("19_wyv6e")
 
-[node name="ShadeMonster_walker_stalker2" parent="encounters" unique_id=1694512633 instance=ExtResource("17_dpptv")]
+[node name="ShadeMonster_reaver_stalf" parent="encounters" unique_id=2062859111 instance=ExtResource("17_dpptv")]
 z_index = 2
-position = Vector2(-24, 240)
-encounter = ExtResource("21_05uvy")
+position = Vector2(24, 288)
+encounter = ExtResource("24_gpcif")
 sprite_frames = ExtResource("19_wyv6e")
 
-[node name="ShadeMonster_walker_stalker3" parent="encounters" unique_id=955648473 instance=ExtResource("17_dpptv")]
+[node name="ShadeMonster_4_reavers" parent="encounters" unique_id=1205640655 instance=ExtResource("17_dpptv")]
 z_index = 2
-position = Vector2(96, 288)
-encounter = ExtResource("21_05uvy")
+position = Vector2(-72, -24)
+encounter = ExtResource("25_cv6hr")
 sprite_frames = ExtResource("19_wyv6e")
 
 [node name="monster_fence" type="StaticBody2D" parent="." unique_id=113849474]

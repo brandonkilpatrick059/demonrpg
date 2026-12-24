@@ -2,9 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://d1yksn1grty30" path="res://battle/battle_system.tscn" id="1_13ec6"]
 [ext_resource type="AudioStream" uid="uid://deysb4q75hgex" path="res://audio/music/drone_2.ogg" id="2_k5gt0"]
-[ext_resource type="PackedScene" uid="uid://bx34gtoqoco5k" path="res://familiars/base/L0_worm.tscn" id="3_xl0jl"]
+[ext_resource type="PackedScene" uid="uid://dnrbnnbfbm67h" path="res://familiars/base/L3_sallos.tscn" id="3_utd3o"]
+[ext_resource type="PackedScene" uid="uid://bmujoy3hf6dor" path="res://familiars/base/L3_volac.tscn" id="4_2a837"]
 [ext_resource type="PackedScene" uid="uid://cu54uqa8cihqw" path="res://familiars/base/L3_girotar.tscn" id="4_utd3o"]
 [ext_resource type="SpriteFrames" uid="uid://cjne1hkkbeurl" path="res://sprites/spritesheets/player/player_body.tres" id="5_ogmts"]
+[ext_resource type="PackedScene" uid="uid://dx0p2e82fwrn2" path="res://familiars/base/L3_moloch.tscn" id="6_2a837"]
 [ext_resource type="PackedScene" uid="uid://bfr1438c6fbr0" path="res://player/player.tscn" id="6_f717y"]
 [ext_resource type="Texture2D" uid="uid://wsecgsub2ytg" path="res://sprites/effects/mist_2.png" id="8_143nw"]
 [ext_resource type="Script" uid="uid://c8nsbo4604d1a" path="res://utility/wobble.gd" id="9_1nvlj"]
@@ -30,27 +32,54 @@ shader_parameter/slant = 4.7499999933364734e-08
 
 [node name="BattleSystem" parent="." unique_id=883968846 node_paths=PackedStringArray("opponent_familiars", "player_familiars") instance=ExtResource("1_13ec6")]
 position = Vector2(160, 90)
-opponent_familiars = [NodePath("opponents/L0Worm"), NodePath("opponents/L0Worm2"), NodePath("opponents/L0Worm3"), NodePath("opponents/L0Worm4")]
-player_familiars = [NodePath("player/L3girotar")]
+opponent_familiars = [NodePath("opponents/L3sallos"), NodePath("opponents/L3sallos2"), NodePath("opponents/L3volac")]
+player_familiars = [NodePath("player/L3girotar"), NodePath("player/L3girotar2"), NodePath("player/L3moloch")]
 music = ExtResource("2_k5gt0")
 is_sandbox = true
 
 [node name="opponents" type="Node2D" parent="BattleSystem" unique_id=1490793808]
 
-[node name="L0Worm" parent="BattleSystem/opponents" unique_id=2025998125 instance=ExtResource("3_xl0jl")]
+[node name="L3sallos" parent="BattleSystem/opponents" unique_id=2121275838 instance=ExtResource("3_utd3o")]
+max_hp = 70
+current_hp = 70
+speed = 8
+magic = 15
+action_cadence_0 = Array[String](["FIRE", "FIRE", "FIRE", "FIRE"])
+action_cadence_1 = Array[String](["BLIGHT", "SICKEN", "BLIGHT", "BLIGHT", "FIRE", "SICKEN"])
+action_cadence_2 = Array[String](["FIRE", "FIRE", "BLIGHT", "BLIGHT", "BLIND", "SICKEN"])
 
-[node name="L0Worm2" parent="BattleSystem/opponents" unique_id=557250253 instance=ExtResource("3_xl0jl")]
+[node name="L3sallos2" parent="BattleSystem/opponents" unique_id=495763259 instance=ExtResource("3_utd3o")]
+max_hp = 70
+current_hp = 70
+speed = 8
+magic = 15
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "FIRE"])
+action_cadence_1 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "BLIGHT", "EVIL EYE", "SICKEN"])
+action_cadence_2 = Array[String](["BLIGHT", "BLIGHT", "EVIL EYE", "BLIGHT", "EVIL EYE", "SICKEN"])
 
-[node name="L0Worm3" parent="BattleSystem/opponents" unique_id=1945225660 instance=ExtResource("3_xl0jl")]
-
-[node name="L0Worm4" parent="BattleSystem/opponents" unique_id=1091208114 instance=ExtResource("3_xl0jl")]
+[node name="L3volac" parent="BattleSystem/opponents" unique_id=1170432072 instance=ExtResource("4_2a837")]
+max_hp = 80
+current_hp = 80
+speed = 10
+magic = 20
+action_cadence_0 = Array[String](["LIGHT", "HEAL", "BLIGHT"])
 
 [node name="player" type="Node2D" parent="BattleSystem" unique_id=310176509]
 
 [node name="L3girotar" parent="BattleSystem/player" unique_id=749472024 instance=ExtResource("4_utd3o")]
-max_hp = 40
-current_hp = 40
-attack = 10
+max_hp = 60
+current_hp = 60
+attack = 15
+
+[node name="L3girotar2" parent="BattleSystem/player" unique_id=223592997 instance=ExtResource("4_utd3o")]
+max_hp = 60
+current_hp = 60
+attack = 15
+
+[node name="L3moloch" parent="BattleSystem/player" unique_id=1270842309 instance=ExtResource("6_2a837")]
+max_hp = 50
+current_hp = 50
+magic = 15
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)

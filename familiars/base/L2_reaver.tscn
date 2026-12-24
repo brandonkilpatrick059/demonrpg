@@ -59,7 +59,7 @@ text = Array[String](["Path of Fire"])
 script = ExtResource("8_3alu3")
 path_text = NodePath("path_text")
 new_base_path = "res://familiars/base/L3_agares.tscn"
-plus_attack = 8
+plus_attack = 5
 plus_num_acts = 1
 
 [node name="path_text" type="Node" parent="evolutions/agares" unique_id=573208001]

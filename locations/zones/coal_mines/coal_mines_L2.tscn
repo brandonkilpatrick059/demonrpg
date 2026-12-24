@@ -8,12 +8,17 @@
 [ext_resource type="Script" uid="uid://cplgclpqe7oqt" path="res://scripts/utility/visible_on_ready.gd" id="6_wbnnt"]
 [ext_resource type="PackedScene" uid="uid://ckrpapyrt703p" path="res://monsters/shade_monster.tscn" id="8_cify8"]
 [ext_resource type="PackedScene" uid="uid://dpqmv45524rq6" path="res://utility/ladder_area.tscn" id="8_eqmqi"]
-[ext_resource type="PackedScene" uid="uid://d0iotlrneckgb" path="res://battle/encounters/ghost_town/ruined_estate/four_wraiths.tscn" id="9_nivfl"]
+[ext_resource type="PackedScene" uid="uid://bxuiyspxppxri" path="res://battle/encounters/coal_mine/imp_encounter_coal_mine.tscn" id="9_8ccxv"]
 [ext_resource type="SpriteFrames" uid="uid://cd5eaboig7jar" path="res://sprites/spritesheets/monsters/shade_monster_stalf.tres" id="10_gm1ux"]
-[ext_resource type="PackedScene" uid="uid://f4b2td7mfd5g" path="res://battle/encounters/coal_mine/garn_gorith.tscn" id="11_wbnnt"]
+[ext_resource type="SpriteFrames" uid="uid://bm4esso0f3jsu" path="res://sprites/spritesheets/monsters/shade_monster_3.tres" id="10_scqma"]
+[ext_resource type="PackedScene" uid="uid://dtugdh376j5te" path="res://battle/encounters/coal_mine/four_hounds.tscn" id="11_8ccxv"]
+[ext_resource type="PackedScene" uid="uid://b4m00tv3bs7up" path="res://battle/encounters/coal_mine/one_thuros.tscn" id="11_sbaa0"]
+[ext_resource type="SpriteFrames" uid="uid://d2paj5g5echxi" path="res://sprites/spritesheets/monsters/shade_monster_5.tres" id="11_w4a0o"]
+[ext_resource type="SpriteFrames" uid="uid://0niuxcdvgobh" path="res://sprites/spritesheets/monsters/shade_monster_martyr.tres" id="12_83gx6"]
 [ext_resource type="PackedScene" uid="uid://cfvn72p1i8yt3" path="res://battle/encounters/coal_mine/reaver_sallos.tscn" id="12_by7o5"]
-[ext_resource type="PackedScene" uid="uid://dnrfikusfx65d" path="res://battle/encounters/coal_mine/three_shax_stalker.tscn" id="13_eqmqi"]
+[ext_resource type="PackedScene" uid="uid://cpxkqu6tnuif5" path="res://battle/encounters/coal_mine/wraith_ghost_coal_mines.tscn" id="14_aoahw"]
 [ext_resource type="PackedScene" uid="uid://c11kduskhcqdt" path="res://npc/old_man.tscn" id="14_nivfl"]
+[ext_resource type="SpriteFrames" uid="uid://b225dtvrgun2k" path="res://sprites/spritesheets/monsters/shade_monster_4.tres" id="15_83gx6"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="15_gm1ux"]
 [ext_resource type="Script" uid="uid://ujy8j2xhnrac" path="res://scripts/utility/run_scripts/adjust_game_state.gd" id="16_wbnnt"]
 [ext_resource type="Script" uid="uid://cfnev2ya653it" path="res://scripts/utility/ready_run_scripts.gd" id="17_eqmqi"]
@@ -194,17 +199,29 @@ shape = SubResource("RectangleShape2D_iarni")
 
 [node name="encounters2" type="Node2D" parent="." unique_id=1203587378]
 
-[node name="ShadeMonster_four_wraiths3" parent="encounters2" unique_id=331820355 instance=ExtResource("8_cify8")]
+[node name="ShadeMonster_imp_encounter" parent="encounters2" unique_id=331820355 instance=ExtResource("8_cify8")]
 z_index = 2
-position = Vector2(-576, -192)
-encounter = ExtResource("9_nivfl")
-sprite_frames = ExtResource("10_gm1ux")
+position = Vector2(-504, -168)
+encounter = ExtResource("9_8ccxv")
+sprite_frames = ExtResource("10_scqma")
 
-[node name="ShadeMonster_garn_gorith" parent="encounters2" unique_id=2105043142 instance=ExtResource("8_cify8")]
+[node name="ShadeMonster_imp_encounter2" parent="encounters2" unique_id=653947660 instance=ExtResource("8_cify8")]
 z_index = 2
-position = Vector2(408, 192)
-encounter = ExtResource("11_wbnnt")
-sprite_frames = ExtResource("10_gm1ux")
+position = Vector2(-456, 216)
+encounter = ExtResource("9_8ccxv")
+sprite_frames = ExtResource("10_scqma")
+
+[node name="ShadeMonster_thuros" parent="encounters2" unique_id=187366251 instance=ExtResource("8_cify8")]
+z_index = 2
+position = Vector2(-264, 0)
+encounter = ExtResource("11_sbaa0")
+sprite_frames = ExtResource("11_w4a0o")
+
+[node name="ShadeMonster_four_hounds" parent="encounters2" unique_id=2105043142 instance=ExtResource("8_cify8")]
+z_index = 2
+position = Vector2(-360, 456)
+encounter = ExtResource("11_8ccxv")
+sprite_frames = ExtResource("12_83gx6")
 
 [node name="ShadeMonster_reaver_sallos" parent="encounters2" unique_id=500950360 instance=ExtResource("8_cify8")]
 z_index = 2
@@ -214,21 +231,15 @@ sprite_frames = ExtResource("10_gm1ux")
 
 [node name="ShadeMonster_reaver_sallos2" parent="encounters2" unique_id=1690497831 instance=ExtResource("8_cify8")]
 z_index = 2
-position = Vector2(-432, -168)
+position = Vector2(-72, 120)
 encounter = ExtResource("12_by7o5")
 sprite_frames = ExtResource("10_gm1ux")
 
-[node name="ShadeMonster_three_shax_stalker" parent="encounters2" unique_id=566713636 instance=ExtResource("8_cify8")]
+[node name="ShadeMonster_wraith_ghost" parent="encounters2" unique_id=1095520263 instance=ExtResource("8_cify8")]
 z_index = 2
-position = Vector2(-336, 192)
-encounter = ExtResource("13_eqmqi")
-sprite_frames = ExtResource("10_gm1ux")
-
-[node name="ShadeMonster_three_shax_stalker2" parent="encounters2" unique_id=2022952883 instance=ExtResource("8_cify8")]
-z_index = 2
-position = Vector2(456, 432)
-encounter = ExtResource("13_eqmqi")
-sprite_frames = ExtResource("10_gm1ux")
+position = Vector2(552, 192)
+encounter = ExtResource("14_aoahw")
+sprite_frames = ExtResource("15_83gx6")
 
 [node name="wander_points" type="Node2D" parent="." unique_id=577096481]
 

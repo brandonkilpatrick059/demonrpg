@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cjydf4p60flh5"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_tek1p"]
+[ext_resource type="AudioStream" uid="uid://c30t0kt1pg570" path="res://audio/music/battle_4.ogg" id="2_x8wav"]
+[ext_resource type="PackedScene" uid="uid://dbp5wkoesg4k" path="res://familiars/base/L2_wraith.tscn" id="3_7omet"]
+[ext_resource type="PackedScene" uid="uid://ddlbmm6vmp03i" path="res://familiars/base/L1_ghost.tscn" id="4_x8wav"]
+
+[node name="wraith_ghost" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_tek1p")
+opponents = [NodePath("L2wraith"), NodePath("L1ghost"), NodePath("L1ghost2"), NodePath("")]
+music = ExtResource("2_x8wav")
+
+[node name="L2wraith" parent="." unique_id=1657065563 instance=ExtResource("3_7omet")]
+max_hp = 45
+current_hp = 45
+action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK"])
+
+[node name="L1ghost" parent="." unique_id=1496941278 instance=ExtResource("4_x8wav")]
+max_hp = 20
+current_hp = 20
+
+[node name="L1ghost2" parent="." unique_id=1623403499 instance=ExtResource("4_x8wav")]
+max_hp = 20
+current_hp = 20

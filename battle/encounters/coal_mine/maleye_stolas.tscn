@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://tgnw3yx3xens"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_jx6fb"]
+[ext_resource type="AudioStream" uid="uid://c30t0kt1pg570" path="res://audio/music/battle_4.ogg" id="2_v2pur"]
+[ext_resource type="PackedScene" uid="uid://dldo41ympau77" path="res://familiars/base/L2_maleye.tscn" id="3_36rkn"]
+[ext_resource type="PackedScene" uid="uid://brmaibe3bseul" path="res://familiars/base/L3_stolas.tscn" id="4_jx6fb"]
+[ext_resource type="PackedScene" uid="uid://dogiaxmsxt1y8" path="res://familiars/base/L2_byle.tscn" id="5_v2pur"]
+
+[node name="maleye_stolas" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_jx6fb")
+opponents = [NodePath("L2maleye"), NodePath("L2maleye2"), NodePath("L3stolas"), NodePath("L2byle")]
+music = ExtResource("2_v2pur")
+
+[node name="L2maleye" parent="." unique_id=2120251354 instance=ExtResource("3_36rkn")]
+max_hp = 60
+current_hp = 60
+speed = 10
+magic = 18
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "SCRY", "FEED"])
+
+[node name="L2maleye2" parent="." unique_id=142174762 instance=ExtResource("3_36rkn")]
+max_hp = 60
+current_hp = 60
+speed = 10
+magic = 18
+action_cadence_0 = Array[String](["BLIGHT", "BLIGHT", "SCRY", "FEED"])
+
+[node name="L3stolas" parent="." unique_id=2121275838 instance=ExtResource("4_jx6fb")]
+max_hp = 80
+current_hp = 90
+attack = 12
+magic = 12
+action_cadence_0 = Array[String](["ATTACK", "FIRE", "EVIL EYE", "FIRE", "ATTACK", "FIRE"])
+action_cadence_1 = Array[String](["ATTACK", "EVIL EYE", "ATTACK", "EVIL EYE", "ATTACK", "INFERNO"])
+
+[node name="L2byle" parent="." unique_id=1170432072 instance=ExtResource("5_v2pur")]
+max_hp = 50
+current_hp = 50
+speed = 10
+magic = 18
+action_cadence_0 = Array[String](["HEAL", "HEAL", "HEAL", "ATTACK"])
