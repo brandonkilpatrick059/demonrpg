@@ -131,3 +131,10 @@ res://locations/zones/coal_mines/coal_mines_L3.tscn
 res://battle/encounters/coal_mine/sallos_volac.tscn
 res://familiars/base/L2_reaver.tscn
 res://battle/encounters/coal_mine/thuros_barbas.tscn
+res://scripts/familiars/type_item_sys/post_battle_buff.gd
+res://equip_items/equip_item_beast_blade.tscn
+res://sprites/spritesheets/equip_items/shield.tres
+res://equip_items/equip_item_old_shield.tscn
+res://interface/equip_item_summary.tscn
+res://sprites/spritesheets/equip_items/old_shield.tres
+res://equip_items/equip_item_kite_shield.tscn

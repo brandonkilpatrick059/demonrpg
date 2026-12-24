@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ceqj6113ho4lw"]
+
+[ext_resource type="Script" uid="uid://d0hosismj2vbn" path="res://scripts/familiars/equip_item.gd" id="1_amrjm"]
+[ext_resource type="SpriteFrames" uid="uid://dl030uabi4ls3" path="res://sprites/spritesheets/equip_items/old_shield.tres" id="2_amrjm"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="3_jsk53"]
+[ext_resource type="Script" uid="uid://cuq15w51x46sv" path="res://scripts/familiars/type_item_sys/post_battle_buff.gd" id="4_7fhps"]
+
+[node name="EquipItemOldShield" type="Node2D" unique_id=979938698 node_paths=PackedStringArray("name_text", "description_text", "post_battle_buffs")]
+script = ExtResource("1_amrjm")
+name_text = NodePath("name")
+description_text = NodePath("description")
+sprite_frames = ExtResource("2_amrjm")
+post_battle_buffs = [NodePath("ReducePhysDmg")]
+path_to_self = "res://equip_items/equip_item_iron_cross.tscn"
+
+[node name="name" type="Node" parent="." unique_id=284124591]
+script = ExtResource("3_jsk53")
+language_map = Array[String](["english"])
+text = Array[String](["OLD SHIELD"])
+
+[node name="description" type="Node" parent="." unique_id=1495079430]
+script = ExtResource("3_jsk53")
+language_map = Array[String](["english"])
+text = Array[String](["[color=green]-3[/color] [color=darkblue] PHYSICAL DAMAGE[/color]"])
+
+[node name="ReducePhysDmg" type="Node" parent="." unique_id=704485485]
+script = ExtResource("4_7fhps")
+phys_dmg_flat_add = -3
+metadata/_custom_type_script = "uid://cuq15w51x46sv"

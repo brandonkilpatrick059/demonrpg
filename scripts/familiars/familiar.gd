@@ -146,21 +146,19 @@ func get_evolutions() -> Array[Evolution]:
 
 func gen_stat_increase():
 	#max health is twice as likely as all others
-	stat_increase_value = 0
+	stat_increase_value = 1
 	if(randf_range(0.0,1.0) < 0.5):
 		stat_increase = stats[0]
-		stat_increase_value = randi_range(0,1)
 	else:
 		var random_index = randi_range(0,stats.size()-2)
 		stat_increase = stats[random_index]
-	#var roll = randi_range(0,100)
-	#var rolled_increase = 1
-	var base_increase = 1
-	#if(roll > 70 && roll < 90):
-		#rolled_increase = 2
-	#elif(roll > 90):
-		#rolled_increase = 3
-	stat_increase_value = stat_increase_value + base_increase
+	var roll = randi_range(0,100)
+	var rolled_increase = 0
+	if(roll > 75 && roll < 95):
+		rolled_increase = 1
+	elif(roll > 95):
+		rolled_increase = 2
+	stat_increase_value = stat_increase_value + rolled_increase
 
 func get_exp_value() -> int:
 	var total = max_hp
@@ -202,12 +200,14 @@ func target_apply_type_item_buffs(pkg : BattlePkg) -> BattlePkg:
 			if(pkg.get_damage_type() == BattleAction.DamageType.PHYSICAL):
 				var dmg_scale : float = buff.get_phys_dmg_scale_add()
 				var amt = int(ceili(final_damage * dmg_scale))
-				new_final_damage = new_final_damage + amt
+				var dmg_flat : int = buff.get_phys_dmg_flat_add()
+				new_final_damage = new_final_damage + amt + dmg_flat
 			#magic damage
 			elif(pkg.get_damage_type() == BattleAction.DamageType.MAGIC):
 				var dmg_scale : float = buff.get_magic_dmg_scale_add()
 				var amt = int(ceili(final_damage * dmg_scale))
-				new_final_damage = new_final_damage + amt
+				var dmg_flat : int = buff.get_magic_dmg_flat_add()
+				new_final_damage = new_final_damage + amt + dmg_flat
 		pkg.set_final_damage_index(self_index,new_final_damage)
 	return pkg
 

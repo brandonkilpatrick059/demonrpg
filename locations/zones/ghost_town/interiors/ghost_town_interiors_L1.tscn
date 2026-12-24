@@ -46,6 +46,8 @@
 [ext_resource type="PackedScene" uid="uid://c83faksck7xr0" path="res://interface/artifact_trade/trade_ware.tscn" id="44_mmoru"]
 [ext_resource type="PackedScene" uid="uid://cj6xiomvn1ecs" path="res://interface/artifact_trade/trade_cost.tscn" id="45_55vpi"]
 [ext_resource type="PackedScene" uid="uid://blrg20t21xa27" path="res://equip_items/equip_item_ghost_blade.tscn" id="46_55vpi"]
+[ext_resource type="PackedScene" uid="uid://dn52hnkkim3qh" path="res://equip_items/equip_item_kite_shield.tscn" id="47_a0r67"]
+[ext_resource type="PackedScene" uid="uid://k801nabskh5q" path="res://equip_items/equip_item_iron_cross.tscn" id="48_cmbnm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -1255,7 +1257,7 @@ texture = ExtResource("43_mmoru")
 
 [node name="NPC_artifact_dealer" parent="." unique_id=1569602181 node_paths=PackedStringArray("trade_wares") instance=ExtResource("40_i6dfs")]
 position = Vector2(912, -1680)
-trade_wares = [NodePath("TradeWare"), NodePath("TradeWare2"), NodePath("TradeWare3")]
+trade_wares = [NodePath("TradeWare"), NodePath("TradeWare2"), NodePath("TradeWare3"), NodePath("TradeWare4"), NodePath("TradeWare5")]
 
 [node name="TradeWare" parent="NPC_artifact_dealer" unique_id=2102197861 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
 trade_item = NodePath("EquipItemCloudyCharm")
@@ -1284,4 +1286,23 @@ trade_cost = NodePath("TradeCost3")
 
 [node name="TradeCost3" parent="NPC_artifact_dealer/TradeWare3" unique_id=345795723 instance=ExtResource("45_55vpi")]
 familiar_min_level = 5
-familiar_req_type = "INCORPOREAL"
+familiar_req_type = "ACOLYTE"
+
+[node name="TradeWare4" parent="NPC_artifact_dealer" unique_id=1330328985 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
+trade_item = NodePath("EquipItemKiteShield")
+trade_cost = NodePath("TradeCost3")
+
+[node name="TradeCost3" parent="NPC_artifact_dealer/TradeWare4" unique_id=848976112 instance=ExtResource("45_55vpi")]
+familiar_min_level = 5
+familiar_req_type = "EXCRETION"
+
+[node name="EquipItemKiteShield" parent="NPC_artifact_dealer/TradeWare4" unique_id=1815638112 instance=ExtResource("47_a0r67")]
+
+[node name="TradeWare5" parent="NPC_artifact_dealer" unique_id=1593667357 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
+trade_item = NodePath("EquipItemIronCross")
+trade_cost = NodePath("TradeCost3")
+
+[node name="TradeCost3" parent="NPC_artifact_dealer/TradeWare5" unique_id=1547618957 instance=ExtResource("45_55vpi")]
+familiar_min_level = 8
+
+[node name="EquipItemIronCross" parent="NPC_artifact_dealer/TradeWare5" unique_id=1814602282 instance=ExtResource("48_cmbnm")]
