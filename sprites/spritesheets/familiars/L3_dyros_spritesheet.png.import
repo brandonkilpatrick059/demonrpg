@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cm1yrunb6hbrd"
-path="res://.godot/imported/L3_kranos_spritesheet.png-5f97dab9509f7d7e8fec73a96c4931f8.ctex"
+uid="uid://ca74y4nrinoxm"
+path="res://.godot/imported/L3_dyros_spritesheet.png-19efbbbd6e5bb848c6bb93b2264ca89b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/spritesheets/familiars/L3_kranos_spritesheet.png"
-dest_files=["res://.godot/imported/L3_kranos_spritesheet.png-5f97dab9509f7d7e8fec73a96c4931f8.ctex"]
+source_file="res://sprites/spritesheets/familiars/L3_dyros_spritesheet.png"
+dest_files=["res://.godot/imported/L3_dyros_spritesheet.png-19efbbbd6e5bb848c6bb93b2264ca89b.ctex"]
 
 [params]
 

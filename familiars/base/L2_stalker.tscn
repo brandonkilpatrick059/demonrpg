@@ -10,7 +10,7 @@
 
 [node name="L2stalker" type="Node2D" unique_id=2120251354 node_paths=PackedStringArray("type")]
 script = ExtResource("1_ntyca")
-packedscene_path = "res://familiars/base/L1_gark.tscn"
+packedscene_path = "res://familiars/base/L2_stalker.tscn"
 familiar_name = "Stalker"
 max_hp = 10
 current_hp = 10

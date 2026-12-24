@@ -13,7 +13,7 @@
 
 [node name="L2garn" type="Node2D" unique_id=1722867992 node_paths=PackedStringArray("type")]
 script = ExtResource("1_b62tr")
-packedscene_path = "res://familiars/base/L2_carn.tscn"
+packedscene_path = "res://familiars/base/L2_garn.tscn"
 familiar_name = "Garn"
 max_hp = 15
 current_hp = 15

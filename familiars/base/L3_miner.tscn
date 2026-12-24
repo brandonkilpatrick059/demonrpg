@@ -9,7 +9,7 @@
 
 [node name="L3miner" type="Node2D" unique_id=350619396 node_paths=PackedStringArray("type")]
 script = ExtResource("1_mnmuo")
-packedscene_path = "res://familiars/base/L3_minotar.tscn"
+packedscene_path = "res://familiars/base/L3_miner.tscn"
 familiar_name = "Miner"
 max_hp = 15
 current_hp = 15

@@ -9,7 +9,7 @@
 
 [node name="L2hound" type="Node2D" unique_id=2025998125 node_paths=PackedStringArray("type")]
 script = ExtResource("1_n612t")
-packedscene_path = "res://familiars/base/L1_cur.tscn"
+packedscene_path = "res://familiars/base/L2_hound.tscn"
 familiar_name = "Hound"
 max_hp = 20
 current_hp = 20
