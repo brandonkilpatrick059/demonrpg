@@ -138,3 +138,5 @@ res://equip_items/equip_item_old_shield.tscn
 res://interface/equip_item_summary.tscn
 res://sprites/spritesheets/equip_items/old_shield.tres
 res://equip_items/equip_item_kite_shield.tscn
+res://scripts/character/player/player.gd
+res://locations/zones/zone_dream_sequence_intro.tscn

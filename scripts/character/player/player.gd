@@ -470,7 +470,7 @@ func handle_movement():
 	if(grid_aligned()):
 		grid_aligned_callback()
 	if(walking && can_move):
-		var speed : float = 1.0
+		var speed : float = 1.5
 		if(grid_aligned() && can_move):
 			match facing_direction:
 				"up":

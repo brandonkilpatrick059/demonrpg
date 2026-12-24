@@ -218,13 +218,13 @@ texture = ExtResource("18_vb40f")
 
 [node name="blood5" type="Sprite2D" parent="." unique_id=1197638853]
 z_index = -1
-position = Vector2(36, 396)
+position = Vector2(36, 504)
 scale = Vector2(-1, 1)
 texture = ExtResource("18_vb40f")
 
 [node name="blood4" type="Sprite2D" parent="." unique_id=1253350447]
 z_index = -1
-position = Vector2(12, 240)
+position = Vector2(12, 264)
 texture = ExtResource("18_vb40f")
 
 [node name="title_card" parent="." unique_id=2105510505 instance=ExtResource("19_mus8i")]
