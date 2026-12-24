@@ -93,3 +93,5 @@ res://familiars/base/L2_garn.tscn
 res://familiars/base/L1_walker.tscn
 res://familiars/base/L0_worm.tscn
 res://familiars/base/L0_damned.tscn
+res://grimoire/familiar_roster.tscn
+res://grimoire/evol_trees/vessel_evol_tree.tscn

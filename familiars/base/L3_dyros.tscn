@@ -12,7 +12,7 @@
 [node name="L3dyros" type="Node2D" unique_id=749472024 node_paths=PackedStringArray("type")]
 script = ExtResource("1_ln7bf")
 packedscene_path = "res://familiars/base/L3_dyros.tscn"
-familiar_name = "Shax"
+familiar_name = "Dyros"
 max_hp = 15
 current_hp = 15
 attack = 5
@@ -26,7 +26,8 @@ level = 3
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=181287248]
 sprite_frames = ExtResource("2_ln7bf")
-frame_progress = 0.11554415
+animation = &"dead"
+frame_progress = 0.87422585
 
 [node name="actions" type="Node" parent="." unique_id=938827805]
 
