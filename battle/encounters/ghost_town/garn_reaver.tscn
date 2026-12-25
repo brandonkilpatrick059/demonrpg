@@ -12,8 +12,8 @@ music = ExtResource("2_5l1ub")
 
 [node name="L2carn" parent="." unique_id=1722867992 instance=ExtResource("3_u6stl")]
 visible = false
-max_hp = 45
-current_hp = 45
+max_hp = 35
+current_hp = 35
 attack = 8
 defense = 12
 speed = 4
@@ -21,8 +21,8 @@ action_cadence_0 = Array[String](["BLOCK", "BLOCK", "BLOCK", "ATTACK", "STAB", "
 
 [node name="L2carn2" parent="." unique_id=212820564 instance=ExtResource("3_u6stl")]
 visible = false
-max_hp = 45
-current_hp = 45
+max_hp = 35
+current_hp = 35
 attack = 8
 defense = 12
 speed = 4
@@ -30,14 +30,14 @@ action_cadence_0 = Array[String](["BLOCK", "BLOCK", "BLOCK", "ATTACK", "STAB", "
 
 [node name="L2reaver" parent="." unique_id=888126814 instance=ExtResource("4_5rnhm")]
 visible = false
-max_hp = 40
-current_hp = 40
+max_hp = 35
+current_hp = 35
 attack = 10
 action_cadence_0 = Array[String](["ATTACK", "SLICE", "ATTACK", "SLICE"])
 
 [node name="L2reaver2" parent="." unique_id=225580307 instance=ExtResource("4_5rnhm")]
 visible = false
-max_hp = 40
-current_hp = 40
+max_hp = 35
+current_hp = 35
 attack = 10
 action_cadence_0 = Array[String](["ATTACK", "SLICE", "ATTACK", "SLICE"])

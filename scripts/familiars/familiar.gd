@@ -49,6 +49,8 @@ var sigil : String = ""
 
 var stored : bool = false
 
+var snared : bool = false
+
 var show_mini_status : bool = false
 
 @export var equipped_item : EquipItem = null
@@ -96,7 +98,7 @@ func _ready() -> void:
 		actions.append(action_node)
 	sprite.play("default")
 	sprite.frame = randi_range(0,sprite.sprite_frames.get_frame_count("default")-1)
-	if(sigil == "" && not no_sigil):
+	if(sigil == "" && not has_no_sigil()):
 		sigil = Sigil.get_unused_sigil()
 	use_parent_material = true
 	$AnimatedSprite2D.use_parent_material = true
@@ -104,6 +106,9 @@ func _ready() -> void:
 	if($evolutions != null):
 		for child in $evolutions.get_children():
 			evolutions.append(child)
+
+func has_no_sigil() -> bool:
+	return no_sigil
 
 func set_stored():
 	stored = true
@@ -154,9 +159,9 @@ func gen_stat_increase():
 		stat_increase = stats[random_index]
 	var roll = randi_range(0,100)
 	var rolled_increase = 0
-	if(roll > 75 && roll < 95):
+	if(roll > 70 && roll < 90):
 		rolled_increase = 1
-	elif(roll > 95):
+	elif(roll > 90):
 		rolled_increase = 2
 	stat_increase_value = stat_increase_value + rolled_increase
 
@@ -364,8 +369,8 @@ func get_capture_hp_percent():
 	match level:
 		-1: return capture_hp_percent
 		0: return 0.5
-		1: return 0.25
-		2: return 0.15
+		1: return 0.35
+		2: return 0.20
 		3: return 0.10
 
 func get_capture_range() -> int:
@@ -549,12 +554,17 @@ func get_current_hp() -> int:
 	return current_hp
 
 func set_current_hp(num : int):
+	if(num <= 0 and snared):
+		num = 1
 	current_hp = num
 
 func is_dead():
 	if(current_hp == 0):
 		dead = true
 	return dead
+
+func set_not_dead():
+	dead = false
 
 func kill(return_sigil : bool = true):
 	play_one_shot_animation("die")
@@ -729,6 +739,15 @@ func set_active():
 func set_inactive():
 	active = false
 	visible = false
+
+func set_snared():
+	snared = true
+
+func set_not_snared():
+	snared = false
+
+func get_is_snared() -> bool:
+	return snared
 
 func play_animation(anim_name : String):
 	sprite.play(anim_name)

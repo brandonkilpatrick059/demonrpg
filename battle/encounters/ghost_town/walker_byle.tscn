@@ -15,7 +15,6 @@ visible = false
 max_hp = 30
 current_hp = 30
 attack = 1
-speed = 5
 magic = 10
 action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
 
@@ -24,7 +23,6 @@ visible = false
 max_hp = 30
 current_hp = 30
 attack = 1
-speed = 5
 magic = 10
 action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
 

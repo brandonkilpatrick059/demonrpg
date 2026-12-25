@@ -47,7 +47,7 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 	return ret_string
 
 func determine_feed_success(actor : Familiar, target : Familiar):
-	if(not target.is_incorporeal()):
+	if(not target.is_incorporeal() && not target.get_is_snared()):
 		success_message = get_comment_message(actor,target)
 		
 		if(target.is_in_group("player_familiar")):

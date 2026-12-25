@@ -44,6 +44,7 @@ visible = false
 script = ExtResource("1_rbf8d")
 
 [node name="unknown" parent="." unique_id=898880123 instance=ExtResource("20_hsxns")]
+no_sigil = true
 
 [node name="save_load_manager" type="Node" parent="." unique_id=442246311]
 script = ExtResource("21_aoko8")
@@ -52,62 +53,91 @@ script = ExtResource("21_aoko8")
 
 [node name="L0Homunculus" parent="roster" unique_id=2025998125 instance=ExtResource("2_hsxns")]
 position = Vector2(1894.4216, -1698.529)
+no_sigil = true
 
 [node name="L1gark" parent="roster" unique_id=2120251354 instance=ExtResource("3_aoko8")]
+no_sigil = true
 
 [node name="L1martyr" parent="roster" unique_id=1657065563 instance=ExtResource("4_pq5op")]
+no_sigil = true
 
 [node name="L1braim" parent="roster" unique_id=1658016037 instance=ExtResource("5_njyg6")]
+no_sigil = true
 
 [node name="L2byle" parent="roster" unique_id=1170432072 instance=ExtResource("6_1dgur")]
+no_sigil = true
 
 [node name="L2stalf" parent="roster" unique_id=2121275838 instance=ExtResource("7_jtt6k")]
+no_sigil = true
 
 [node name="L2shax" parent="roster" unique_id=749472024 instance=ExtResource("8_bejb6")]
+no_sigil = true
 
 [node name="L2reaver" parent="roster" unique_id=888126814 instance=ExtResource("9_o4gkv")]
+no_sigil = true
 
 [node name="L2garn" parent="roster" unique_id=1722867992 instance=ExtResource("10_m6ou8")]
+no_sigil = true
 
 [node name="L2gorith" parent="roster" unique_id=350619396 instance=ExtResource("11_3q0r5")]
+no_sigil = true
 
 [node name="L3moloch" parent="roster" unique_id=440291124 instance=ExtResource("14_pq5op")]
+no_sigil = true
 
 [node name="L3volac" parent="roster" unique_id=726472040 instance=ExtResource("15_njyg6")]
+no_sigil = true
 
 [node name="L3stolas" parent="roster" unique_id=1346488097 instance=ExtResource("16_m6ou8")]
+no_sigil = true
 
 [node name="L3sallos" parent="roster" unique_id=112275760 instance=ExtResource("17_3q0r5")]
+no_sigil = true
 
 [node name="L3dyros" parent="roster" unique_id=1284481917 instance=ExtResource("18_cdfc4")]
+no_sigil = true
 
 [node name="L3girotar" parent="roster" unique_id=741694657 instance=ExtResource("18_q1kid")]
+no_sigil = true
 
 [node name="L3barbas" parent="roster" unique_id=1799086911 instance=ExtResource("18_lslcm")]
+no_sigil = true
 
 [node name="L3agares" parent="roster" unique_id=697922636 instance=ExtResource("19_v5uwe")]
+no_sigil = true
 
 [node name="L3thuros" parent="roster" unique_id=2090742862 instance=ExtResource("20_qj7rr")]
+no_sigil = true
 
 [node name="L3dylith" parent="roster" unique_id=989206075 instance=ExtResource("20_770xa")]
+no_sigil = true
 
 [node name="L3minotar" parent="roster" unique_id=505302610 instance=ExtResource("22_228si")]
+no_sigil = true
 
 [node name="L3gorgon" parent="roster" unique_id=1438132500 instance=ExtResource("21_8fxpt")]
+no_sigil = true
 
 [node name="L0Worm" parent="roster" unique_id=708098482 instance=ExtResource("12_lslcm")]
+no_sigil = true
 
 [node name="L1scryer" parent="roster" unique_id=795999864 instance=ExtResource("13_v5uwe")]
+no_sigil = true
 
 [node name="L2maleye" parent="roster" unique_id=1299757778 instance=ExtResource("18_jtt6k")]
+no_sigil = true
 
 [node name="L1walker" parent="roster" unique_id=1872139256 instance=ExtResource("14_770xa")]
+no_sigil = true
 
 [node name="L2stalker" parent="roster" unique_id=339485567 instance=ExtResource("20_bejb6")]
+no_sigil = true
 
 [node name="L1cur" parent="roster" unique_id=330670689 instance=ExtResource("15_8fxpt")]
+no_sigil = true
 
 [node name="L2hound" parent="roster" unique_id=901519472 instance=ExtResource("22_o4gkv")]
+no_sigil = true
 
 [node name="L1imp" parent="roster" unique_id=952569076 instance=ExtResource("16_qj7rr")]
 attack = 1
@@ -116,15 +146,20 @@ speed = 1
 num_actions = 1
 
 [node name="L3miner" parent="roster" unique_id=747548206 instance=ExtResource("32_rydoc")]
+no_sigil = true
 
 [node name="L0Damned" parent="roster" unique_id=1463494378 instance=ExtResource("17_228si")]
 attack = 1
 defense = 1
 speed = 1
 magic = 1
+no_sigil = true
 
 [node name="L1ghost" parent="roster" unique_id=528598057 instance=ExtResource("18_rydoc")]
+no_sigil = true
 
 [node name="L2wraith" parent="roster" unique_id=674971119 instance=ExtResource("19_q1kid")]
+no_sigil = true
 
 [node name="L3geist" parent="roster" unique_id=1856982998 instance=ExtResource("24_1dgur")]
+no_sigil = true

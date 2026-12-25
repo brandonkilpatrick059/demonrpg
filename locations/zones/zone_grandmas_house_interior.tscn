@@ -189,17 +189,17 @@ text = Array[String](["(It's my [color=red]Older Sister's[/color] handwriting...
 [node name="text2" type="Node" parent="interactable_area_book/play_texts2" unique_id=1140513695]
 script = ExtResource("13_6h6yh")
 language_map = Array[String](["english"])
-text = Array[String](["\"All suffering from this world flows into the next.\""])
+text = Array[String](["\"All suffering from this world flows into the next\""])
 
 [node name="text3" type="Node" parent="interactable_area_book/play_texts2" unique_id=428942279]
 script = ExtResource("13_6h6yh")
 language_map = Array[String](["english"])
-text = Array[String](["\"The next world overflows with all the violence and [color=red]power[/color] of history.\""])
+text = Array[String](["\"The next world overflows with all the violence and [color=red]power[/color] of history\""])
 
 [node name="text4" type="Node" parent="interactable_area_book/play_texts2" unique_id=716482250]
 script = ExtResource("13_6h6yh")
 language_map = Array[String](["english"])
-text = Array[String](["\"A ritual to bring forth a Vessel to capture that power:\""])
+text = Array[String](["\"A ritual to bring forth a Vessel to capture that [color=red]power[/color]:\""])
 
 [node name="text5" type="Node" parent="interactable_area_book/play_texts2" unique_id=919732553]
 script = ExtResource("13_6h6yh")
@@ -514,35 +514,35 @@ visible = false
 modulate = Color(1, 1, 1, 0)
 position = Vector2(24, 24)
 sprite_frames = ExtResource("26_mgjgc")
-frame_progress = 0.09951023
+frame_progress = 0.54562336
 offset = Vector2(12, 0)
 script = ExtResource("27_3opvd")
 
 [node name="fire" type="AnimatedSprite2D" parent="ritual" unique_id=1814690707]
 position = Vector2(-1, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.46998444
+frame_progress = 0.5948148
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire2" type="AnimatedSprite2D" parent="ritual" unique_id=1948383660]
 position = Vector2(26, -13)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.46998444
+frame_progress = 0.5948148
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire3" type="AnimatedSprite2D" parent="ritual" unique_id=994824683]
 position = Vector2(-13, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.46998444
+frame_progress = 0.5948148
 script = ExtResource("27_3opvd")
 random_frame = true
 
 [node name="fire4" type="AnimatedSprite2D" parent="ritual" unique_id=1507749045]
 position = Vector2(37, 12)
 sprite_frames = ExtResource("29_xgjo6")
-frame_progress = 0.46998444
+frame_progress = 0.5948148
 script = ExtResource("27_3opvd")
 random_frame = true
 

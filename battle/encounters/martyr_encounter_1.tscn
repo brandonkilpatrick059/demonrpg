@@ -13,6 +13,10 @@ music = ExtResource("2_a5t4a")
 
 [node name="L0Homunculus3" parent="." unique_id=134605075 instance=ExtResource("3_vfkpj")]
 visible = false
+attack = 1
+defense = 1
+speed = 1
+magic = 1
 action_cadence_0 = Array[String](["FEED", "ATTACK", "FEED", "DEFEND"])
 
 [node name="L1gark" parent="." unique_id=1478300346 instance=ExtResource("4_tphxl")]
@@ -20,11 +24,16 @@ visible = false
 position = Vector2(63.68, 585.98)
 max_hp = 15
 current_hp = 15
-magic = 5
+attack = 1
+defense = 1
+speed = 1
 action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "EVIL EYE", "ATTACK"])
 
 [node name="L1martyr" parent="." unique_id=1405536001 instance=ExtResource("5_a5t4a")]
 visible = false
 max_hp = 18
 current_hp = 18
+defense = 1
+speed = 1
+magic = 1
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "DEFEND", "STAB"])

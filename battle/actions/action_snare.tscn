@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://by0fceul72fbd"]
+
+[ext_resource type="Script" uid="uid://cwpgivdh0dar7" path="res://scripts/battle_system/actions/buff/action_snare.gd" id="1_8mbi6"]
+
+[node name="Snare" type="Node" unique_id=901077138]
+script = ExtResource("1_8mbi6")

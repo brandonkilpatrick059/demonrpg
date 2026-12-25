@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://8nyeb5nrtlxi" path="res://battle/actions/action_blight.tscn" id="3_6qxao"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="5_wnlb0"]
 [ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="6_61uh0"]
+[ext_resource type="PackedScene" uid="uid://by0fceul72fbd" path="res://battle/actions/action_snare.tscn" id="7_7xye4"]
 [ext_resource type="PackedScene" uid="uid://cwaw606w62g4y" path="res://battle/actions/action_heal.tscn" id="7_dvrgh"]
 [ext_resource type="PackedScene" uid="uid://dgsqlocll80sk" path="res://battle/actions/action_mageye.tscn" id="7_kixg3"]
 [ext_resource type="PackedScene" uid="uid://brh4vye4i0gas" path="res://familiars/familiar_types/type_acolyte.tscn" id="8_k644x"]
@@ -38,6 +39,8 @@ opponent_choice_weight = 0.4
 opponent_choice_weight = 0.5
 
 [node name="MagEye" parent="actions" unique_id=440088239 instance=ExtResource("7_kixg3")]
+
+[node name="Snare" parent="actions" unique_id=901077138 instance=ExtResource("7_7xye4")]
 
 [node name="ActionFeed" parent="actions" unique_id=530655088 instance=ExtResource("5_wnlb0")]
 

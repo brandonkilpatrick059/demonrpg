@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cn5y1ue6blpmq" path="res://battle/actions/action_sicken.tscn" id="6_v0kxd"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="7_juiml"]
 [ext_resource type="PackedScene" uid="uid://cyy8wa1cbud2k" path="res://battle/actions/action_blind.tscn" id="7_mvk7j"]
+[ext_resource type="PackedScene" uid="uid://by0fceul72fbd" path="res://battle/actions/action_snare.tscn" id="8_o166a"]
 [ext_resource type="PackedScene" uid="uid://cl6pcrqwgk8cs" path="res://familiars/familiar_types/type_revenant.tscn" id="8_qsx18"]
 
 [node name="L3sallos" type="Node2D" unique_id=2121275838 node_paths=PackedStringArray("type")]
@@ -44,6 +45,8 @@ opponent_choice_weight = 0.5
 
 [node name="Blind" parent="actions" unique_id=1458851434 instance=ExtResource("7_mvk7j")]
 opponent_choice_weight = 0.5
+
+[node name="Snare" parent="actions" unique_id=412899353 instance=ExtResource("8_o166a")]
 
 [node name="ActionFeed" parent="actions" unique_id=1234007753 instance=ExtResource("7_juiml")]
 

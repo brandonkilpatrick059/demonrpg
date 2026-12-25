@@ -10,6 +10,13 @@ func _ready() -> void:
 	timer.one_shot = true
 	add_child(timer)
 
+func hide_text():
+	if(fader_ref != null):
+		fader_ref.queue_free()
+	visible = false
+	fading_in = false
+	fading_out = false
+
 func display_text(new_text : String):
 	for child in get_children():
 		if(child is FadeNode):

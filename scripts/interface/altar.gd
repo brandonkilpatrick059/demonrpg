@@ -43,6 +43,7 @@ func interact():
 		action_menu.set_active()
 		action_menu.set_parent_node(self)
 		var player_ref : Player = get_tree().get_first_node_in_group("player")
+		player_ref.hide_location_text()
 		player_ref.freeze_input()
 		audio_player.stream = load("res://audio/effects/bell_full_low.ogg")
 		audio_player.play()

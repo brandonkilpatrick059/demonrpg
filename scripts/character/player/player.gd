@@ -586,6 +586,9 @@ func load_from_dictionary(dictionary : Dictionary):
 func display_location_text(text : String):
 	location_label.display_text(text)
 
+func hide_location_text():
+	location_label.hide_text()
+
 func pan_camera(destination : Vector2, speed : float):
 	location_label.visible = false
 	camera_panning = true

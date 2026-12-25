@@ -34,6 +34,7 @@ func _ready() -> void:
 		menu_buttons = ["NEW","AUDIO","VIDEO","CONTROLS"]
 		menu_labels = [new_game,audio,video,controls]
 		load_game.visible = false
+		grimoire.visible = false
 	if(not web_build):
 		menu_buttons.append("EXIT")
 		menu_labels.append(exit)

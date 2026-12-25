@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dvkvos55avloi"]
+
+[ext_resource type="Script" uid="uid://dxf0etjq4m7bo" path="res://scripts/battle_system/buffs/snare_buff.gd" id="1_8knwy"]
+[ext_resource type="Texture2D" uid="uid://b76t8bflpnfms" path="res://sprites/battle/interface/buff_symbols/snare.png" id="2_8knwy"]
+
+[node name="SnareBuff" type="Node2D" unique_id=2125059839]
+script = ExtResource("1_8knwy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1950334315]
+texture = ExtResource("2_8knwy")

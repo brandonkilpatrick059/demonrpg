@@ -7,12 +7,12 @@
 
 [node name="wraith_ghost" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
 script = ExtResource("1_tek1p")
-opponents = [NodePath("L2wraith"), NodePath("L1ghost"), NodePath("L1ghost2"), NodePath("")]
+opponents = [NodePath("L2wraith"), NodePath("L1ghost"), NodePath("L1ghost2")]
 music = ExtResource("2_x8wav")
 
 [node name="L2wraith" parent="." unique_id=1657065563 instance=ExtResource("3_7omet")]
-max_hp = 45
-current_hp = 45
+max_hp = 25
+current_hp = 25
 action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK"])
 
 [node name="L1ghost" parent="." unique_id=1496941278 instance=ExtResource("4_x8wav")]

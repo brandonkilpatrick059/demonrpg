@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://caqgdrofda8go" path="res://battle/actions/action_wither.tscn" id="3_3ynex"]
 [ext_resource type="PackedScene" uid="uid://iluyc1bq3g5f" path="res://battle/actions/action_scry.tscn" id="4_287cw"]
 [ext_resource type="PackedScene" uid="uid://iwklftc2amt6" path="res://battle/actions/action_feed.tscn" id="5_yp56t"]
+[ext_resource type="PackedScene" uid="uid://by0fceul72fbd" path="res://battle/actions/action_snare.tscn" id="6_7u07w"]
 [ext_resource type="PackedScene" uid="uid://bougunxplhn1t" path="res://battle/actions/action_evil_eye.tscn" id="6_cmkxy"]
 [ext_resource type="PackedScene" uid="uid://mqwwndfj3sls" path="res://battle/actions/action_run.tscn" id="7_a04mw"]
 [ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="8_n16xl"]
@@ -37,6 +38,8 @@ frame_progress = 0.11154256
 
 [node name="EvilEye" parent="actions" unique_id=931603606 instance=ExtResource("6_cmkxy")]
 opponent_choice_weight = 0.4
+
+[node name="Snare" parent="actions" unique_id=901077138 instance=ExtResource("6_7u07w")]
 
 [node name="ActionFeed" parent="actions" unique_id=1485526811 instance=ExtResource("5_yp56t")]
 

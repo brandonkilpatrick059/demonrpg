@@ -17,8 +17,8 @@ speed = 1
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "ATTACK"])
 
 [node name="L1ghost2" parent="." unique_id=626026835 instance=ExtResource("3_l7swu")]
-max_hp = 20
-current_hp = 20
+max_hp = 15
+current_hp = 15
 defense = 1
 speed = 1
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "ATTACK"])

@@ -11,7 +11,7 @@
 [ext_resource type="Script" uid="uid://7veaduwoy3ti" path="res://scripts/familiars/evolution.gd" id="9_uyvc8"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="10_mx2nn"]
 
-[node name="L2byle" type="Node2D" unique_id=1170432072 node_paths=PackedStringArray("type", "evolutions")]
+[node name="L2byle" type="Node2D" unique_id=1170432072 node_paths=PackedStringArray("type")]
 script = ExtResource("1_5vyt4")
 packedscene_path = "res://familiars/base/L2_byle.tscn"
 familiar_name = "Byle"
@@ -22,7 +22,6 @@ defense = 5
 speed = 5
 magic = 5
 type = NodePath("TypeAcolyte")
-evolutions = [null, null]
 evol_tree_path = "res://grimoire/evol_trees/vessel_evol_tree.tscn"
 level = 2
 

@@ -42,7 +42,7 @@ opponent_choice_weight = 0.5
 [node name="gorith" type="Node" parent="evolutions" unique_id=141445210 node_paths=PackedStringArray("path_text")]
 script = ExtResource("6_86yxp")
 path_text = NodePath("path_text")
-new_base_path = "res://familiars/base/L2_golith.tscn"
+new_base_path = "res://familiars/base/L2_gorith.tscn"
 plus_defense = 5
 
 [node name="path_text" type="Node" parent="evolutions/gorith" unique_id=2041918598]
@@ -53,7 +53,7 @@ text = Array[String](["Path of the Boar"])
 [node name="carn" type="Node" parent="evolutions" unique_id=2042912521 node_paths=PackedStringArray("path_text")]
 script = ExtResource("6_86yxp")
 path_text = NodePath("path_text")
-new_base_path = "res://familiars/base/L2_carn.tscn"
+new_base_path = "res://familiars/base/L2_garn.tscn"
 plus_attack = 5
 
 [node name="path_text" type="Node" parent="evolutions/carn" unique_id=1703794282]

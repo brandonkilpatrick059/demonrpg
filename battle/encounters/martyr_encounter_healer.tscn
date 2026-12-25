@@ -12,24 +12,24 @@ music = ExtResource("2_o55ub")
 
 [node name="L1martyr" parent="." unique_id=1826426800 instance=ExtResource("5_pdq1r")]
 visible = false
-max_hp = 25
-current_hp = 25
+max_hp = 18
+current_hp = 18
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "STAB"])
 
 [node name="L1martyr2" parent="." unique_id=1657065563 instance=ExtResource("5_pdq1r")]
 visible = false
-max_hp = 25
-current_hp = 25
+max_hp = 18
+current_hp = 18
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "STAB"])
 
 [node name="L1martyr3" parent="." unique_id=1361861654 instance=ExtResource("5_pdq1r")]
 visible = false
-max_hp = 25
-current_hp = 25
+max_hp = 18
+current_hp = 18
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "STAB"])
 
 [node name="L2byle" parent="." unique_id=1170432072 instance=ExtResource("4_o55ub")]
-max_hp = 60
-current_hp = 60
+max_hp = 35
+current_hp = 35
 magic = 10
 action_cadence_0 = Array[String](["HEAL", "HEAL", "HEAL", "ATTACK"])

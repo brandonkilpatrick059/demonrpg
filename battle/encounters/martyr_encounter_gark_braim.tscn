@@ -16,15 +16,24 @@ visible = false
 position = Vector2(63.68, 585.98)
 max_hp = 15
 current_hp = 15
+attack = 1
+defense = 1
+speed = 1
 action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "EVIL EYE", "ATTACK"])
 
 [node name="L1martyr" parent="." unique_id=1186111173 instance=ExtResource("5_nj4m5")]
 visible = false
 max_hp = 18
 current_hp = 18
+defense = 1
+speed = 1
+magic = 1
 action_cadence_0 = Array[String](["ATTACK", "ATTACK", "DEFEND", "STAB"])
 
 [node name="L1braim" parent="." unique_id=1658016037 instance=ExtResource("5_wahs4")]
 max_hp = 15
 current_hp = 15
+attack = 2
+speed = 1
+magic = 1
 action_cadence_0 = Array[String](["BLOCK", "BLOCK", "FEED", "ATTACK"])
