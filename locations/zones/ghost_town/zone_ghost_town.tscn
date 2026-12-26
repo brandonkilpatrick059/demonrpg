@@ -1477,12 +1477,6 @@ position = Vector2(1320, 1536)
 encounter = ExtResource("38_w2q8d")
 sprite_frames = ExtResource("39_h3wx6")
 
-[node name="ShadeMonster_wraith_ghost2" parent="encounters" unique_id=425511279 instance=ExtResource("37_h3wx6")]
-z_index = 2
-position = Vector2(1560, 2088)
-encounter = ExtResource("44_q45no")
-sprite_frames = ExtResource("39_h3wx6")
-
 [node name="interactable_area_gate" type="Area2D" parent="." unique_id=2015488251 node_paths=PackedStringArray("run_scripts") groups=["interactable"]]
 z_index = 3
 position = Vector2(3192, -2568)

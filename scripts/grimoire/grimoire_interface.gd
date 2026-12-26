@@ -11,9 +11,6 @@ func set_callback(node : Node):
 
 func summary_callback():
 	callback_node.grimoire_callback()
-	#there shouldn't be any familiars with sigils in this list but JUST IN CASE
-	for familiar : Familiar in $FamiliarRoster.get_known_roster():
-		Sigil.return_sigil(familiar.get_sigil())
 	queue_free()
 
 func _ready() -> void:

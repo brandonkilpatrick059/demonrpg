@@ -383,12 +383,6 @@ position = Vector2(432, -1080)
 encounter = ExtResource("15_koys4")
 sprite_frames = ExtResource("14_koys4")
 
-[node name="ShadeMonster_cur_three2" parent="encounters" unique_id=1362771020 instance=ExtResource("12_8tcdm")]
-z_index = 2
-position = Vector2(1224, -72)
-encounter = ExtResource("15_koys4")
-sprite_frames = ExtResource("14_koys4")
-
 [node name="ShadeMonster_cur_four" parent="encounters" unique_id=1686184752 instance=ExtResource("12_8tcdm")]
 z_index = 2
 position = Vector2(840, -1320)

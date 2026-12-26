@@ -84,7 +84,7 @@ var current_action_cadence : int = 0
 var action_cadence_index : int = 0
 
 var hostile : bool = false
-var dead : bool = false
+@export var dead : bool = false
 
 @export var battle_buffs : Array[BattleBuff] = []
 

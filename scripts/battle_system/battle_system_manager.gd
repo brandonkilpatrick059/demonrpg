@@ -688,6 +688,7 @@ var viable_two_adacent_indexes : Array[int] = []
 func handle_two_adjacent_target_input():
 	if(targeted_familiars.size() == 0 &&
 	targetable_familiars.size() > 0):
+		two_adjacent_index = 0
 		get_viable_two_adjacent_indexes()
 		while(two_adjacent_index < max_two_adjacent_indexes):
 			if(get_two_adjacent_index(two_adjacent_index).size() > 0 and 

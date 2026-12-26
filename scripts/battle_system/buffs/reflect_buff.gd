@@ -25,7 +25,7 @@ func get_announcement_english(buff_holder : Familiar) -> String:
 	return announcement
 
 func get_type():
-	return "defend"
+	return "deflect"
 
 func stack(stack_buff : BattleBuff):
 	pass
