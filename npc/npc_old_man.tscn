@@ -144,7 +144,7 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text5" type="Node" parent="dialog/queue_1" unique_id=5461448]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["She came through here not long ago."])
+text = Array[String](["She came through here not long ago"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text6" type="Node" parent="dialog/queue_1" unique_id=1613100778]
@@ -160,13 +160,13 @@ texts = [NodePath("Text"), NodePath("Text2"), NodePath("Text3"), NodePath("Text4
 [node name="Text" type="Node" parent="dialog/queue_2" unique_id=960503870]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["You ain't got much hope if you wanna go after yer [color=red]Sister[/color]."])
+text = Array[String](["You ain't got much hope if you wanna go after yer [color=red]Sister[/color]"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text2" type="Node" parent="dialog/queue_2" unique_id=494870839]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["She crossed over the gorge to [color=blue]Nineveh Town[/color]."])
+text = Array[String](["She crossed over the gorge to [color=blue]Nineveh Town[/color]"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text3" type="Node" parent="dialog/queue_2" unique_id=347968105]
@@ -178,7 +178,7 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text4" type="Node" parent="dialog/queue_2" unique_id=1626349701]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["And the flooding's destroyed it since then."])
+text = Array[String](["And the flooding's destroyed it since then"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text5" type="Node" parent="dialog/queue_2" unique_id=908477995]
@@ -190,19 +190,19 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text6" type="Node" parent="dialog/queue_2" unique_id=852982953]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["You ain't got no chance to make it on foot."])
+text = Array[String](["You ain't got no chance to make it on foot"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text7" type="Node" parent="dialog/queue_2" unique_id=1366243009]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["At least, going above ground."])
+text = Array[String](["At least, going above ground"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text8" type="Node" parent="dialog/queue_2" unique_id=1509155881]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["There may still be a way through the [color=blue]Coal Mines[/color]."])
+text = Array[String](["There may still be a way through the [color=blue]Coal Mines[/color]"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text9" type="Node" parent="dialog/queue_2" unique_id=2110674614]
@@ -235,13 +235,13 @@ sound_stream = ExtResource("8_5dbpe")
 [node name="Text3" type="Node" parent="dialog/queue_3" unique_id=435883269]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["My mining days are long behind me, miss."])
+text = Array[String](["My mining days are long behind me, miss"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text4" type="Node" parent="dialog/queue_3" unique_id=2115048033]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["I can't quite remember it now."])
+text = Array[String](["I can't quite remember it now"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text5" type="Node" parent="dialog/queue_3" unique_id=205110204]
@@ -253,7 +253,7 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text6" type="Node" parent="dialog/queue_3" unique_id=220261849]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["Back before the winter of '22."])
+text = Array[String](["Back before the winter of '22"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text7" type="Node" parent="dialog/queue_3" unique_id=1159264132]
@@ -281,7 +281,7 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text3" type="Node" parent="dialog/queue_4" unique_id=1005136654]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["And try to catch a glimpse of [color=red]The Heiress[/color] riding her horse."])
+text = Array[String](["And try to catch a glimpse of [color=red]The Heiress[/color] riding her horse"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text4" type="Node" parent="dialog/queue_4" unique_id=701696154]
@@ -299,7 +299,7 @@ metadata/_custom_type_script = "uid://xtykxchs28xu"
 [node name="Text6" type="Node" parent="dialog/queue_4" unique_id=1146339859]
 script = ExtResource("6_o8uqu")
 language_map = Array[String](["english"])
-text = Array[String](["It's all so faded now."])
+text = Array[String](["It's all so faded now"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="Text7" type="Node" parent="dialog/queue_4" unique_id=814108361]

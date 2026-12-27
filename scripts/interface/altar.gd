@@ -25,6 +25,14 @@ var interact_timer := Timer.new()
 
 @export var location_name : String = ""
 @export var location_scene_path : String = ""
+@export var suggested_level : int = 0
+@export var suggested_hp : int = 0
+@export var dangerous : bool = false
+
+var warning_1_english : String = "[color=white]You are in a[/color] [color=red]dangerous place[/color]"
+var warning_2_english : String = "[color=white]Hesitate before[/color] [color=yellow]overwriting progress[/color]"
+var currently_warning : bool = false
+var has_been_warned : bool = false
 
 func _ready():
 	audio_player.bus = "effects"
@@ -34,19 +42,40 @@ func _ready():
 
 func interact():
 	if(interact_timer.is_stopped()):
-		action_menu = load("res://interface/generic_action_menu.tscn").instantiate()
-		add_child(action_menu)
-		var camera : Camera2D = get_tree().get_first_node_in_group("camera")
-		action_menu.global_position = camera.get_screen_center_position()
-		set_basic_actions()
-		main_mode = true
-		action_menu.set_active()
-		action_menu.set_parent_node(self)
-		var player_ref : Player = get_tree().get_first_node_in_group("player")
-		player_ref.hide_location_text()
-		player_ref.freeze_input()
-		audio_player.stream = load("res://audio/effects/bell_full_low.ogg")
-		audio_player.play()
+		if(dangerous and not has_been_warned):
+			warn_player()
+			has_been_warned = true
+			currently_warning = true
+			#var player_ref : Player = get_tree().get_first_node_in_group("player")
+			#if(player_ref.get_combined_levels() < suggested_level ||
+			#player_ref.get_combined_current_hp() < suggested_hp):
+				#warn_player()
+				#currently_warning = true
+		else:
+			start_altar()
+
+func start_altar():
+	action_menu = load("res://interface/generic_action_menu.tscn").instantiate()
+	add_child(action_menu)
+	var camera : Camera2D = get_tree().get_first_node_in_group("camera")
+	action_menu.global_position = camera.get_screen_center_position()
+	set_basic_actions()
+	main_mode = true
+	action_menu.set_active()
+	action_menu.set_parent_node(self)
+	var player_ref : Player = get_tree().get_first_node_in_group("player")
+	player_ref.hide_location_text()
+	player_ref.freeze_input()
+	audio_player.stream = load("res://audio/effects/bell_full_low.ogg")
+	audio_player.play()
+
+func warn_player():
+	var player_ref : Player = get_tree().get_first_node_in_group("player")
+	var text_1 := Text.new()
+	text_1.set_text([warning_1_english])
+	var text_2 := Text.new()
+	text_2.set_text([warning_2_english])
+	player_ref.play_texts([text_1,text_2],[true,true])
 
 func set_basic_actions():
 	var player_ref : Player = get_tree().get_first_node_in_group("player")
@@ -440,6 +469,10 @@ func play_sound(stream : AudioStream):
 	audio_player.play()
 
 func _physics_process(delta: float) -> void:
+	var player_ref : Player = get_tree().get_first_node_in_group("player")
+	if(currently_warning and not player_ref.input_is_frozen()):
+		start_altar()
+		currently_warning = false
 	if(view_all_familiars_mode and (Input.is_action_just_pressed("action_2") || 
 	Input.is_action_just_pressed("select"))):
 		view_all_familiars_mode = false

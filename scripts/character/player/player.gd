@@ -619,7 +619,24 @@ func has_equipped_items():
 		if(familiar.get_equipped_item() != null):
 			has_them = true
 	return has_them
-	
+
+func get_combined_levels() -> int:
+	var all_familiars : Array[Familiar] = []
+	all_familiars.append_array(familiar_team)
+	all_familiars.append_array(stored_familiars)
+	var total_level : int = 0
+	for familiar : Familiar in all_familiars:
+		total_level = total_level + familiar.get_level()
+	return total_level
+
+func get_combined_current_hp() -> int:
+	var all_familiars : Array[Familiar] = []
+	all_familiars.append_array(familiar_team)
+	all_familiars.append_array(stored_familiars)
+	var total_current_hp : int = 0
+	for familiar : Familiar in all_familiars:
+		total_current_hp = total_current_hp + familiar.get_current_hp()
+	return total_current_hp
 
 func get_stored_equip_items() -> Array[EquipItem]:
 	return stored_equip_items

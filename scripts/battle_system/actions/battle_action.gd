@@ -14,7 +14,7 @@ var energy_cost : int = 0
 var damage_type : DamageType = DamageType.NONE
 
 var slain_english : String = "[TEAM][TARGET] is slain"
-var snared_english : String = "[TEAM][TARGET] is bound to this world by SNARE"
+var snared_english : String = "... But [TEAM][TARGET] is [color=yellow]BOUND[/color] to this world"
 var friendly_english : String = "your "
 var hostile_english : String = "hostile "
 var display_color : String = ""
@@ -89,6 +89,8 @@ func kill_target(actor: Familiar, target : Familiar):
 		battle_sys_ref = get_tree().get_first_node_in_group("battle_system")
 		battle_sys_ref.play_sound(load("res://audio/effects/evil_eye.ogg"))
 		var snared_message : String = get_snared_message(actor, target)
+		var slain_message : String = get_slain_message(actor, target)
+		battle_sys_ref.play_messages([slain_message])
 		battle_sys_ref.play_messages([snared_message])
 	else:
 		target.kill()

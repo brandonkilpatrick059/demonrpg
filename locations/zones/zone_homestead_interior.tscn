@@ -567,7 +567,7 @@ shape = SubResource("RectangleShape2D_msxrq")
 
 [node name="play_texts2" type="Node" parent="interactable_area_book" unique_id=1539228422 node_paths=PackedStringArray("texts")]
 script = ExtResource("13_u7vsm")
-texts = [NodePath("text"), NodePath("text2"), NodePath("text3"), NodePath("text4"), NodePath("text6"), NodePath("text7"), NodePath("text8"), NodePath("text9")]
+texts = [NodePath("text"), NodePath("text2"), NodePath("text3"), NodePath("text4"), NodePath("text6"), NodePath("text8"), NodePath("text9")]
 
 [node name="text" type="Node" parent="interactable_area_book/play_texts2" unique_id=1296131547]
 script = ExtResource("14_kpw7i")
@@ -577,32 +577,27 @@ text = Array[String](["(It's my [color=red]Older Sister's[/color] handwriting...
 [node name="text2" type="Node" parent="interactable_area_book/play_texts2" unique_id=1579168884]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["\"I hope you are still alive.\""])
+text = Array[String](["\"I hope you are still alive\""])
 
 [node name="text3" type="Node" parent="interactable_area_book/play_texts2" unique_id=2056689358]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["\"I know you will never forgive me.\""])
+text = Array[String](["\"I know you will never forgive me\""])
 
 [node name="text4" type="Node" parent="interactable_area_book/play_texts2" unique_id=1342373890]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["\"But I will never forgive our so-called 'family' for what they have done.\""])
+text = Array[String](["\"But I will never forgive our so-called 'family' for what they have done\""])
 
 [node name="text6" type="Node" parent="interactable_area_book/play_texts2" unique_id=254139252]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["\"Please, do not try to find me.\""])
-
-[node name="text7" type="Node" parent="interactable_area_book/play_texts2" unique_id=384474444]
-script = ExtResource("14_kpw7i")
-language_map = Array[String](["english"])
-text = Array[String](["\"Do not do what I have done.\""])
+text = Array[String](["\"Please, do not try to find me\""])
 
 [node name="text8" type="Node" parent="interactable_area_book/play_texts2" unique_id=943748464]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["\"Go as far away from this place as you can.\""])
+text = Array[String](["\"Go as far away from this place as you can\""])
 
 [node name="text9" type="Node" parent="interactable_area_book/play_texts2" unique_id=863300120]
 script = ExtResource("14_kpw7i")

@@ -1412,6 +1412,7 @@ position = Vector2(1632, 1272)
 script = ExtResource("20_x4tko")
 location_name = "RUINED ESTATE"
 location_scene_path = "res://locations/zones/ghost_town/zone_ghost_town.tscn"
+dangerous = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="altar2" unique_id=407038929]
 position = Vector2(24, 12)

@@ -27,7 +27,7 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 	return ret_string
 
 func _ready() -> void:
-	action_name = "SNARE"
+	action_name = "BIND"
 	target_type = TargetType.ANY_BUT_SELF
 	energy_cost = 3
 

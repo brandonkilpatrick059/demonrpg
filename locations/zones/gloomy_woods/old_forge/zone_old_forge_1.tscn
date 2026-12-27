@@ -460,6 +460,8 @@ position = Vector2(1344, 480)
 script = ExtResource("26_j04qn")
 location_name = "OLD FORGE"
 location_scene_path = "res://locations/zones/gloomy_woods/old_forge/zone_old_forge_1.tscn"
+suggested_hp = 40
+dangerous = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="altar" unique_id=490030388]
 position = Vector2(24, 12)

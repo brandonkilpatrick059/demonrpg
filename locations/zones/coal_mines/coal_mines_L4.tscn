@@ -552,6 +552,7 @@ position = Vector2(48, 1056)
 script = ExtResource("17_ouobd")
 location_name = "DEEP COAL MINES"
 location_scene_path = "res://locations/zones/coal_mines/coal_mines_L1.tscn"
+dangerous = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="altar" unique_id=447776800]
 position = Vector2(24, 12)

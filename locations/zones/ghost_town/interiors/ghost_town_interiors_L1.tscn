@@ -1140,6 +1140,7 @@ position = Vector2(984, -1680)
 script = ExtResource("27_fwl25")
 location_name = "FORGOTTEN CHAPEL"
 location_scene_path = "res://locations/zones/ghost_town/interiors/ghost_town_interiors_L1.tscn"
+dangerous = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="altar" unique_id=1503590487]
 position = Vector2(24, 12)
