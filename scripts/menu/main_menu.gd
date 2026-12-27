@@ -26,6 +26,7 @@ func _ready() -> void:
 	grimoire_timer.one_shot = true
 	add_child(grimoire_timer)
 	var saves_exist : bool = false
+	Sigil.reset() #reset the sigil manager
 	saves_exist = $save_load_manager.saves_exist()
 	if(saves_exist):
 		menu_buttons = ["NEW","LOAD","GRIMOIRE","AUDIO","VIDEO","CONTROLS"]

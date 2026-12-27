@@ -53,4 +53,6 @@ static func checkout_sigil(sigil : String):
 
 static func return_sigil(sigil : String):
 	used_sigils.erase(sigil)
-	
+
+static func reset():
+	used_sigils.clear()
