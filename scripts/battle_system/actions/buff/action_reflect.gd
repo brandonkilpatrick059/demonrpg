@@ -51,8 +51,9 @@ func action_process(actor : Familiar, targets : Array[Familiar]):
 	elif(not made_defense):
 		if(targets.size() > 0 and targets[0] != null):
 			var target : Familiar = targets[0]
-			var reflect_buff = load("res://battle/actions/buffs/reflect_buff.tscn").instantiate()
-			target.add_battle_buff(reflect_buff)
+			var defense_buff = load("res://battle/actions/buffs/defend_buff.tscn").instantiate()
+			defense_buff.set_deflect()
+			target.add_battle_buff(defense_buff)
 			actor.play_one_shot_animation("defend")
 			var battle_sys_ref : BattleSystemManager
 			battle_sys_ref = get_tree().get_first_node_in_group("battle_system")

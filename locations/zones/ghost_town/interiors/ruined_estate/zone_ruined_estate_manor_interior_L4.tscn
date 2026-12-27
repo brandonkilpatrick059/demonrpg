@@ -18,8 +18,6 @@
 [ext_resource type="Texture2D" uid="uid://cicmq4ty7hb55" path="res://sprites/props/interior/open_book.png" id="15_po6r6"]
 [ext_resource type="PackedScene" uid="uid://jpi0mka3uwx7" path="res://monsters/wander_point.tscn" id="16_amiir"]
 [ext_resource type="PackedScene" uid="uid://byavvlpqosaqa" path="res://item/state_item.tscn" id="16_ru8wh"]
-[ext_resource type="Texture2D" uid="uid://82x7n3b00e03" path="res://sprites/items/key.png" id="17_hfeh4"]
-[ext_resource type="AudioStream" uid="uid://d32k03f6a60uu" path="res://audio/effects/bell_full_low.ogg" id="17_qhva2"]
 [ext_resource type="Texture2D" uid="uid://iuuvryq1e1qm" path="res://sprites/items/photograph.png" id="18_qe5vw"]
 [ext_resource type="AudioStream" uid="uid://drisvpi66p3rt" path="res://audio/music/achievment_1.ogg" id="19_g8k0l"]
 [ext_resource type="PackedScene" uid="uid://bpwckup813qhn" path="res://battle/encounters/ghost_town/ruined_estate/geist_encounter.tscn" id="20_qe5vw"]
@@ -543,7 +541,7 @@ text = Array[String](["\"All I see are her lifeless eyes staring back at me... \
 [node name="text5" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=134743815]
 script = ExtResource("12_qhva2")
 language_map = Array[String](["english"])
-text = Array[String](["\"Daddy told me tomorrow the guards will kick the men responsible out of their shacks-\""])
+text = Array[String](["\"Daddy told me tomorrow the guards will evict the men responsible-\""])
 
 [node name="text7" type="Node" parent="props/interactable_area_book_bedroom/play_texts2" unique_id=417964392]
 script = ExtResource("12_qhva2")
@@ -559,23 +557,6 @@ text = Array[String](["(I can't make out the rest)"])
 position = Vector2(24, 0)
 texture = ExtResource("15_po6r6")
 offset = Vector2(12, 4)
-
-[node name="StateItemPickup_manor_gate_key" parent="props" unique_id=1226598247 node_paths=PackedStringArray("pickup_texts") instance=ExtResource("16_ru8wh")]
-z_index = 1
-position = Vector2(216, 240)
-gamestate_name = "MANOR_GATE"
-pickup_texts = [NodePath("Text")]
-sound = ExtResource("17_qhva2")
-
-[node name="key" type="Sprite2D" parent="props/StateItemPickup_manor_gate_key" unique_id=13167292]
-texture = ExtResource("17_hfeh4")
-offset = Vector2(12, -16)
-
-[node name="Text" type="Node" parent="props/StateItemPickup_manor_gate_key" unique_id=1611023045]
-script = ExtResource("12_qhva2")
-language_map = Array[String](["english"])
-text = Array[String](["(The key is labeled: \"Gate\")"])
-metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [node name="StateItemPickup_heiress_photo" parent="props" unique_id=77872960 node_paths=PackedStringArray("pickup_texts") instance=ExtResource("16_ru8wh")]
 z_index = 1
@@ -650,32 +631,38 @@ encounter = ExtResource("20_qe5vw")
 position = Vector2(48, 120)
 up = true
 right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint3" parent="wander_points" unique_id=1310745731 instance=ExtResource("16_amiir")]
 position = Vector2(-240, 120)
 up = true
 right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint4" parent="wander_points" unique_id=1061669723 instance=ExtResource("16_amiir")]
 position = Vector2(-240, -24)
 down = true
 right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint5" parent="wander_points" unique_id=2125526372 instance=ExtResource("16_amiir")]
 position = Vector2(48, -24)
 down = true
 left = true
 right = true
+queue_free_wanderer = false
 
 [node name="WanderPoint6" parent="wander_points" unique_id=1138412159 instance=ExtResource("16_amiir")]
 position = Vector2(216, -24)
 down = true
 left = true
+queue_free_wanderer = false
 
 [node name="WanderPoint7" parent="wander_points" unique_id=442927266 instance=ExtResource("16_amiir")]
 position = Vector2(216, 120)
 up = true
 left = true
+queue_free_wanderer = false
 
 [node name="LockedDoor" parent="." unique_id=1985675524 instance=ExtResource("21_hfeh4")]
 position = Vector2(360, 96)

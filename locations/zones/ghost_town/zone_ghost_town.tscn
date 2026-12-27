@@ -404,7 +404,7 @@ modulate = Color(0.65986115, 0.7197022, 0.7765929, 1)
 position = Vector2(-864, 3480)
 
 [node name="roof" type="Sprite2D" parent="props/train_platform" unique_id=1303813806]
-z_index = 3
+z_index = 4
 position = Vector2(1560, -480)
 texture = ExtResource("11_pnn5r")
 
@@ -462,35 +462,40 @@ texture = ExtResource("10_ag6iq")
 offset = Vector2(12, 0)
 
 [node name="shadow" type="Sprite2D" parent="props/mine_church" unique_id=173425632]
-z_index = 1
+z_index = -1
+z_as_relative = false
 position = Vector2(1506, -312)
 scale = Vector2(1, -1)
 texture = ExtResource("13_kg2mq")
 offset = Vector2(24, 12)
 
 [node name="shadow2" type="Sprite2D" parent="props/mine_church" unique_id=98394018]
-z_index = 1
+z_index = -1
+z_as_relative = false
 position = Vector2(1530, -312)
 scale = Vector2(1, -1)
 texture = ExtResource("13_kg2mq")
 offset = Vector2(24, 12)
 
 [node name="shadow3" type="Sprite2D" parent="props/mine_church" unique_id=55467837]
-z_index = 1
+z_index = -1
+z_as_relative = false
 position = Vector2(1554, -312)
 scale = Vector2(1, -1)
 texture = ExtResource("13_kg2mq")
 offset = Vector2(24, 12)
 
 [node name="shadow4" type="Sprite2D" parent="props/mine_church" unique_id=678976432]
-z_index = 1
+z_index = -1
+z_as_relative = false
 position = Vector2(1578, -312)
 scale = Vector2(1, -1)
 texture = ExtResource("13_kg2mq")
 offset = Vector2(24, 12)
 
 [node name="shadow5" type="Sprite2D" parent="props/mine_church" unique_id=2139321100]
-z_index = 1
+z_index = -1
+z_as_relative = false
 position = Vector2(1608, -312)
 scale = Vector2(0.49935576, -1)
 texture = ExtResource("13_kg2mq")
@@ -1527,7 +1532,7 @@ seal_name = "GHOST_TOWN_2"
 [node name="PentacleSeal3" parent="item_pickups" unique_id=1037369730 instance=ExtResource("35_vmkf8")]
 z_index = 2
 position = Vector2(1392, 1032)
-seal_name = "GHOST_TOWN_2"
+seal_name = "GHOST_TOWN_3"
 
 [node name="EquipItemPickup_sharp_fang" parent="item_pickups" unique_id=1284871677 node_paths=PackedStringArray("item") instance=ExtResource("51_umej4")]
 z_index = 2

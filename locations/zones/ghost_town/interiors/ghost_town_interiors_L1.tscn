@@ -1179,7 +1179,7 @@ damned_name = "GHOST_TOWN_DAMNED"
 familiar_path = "res://familiars/base/L0_ghost_town_damned.tscn"
 
 [node name="EquipItemPickupFang" parent="." unique_id=1226598247 node_paths=PackedStringArray("item") instance=ExtResource("32_c20u2")]
-position = Vector2(888, 168)
+position = Vector2(840, -24)
 gamestate_name = "GHOST_TOWN_FANG_1"
 item = NodePath("EquipItemBluntFang")
 
@@ -1310,4 +1310,4 @@ familiar_min_level = 8
 [node name="EquipItemIronCross" parent="NPC_artifact_dealer/TradeWare5" unique_id=1814602282 instance=ExtResource("48_cmbnm")]
 
 [node name="NPC_seal_trader" parent="." unique_id=1130540548 instance=ExtResource("49_mkjea")]
-position = Vector2(864, -48)
+position = Vector2(-384, 48)

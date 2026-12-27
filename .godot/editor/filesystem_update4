@@ -147,3 +147,10 @@ res://sprites/spritesheets/npc/old_man.tres
 res://scripts/utility/text.gd
 res://locations/zone_manager_test.tscn
 res://locations/zones/coal_mines/coal_mines_L4.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L4.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L3.tscn
+res://battle/actions/buffs/defend_buff.tscn
+res://scripts/battle_system/buffs/defend_buff.gd
+res://scripts/battle_system/actions/buff/action_reflect.gd
+res://scripts/battle_system/actions/spatial/action_push.gd

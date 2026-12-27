@@ -51,6 +51,7 @@ func get_summary(actor : Familiar)-> String:
 	return summary
 
 func visual_effects(pkg : BattlePkg):
+	var final_damage : int = pkg.get_final_damages()[0]
 	var actor : Familiar = pkg.get_actor()
 	var target : Familiar = pkg.get_targets()[0]
 	if(target != null):
@@ -63,41 +64,54 @@ func visual_effects(pkg : BattlePkg):
 		var attack_effect = load("res://battle/effects/stab_effect.tscn").instantiate()
 		target.add_child(attack_effect)
 		attack_effect.position = target.position
+		var hp_particle = load("res://battle/effects/hp_particle.tscn").instantiate()
+		battle_sys_ref.add_child(hp_particle)
+		hp_particle.global_position = target.global_position
+		hp_particle.set_particle(str(final_damage),Color(1.0, 0.26, 0.201, 1.0))
 		battle_sys_ref.play_sound(load("res://audio/effects/hit_2.ogg"))
+		battle_sys_ref.shake_camera_ratio(float(final_damage)/float(target.get_max_hp()))
+
+func get_half_damage(actor : Familiar) -> int:
+	return actor.get_attack()/2 + 1
 
 func get_battle_pkg(actor : Familiar, targets: Array[Familiar]) -> BattlePkg:
 	var target : Familiar = targets[0]
+	var half_damage : int = get_half_damage(actor)
+	var damage : int = half_damage + randi_range(0,half_damage)
+	var final_damage = damage
+	if(final_damage <= 0):
+		final_damage = 1
 	var pkg := BattlePkg.new()
 	pkg.set_damage_type(get_damage_type())
-	pkg.set_final_damages([0])
+	pkg.set_final_damages([final_damage])
 	pkg.set_actor(actor)
 	pkg.set_targets(targets)
 	return pkg
 
-#func apply_pkg_to_target(pkg : BattlePkg):
-	#var final_damage : int = pkg.get_final_damages()[0]
-	#var actor : Familiar = pkg.get_actor()
-	#var target : Familiar = pkg.get_targets()[0]
-	#if(target != null):
-		#var target_hp = target.current_hp
-		#var new_target_hp = target_hp - final_damage
-		#if(new_target_hp <= 0):
-			#new_target_hp = 0
-			#if(!target.is_dead()):
-				#kill_target(actor,target)
-		#target.set_current_hp(new_target_hp)
-#
-#func apply_buffs_to_pkg(pkg : BattlePkg) -> BattlePkg:
-	#var actor : Familiar = pkg.get_actor()
-	#var target : Familiar = pkg.get_targets()[0]
-	#for buff : BattleBuff in actor.get_battle_buffs():
-		#if(buff != null):
-			#pkg = buff.apply_to_pkg(actor,pkg)
-	#if(target != null):
-		#for buff : BattleBuff in target.get_battle_buffs(): 
-			#if(buff != null):
-				#pkg = buff.apply_to_pkg(target,pkg)
-	#return pkg
+func apply_pkg_to_target(pkg : BattlePkg):
+	var final_damage : int = pkg.get_final_damages()[0]
+	var actor : Familiar = pkg.get_actor()
+	var target : Familiar = pkg.get_targets()[0]
+	if(target != null):
+		var target_hp = target.current_hp
+		var new_target_hp = target_hp - final_damage
+		if(new_target_hp <= 0):
+			new_target_hp = 0
+			if(!target.is_dead()):
+				kill_target(actor,target)
+		target.set_current_hp(new_target_hp)
+
+func apply_buffs_to_pkg(pkg : BattlePkg) -> BattlePkg:
+	var actor : Familiar = pkg.get_actor()
+	var target : Familiar = pkg.get_targets()[0]
+	for buff : BattleBuff in actor.get_battle_buffs():
+		if(buff != null):
+			pkg = buff.apply_to_pkg(actor,pkg)
+	if(target != null):
+		for buff : BattleBuff in target.get_battle_buffs(): 
+			if(buff != null):
+				pkg = buff.apply_to_pkg(target,pkg)
+	return pkg
 
 func exit_action(full_action_executed : bool = false):
 	if full_action_executed:
@@ -119,6 +133,10 @@ func action_process(actor : Familiar, targets : Array[Familiar]):
 				battle_sys_ref.start_wait_timer(0.5)
 				var target : Familiar = targets[0]
 				var pkg : BattlePkg = get_battle_pkg(actor, targets)
+				pkg = apply_buffs_to_pkg(pkg)
+				pkg = actor.actor_apply_type_item_buffs(pkg)
+				pkg = target.target_apply_type_item_buffs(pkg)
+				apply_pkg_to_target(pkg)
 				battle_sys_ref.shift_familiar(target,direction)
 				visual_effects(pkg)
 				made_push = true

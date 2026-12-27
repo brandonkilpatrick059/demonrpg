@@ -67,9 +67,9 @@ var energy_buffs : Array[Node] = []
 
 @export var exp_req_for_level_up : Array[int] = [
 	30, #Level 0 -> Level 1
-	500, #Level 1 -> Level 2
-	5000, #Level 2 -> level 3
-	15000, #Level 3 -> Level 4
+	300, #Level 1 -> Level 2
+	3000, #Level 2 -> level 3
+	6000, #Level 3 -> Level 4
 ]
 
 var actions : Array[BattleAction] = []
