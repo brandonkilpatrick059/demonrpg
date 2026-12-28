@@ -18,22 +18,22 @@ speed = 8
 action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])
 
 [node name="L2reaver2" parent="." unique_id=516369183 instance=ExtResource("4_7jwkp")]
-max_hp = 50
-current_hp = 50
+max_hp = 40
+current_hp = 40
 attack = 15
 speed = 8
 action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])
 
 [node name="L2reaver3" parent="." unique_id=1491540363 instance=ExtResource("4_7jwkp")]
-max_hp = 50
-current_hp = 50
+max_hp = 40
+current_hp = 40
 attack = 15
 speed = 8
 action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])
 
 [node name="L2reaver4" parent="." unique_id=1404311219 instance=ExtResource("4_7jwkp")]
-max_hp = 50
-current_hp = 50
+max_hp = 40
+current_hp = 40
 attack = 15
 speed = 8
 action_cadence_0 = Array[String](["SLICE", "SLICE", "SLICE", "FEED"])

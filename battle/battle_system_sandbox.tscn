@@ -5,14 +5,18 @@
 [ext_resource type="PackedScene" uid="uid://cji52mlwppvu1" path="res://familiars/base/L1_martyr.tscn" id="3_xl0jl"]
 [ext_resource type="PackedScene" uid="uid://bmujoy3hf6dor" path="res://familiars/base/L3_volac.tscn" id="4_2a837"]
 [ext_resource type="PackedScene" uid="uid://2kvawkd11f4" path="res://familiars/base/L2_reaver.tscn" id="4_utd3o"]
+[ext_resource type="PackedScene" uid="uid://b180tgxofsfuo" path="res://equip_items/equip_item_iron_coin.tscn" id="5_ew3m0"]
 [ext_resource type="SpriteFrames" uid="uid://cjne1hkkbeurl" path="res://sprites/spritesheets/player/player_body.tres" id="5_ogmts"]
 [ext_resource type="PackedScene" uid="uid://dldo41ympau77" path="res://familiars/base/L2_maleye.tscn" id="6_2a837"]
 [ext_resource type="PackedScene" uid="uid://bfr1438c6fbr0" path="res://player/player.tscn" id="6_f717y"]
+[ext_resource type="PackedScene" uid="uid://bbrckmnvrsvgp" path="res://equip_items/equip_item_stone_coin.tscn" id="7_bhxgs"]
 [ext_resource type="PackedScene" uid="uid://br8pe0ltxqprf" path="res://familiars/base/L2_garn.tscn" id="7_ow41a"]
 [ext_resource type="Texture2D" uid="uid://wsecgsub2ytg" path="res://sprites/effects/mist_2.png" id="8_143nw"]
 [ext_resource type="Script" uid="uid://c8nsbo4604d1a" path="res://utility/wobble.gd" id="9_1nvlj"]
+[ext_resource type="PackedScene" uid="uid://dmy327xf57bml" path="res://equip_items/equip_item_quartz_coin.tscn" id="9_6rqlv"]
 [ext_resource type="Shader" uid="uid://ctbt1f24kbll6" path="res://shaders/rain_shader.gdshader" id="10_utd3o"]
 [ext_resource type="Texture2D" uid="uid://5rlts5urifo0" path="res://sprites/effects/empty_screen_sprite.png" id="11_2a837"]
+[ext_resource type="PackedScene" uid="uid://okuy3yc8m6hs" path="res://equip_items/equip_item_glass_coin.tscn" id="11_oasyy"]
 [ext_resource type="Script" uid="uid://dtp58j4vg44s8" path="res://scripts/utility/rain_effect_layer.gd" id="12_ow41a"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mte6a"]
@@ -50,20 +54,32 @@ is_sandbox = true
 
 [node name="player" type="Node2D" parent="BattleSystem" unique_id=310176509]
 
-[node name="L2reaver" parent="BattleSystem/player" unique_id=888126814 instance=ExtResource("4_utd3o")]
+[node name="L2reaver" parent="BattleSystem/player" unique_id=888126814 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_utd3o")]
 max_hp = 40
 current_hp = 40
 attack = 12
+equipped_item = NodePath("EquipItemIronCoin")
 
-[node name="L3volac" parent="BattleSystem/player" unique_id=1170432072 instance=ExtResource("4_2a837")]
+[node name="EquipItemIronCoin" parent="BattleSystem/player/L2reaver" unique_id=979938698 instance=ExtResource("5_ew3m0")]
+
+[node name="L3volac" parent="BattleSystem/player" unique_id=1170432072 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_2a837")]
 max_hp = 40
 current_hp = 40
+equipped_item = NodePath("EquipItemStoneCoin")
 
-[node name="L2maleye" parent="BattleSystem/player" unique_id=2120251354 instance=ExtResource("6_2a837")]
+[node name="EquipItemStoneCoin" parent="BattleSystem/player/L3volac" unique_id=450257335 instance=ExtResource("7_bhxgs")]
+
+[node name="L2maleye" parent="BattleSystem/player" unique_id=2120251354 node_paths=PackedStringArray("equipped_item") instance=ExtResource("6_2a837")]
 max_hp = 40
 current_hp = 40
+equipped_item = NodePath("EquipItemQuartzCoin")
 
-[node name="L2garn" parent="BattleSystem/player" unique_id=1722867992 instance=ExtResource("7_ow41a")]
+[node name="EquipItemQuartzCoin" parent="BattleSystem/player/L2maleye" unique_id=1208133125 instance=ExtResource("9_6rqlv")]
+
+[node name="L2garn" parent="BattleSystem/player" unique_id=1722867992 node_paths=PackedStringArray("equipped_item") instance=ExtResource("7_ow41a")]
+equipped_item = NodePath("EquipItemGlassCoin")
+
+[node name="EquipItemGlassCoin" parent="BattleSystem/player/L2garn" unique_id=1845063025 instance=ExtResource("11_oasyy")]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)

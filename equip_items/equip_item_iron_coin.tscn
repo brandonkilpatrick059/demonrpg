@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b180tgxofsfuo"]
+
+[ext_resource type="Script" uid="uid://d0hosismj2vbn" path="res://scripts/familiars/equip_item.gd" id="1_4bhkn"]
+[ext_resource type="SpriteFrames" uid="uid://rmi6304p0sm8" path="res://sprites/spritesheets/equip_items/shield.tres" id="2_glcr4"]
+[ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="3_1yvob"]
+[ext_resource type="Script" uid="uid://d2o4p63uxtau6" path="res://scripts/familiars/type_item_sys/post_feed_buff.gd" id="4_4bhkn"]
+
+[node name="EquipItemIronCoin" type="Node2D" unique_id=979938698 node_paths=PackedStringArray("name_text", "description_text", "post_feed_buffs")]
+script = ExtResource("1_4bhkn")
+name_text = NodePath("name")
+description_text = NodePath("description")
+sprite_frames = ExtResource("2_glcr4")
+post_feed_buffs = [NodePath("feed_attack_buff")]
+path_to_self = "res://equip_items/equip_item_iron_coin.tscn"
+
+[node name="name" type="Node" parent="." unique_id=284124591]
+script = ExtResource("3_1yvob")
+language_map = Array[String](["english"])
+text = Array[String](["IRON COIN"])
+
+[node name="description" type="Node" parent="." unique_id=1495079430]
+script = ExtResource("3_1yvob")
+language_map = Array[String](["english"])
+text = Array[String](["[color=green]+2[/color][color=green][color=red] CONSUMED [/color][color=yellow]ATTACK[/color]"])
+
+[node name="feed_attack_buff" type="Node" parent="." unique_id=25413987]
+script = ExtResource("4_4bhkn")
+buff_consumed_stat_by = 2
+buff_consumed_stat_name = "attack"

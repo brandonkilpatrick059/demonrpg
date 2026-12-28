@@ -32,8 +32,12 @@
 [ext_resource type="PackedScene" uid="uid://dslgdul1acjoc" path="res://battle/encounters/ghost_town/walker_stalker.tscn" id="28_cmbnm"]
 [ext_resource type="Texture2D" uid="uid://l77vpgovl8o0" path="res://sprites/props/exterior/altar.png" id="28_csypn"]
 [ext_resource type="PackedScene" uid="uid://0vkyde2rl1nk" path="res://utility/location_text.tscn" id="29_csypn"]
+[ext_resource type="PackedScene" uid="uid://iq1ktd2r8own" path="res://battle/encounters/ghost_town/cur_vessels.tscn" id="29_ooitk"]
+[ext_resource type="PackedScene" uid="uid://b3y7f8sgx1xkp" path="res://battle/encounters/ghost_town/garn_gark_martyr.tscn" id="30_y2t6f"]
+[ext_resource type="PackedScene" uid="uid://b1akesejy3q52" path="res://battle/encounters/ghost_town/walker_braims.tscn" id="31_6ypoh"]
 [ext_resource type="PackedScene" uid="uid://cam847702142m" path="res://monsters/damned.tscn" id="31_52klf"]
 [ext_resource type="PackedScene" uid="uid://cr8xx07o12v1d" path="res://item/equip_item_pickup.tscn" id="32_c20u2"]
+[ext_resource type="PackedScene" uid="uid://r5gmmcxeclxf" path="res://battle/encounters/ghost_town/byle_maleye_stalf.tscn" id="32_y2t6f"]
 [ext_resource type="AudioStream" uid="uid://dn5tkfrjcwfit" path="res://audio/music/overworld_2.ogg" id="33_55vpi"]
 [ext_resource type="PackedScene" uid="uid://cci1ti3tgr2o2" path="res://equip_items/equip_item_blunt_fang.tscn" id="33_e8j2x"]
 [ext_resource type="PackedScene" uid="uid://5p4stnatam7k" path="res://equip_items/equip_item_cloudy_cross.tscn" id="34_e8j2x"]
@@ -49,6 +53,10 @@
 [ext_resource type="PackedScene" uid="uid://dn52hnkkim3qh" path="res://equip_items/equip_item_kite_shield.tscn" id="47_a0r67"]
 [ext_resource type="PackedScene" uid="uid://k801nabskh5q" path="res://equip_items/equip_item_iron_cross.tscn" id="48_cmbnm"]
 [ext_resource type="PackedScene" uid="uid://blf55kw550rna" path="res://npc/npc_seal_trader.tscn" id="49_mkjea"]
+[ext_resource type="PackedScene" uid="uid://b180tgxofsfuo" path="res://equip_items/equip_item_iron_coin.tscn" id="53_k7guu"]
+[ext_resource type="PackedScene" uid="uid://dmy327xf57bml" path="res://equip_items/equip_item_quartz_coin.tscn" id="54_do2gd"]
+[ext_resource type="PackedScene" uid="uid://okuy3yc8m6hs" path="res://equip_items/equip_item_glass_coin.tscn" id="55_t3h2y"]
+[ext_resource type="PackedScene" uid="uid://bbrckmnvrsvgp" path="res://equip_items/equip_item_stone_coin.tscn" id="56_g6cuc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qpjh"]
 size = Vector2(24, 24)
@@ -691,7 +699,7 @@ shape = SubResource("RectangleShape2D_rnyrv")
 
 [node name="play_texts2" type="Node" parent="interactable_area_book_1" unique_id=1810562665 node_paths=PackedStringArray("texts")]
 script = ExtResource("9_cyr5h")
-texts = [NodePath("text"), NodePath("text2"), NodePath("text3"), NodePath("text4"), NodePath("text5")]
+texts = [NodePath("text"), NodePath("text2"), NodePath("text3"), NodePath("text6"), NodePath("text6"), NodePath("text5")]
 
 [node name="text" type="Node" parent="interactable_area_book_1/play_texts2" unique_id=1970243781]
 script = ExtResource("10_cgafi")
@@ -706,12 +714,17 @@ text = Array[String](["(I can make out some of the text)"])
 [node name="text3" type="Node" parent="interactable_area_book_1/play_texts2" unique_id=1675231132]
 script = ExtResource("10_cgafi")
 language_map = Array[String](["english"])
-text = Array[String](["\"The cold has come early this year.\""])
+text = Array[String](["\"The cold has come early this year\""])
+
+[node name="text6" type="Node" parent="interactable_area_book_1/play_texts2" unique_id=1227269113]
+script = ExtResource("10_cgafi")
+language_map = Array[String](["english"])
+text = Array[String](["\"Some folks say a snowstorm is just around the corner\""])
 
 [node name="text4" type="Node" parent="interactable_area_book_1/play_texts2" unique_id=1384594565]
 script = ExtResource("10_cgafi")
 language_map = Array[String](["english"])
-text = Array[String](["\"Morgan's cough has gotten worse...\""])
+text = Array[String](["\"We're hardly prepared for winter as it is...\""])
 
 [node name="text5" type="Node" parent="interactable_area_book_1/play_texts2" unique_id=1847657173]
 script = ExtResource("10_cgafi")
@@ -754,12 +767,12 @@ text = Array[String](["\"Mr.Drumond raised the price of bread again-\""])
 [node name="text4" type="Node" parent="interactable_area_book_3/play_texts2" unique_id=860710898]
 script = ExtResource("10_cgafi")
 language_map = Array[String](["english"])
-text = Array[String](["\"And a ton of coal has never been heavier.\""])
+text = Array[String](["\"And a ton of coal has never been heavier\""])
 
 [node name="text6" type="Node" parent="interactable_area_book_3/play_texts2" unique_id=1974550129]
 script = ExtResource("10_cgafi")
 language_map = Array[String](["english"])
-text = Array[String](["\"Some of us fear for our families this coming winter...\""])
+text = Array[String](["\"There might not be enough food to get us through the winter...\""])
 
 [node name="text5" type="Node" parent="interactable_area_book_3/play_texts2" unique_id=1958452163]
 script = ExtResource("10_cgafi")
@@ -802,7 +815,7 @@ text = Array[String](["\"Smoke is billowing from the chimneys of [color=blue]The
 [node name="text4" type="Node" parent="interactable_area_book_6/play_texts2" unique_id=219206109]
 script = ExtResource("10_cgafi")
 language_map = Array[String](["english"])
-text = Array[String](["\"While we have no furniture left to chop up for firewood.\""])
+text = Array[String](["\"While we have no furniture left to chop up for firewood\""])
 
 [node name="text6" type="Node" parent="interactable_area_book_6/play_texts2" unique_id=1809096837]
 script = ExtResource("10_cgafi")
@@ -855,12 +868,12 @@ text = Array[String](["\"Mr.Drumond has a whole stable of well-bred horses-\""])
 [node name="text4" type="Node" parent="interactable_area_book_2/play_texts2" unique_id=1609955521]
 script = ExtResource("10_cgafi")
 language_map = Array[String](["english"])
-text = Array[String](["\"But his most prized horse was a gift for [color=red]The Heiress[/color].\""])
+text = Array[String](["\"But his most prized horse was a gift for [color=red]The Heiress[/color]\""])
 
 [node name="text5" type="Node" parent="interactable_area_book_2/play_texts2" unique_id=1512419733]
 script = ExtResource("10_cgafi")
 language_map = Array[String](["english"])
-text = Array[String](["\"She spent all Summer riding it round the lawn of [color=blue]The Estate[/color].\""])
+text = Array[String](["\"She spent all Spring riding it round the lawn of [color=blue]The Estate[/color]\""])
 
 [node name="text6" type="Node" parent="interactable_area_book_2/play_texts2" unique_id=1871002861]
 script = ExtResource("10_cgafi")
@@ -994,73 +1007,73 @@ nodes = [NodePath("../../interactable_area_bookshelf")]
 [node name="ShadeMonster_multi_encounter" parent="encounters" unique_id=1034126645 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(552, 120)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter2" parent="encounters" unique_id=331820355 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(48, 168)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter3" parent="encounters" unique_id=1783468006 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(432, -432)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter4" parent="encounters" unique_id=1301597176 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(72, -456)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter5" parent="encounters" unique_id=1907331239 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-504, -1008)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter6" parent="encounters" unique_id=786308600 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-72, -1656)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter7" parent="encounters" unique_id=1464380255 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-384, -1656)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter8" parent="encounters" unique_id=1092709001 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(360, -1632)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter9" parent="encounters" unique_id=1092935773 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-456, -2160)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter10" parent="encounters" unique_id=970457104 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-432, -2232)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter11" parent="encounters" unique_id=374513670 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-432, -2760)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="ShadeMonster_multi_encounter12" parent="encounters" unique_id=372129983 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-360, -2784)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl")])
+multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
 [node name="monster_fence" type="StaticBody2D" parent="." unique_id=326799641]
@@ -1308,6 +1321,45 @@ trade_cost = NodePath("TradeCost3")
 familiar_min_level = 8
 
 [node name="EquipItemIronCross" parent="NPC_artifact_dealer/TradeWare5" unique_id=1814602282 instance=ExtResource("48_cmbnm")]
+
+[node name="TradeWare6" parent="NPC_artifact_dealer" unique_id=173333924 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
+trade_item = NodePath("EquipItemIronCoin")
+trade_cost = NodePath("TradeCost3")
+
+[node name="TradeCost3" parent="NPC_artifact_dealer/TradeWare6" unique_id=999108879 instance=ExtResource("45_55vpi")]
+familiar_min_level = 6
+familiar_req_type = "ACOLYTE"
+
+[node name="EquipItemIronCoin" parent="NPC_artifact_dealer/TradeWare6" unique_id=1402993443 instance=ExtResource("53_k7guu")]
+
+[node name="TradeWare7" parent="NPC_artifact_dealer" unique_id=820094193 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
+trade_item = NodePath("EquipItemQuartzCoin")
+trade_cost = NodePath("TradeCost3")
+
+[node name="TradeCost3" parent="NPC_artifact_dealer/TradeWare7" unique_id=700516718 instance=ExtResource("45_55vpi")]
+familiar_min_level = 5
+
+[node name="EquipItemQuartzCoin" parent="NPC_artifact_dealer/TradeWare7" unique_id=2028267108 instance=ExtResource("54_do2gd")]
+
+[node name="TradeWare8" parent="NPC_artifact_dealer" unique_id=1794936365 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
+trade_item = NodePath("EquipItemGlassCoin")
+trade_cost = NodePath("TradeCost3")
+
+[node name="TradeCost3" parent="NPC_artifact_dealer/TradeWare8" unique_id=1441056953 instance=ExtResource("45_55vpi")]
+familiar_min_level = 5
+familiar_req_type = "FAERIE"
+
+[node name="EquipItemGlassCoin" parent="NPC_artifact_dealer/TradeWare8" unique_id=1854339162 instance=ExtResource("55_t3h2y")]
+
+[node name="TradeWare9" parent="NPC_artifact_dealer" unique_id=396590074 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
+trade_item = NodePath("EquipItemStoneCoin")
+trade_cost = NodePath("TradeCost3")
+
+[node name="TradeCost3" parent="NPC_artifact_dealer/TradeWare9" unique_id=841603728 instance=ExtResource("45_55vpi")]
+familiar_min_level = 5
+familiar_req_type = "BEAST"
+
+[node name="EquipItemStoneCoin" parent="NPC_artifact_dealer/TradeWare9" unique_id=222950137 instance=ExtResource("56_g6cuc")]
 
 [node name="NPC_seal_trader" parent="." unique_id=1130540548 instance=ExtResource("49_mkjea")]
 position = Vector2(-384, 48)

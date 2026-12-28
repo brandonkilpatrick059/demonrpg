@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://gnlmkbsytga2"]
+
+[ext_resource type="Texture2D" uid="uid://dipm12rbu8tri" path="res://sprites/spritesheets/equip_items/coin_glass.png" id="1_oqpav"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6ik5"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gw45c"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_014y8"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrnwr"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jtnwb"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8y6oi"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_13ha6"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v5uwt"]
+atlas = ExtResource("1_oqpav")
+region = Rect2(192, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d6ik5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gw45c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_014y8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrnwr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jtnwb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8y6oi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_13ha6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v5uwt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

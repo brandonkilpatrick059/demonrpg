@@ -11,8 +11,8 @@ opponents = [NodePath("L2wraith"), NodePath("L1ghost"), NodePath("L1ghost2")]
 music = ExtResource("2_x8wav")
 
 [node name="L2wraith" parent="." unique_id=1657065563 instance=ExtResource("3_7omet")]
-max_hp = 25
-current_hp = 25
+max_hp = 30
+current_hp = 30
 action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK"])
 
 [node name="L1ghost" parent="." unique_id=1496941278 instance=ExtResource("4_x8wav")]

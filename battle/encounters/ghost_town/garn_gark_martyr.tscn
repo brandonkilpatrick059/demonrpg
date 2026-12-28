@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://b3y7f8sgx1xkp"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_jf3qb"]
+[ext_resource type="AudioStream" uid="uid://dwsr4t8ydmprb" path="res://audio/music/battle_1.ogg" id="2_3qg8m"]
+[ext_resource type="PackedScene" uid="uid://br8pe0ltxqprf" path="res://familiars/base/L2_garn.tscn" id="3_be81j"]
+[ext_resource type="PackedScene" uid="uid://cji52mlwppvu1" path="res://familiars/base/L1_martyr.tscn" id="4_3qg8m"]
+[ext_resource type="PackedScene" uid="uid://c2fp2021t2vq8" path="res://familiars/base/L1_gark.tscn" id="5_be81j"]
+
+[node name="garn_gark_martyr" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_jf3qb")
+opponents = [NodePath("L2carn"), NodePath("L1martyr"), NodePath("L1martyr2"), NodePath("L1gark")]
+music = ExtResource("2_3qg8m")
+
+[node name="L2carn" parent="." unique_id=1722867992 instance=ExtResource("3_be81j")]
+visible = false
+max_hp = 45
+current_hp = 45
+attack = 8
+defense = 12
+speed = 4
+action_cadence_0 = Array[String](["BLOCK", "PUSH LEFT", "BLOCK", "ATTACK", "STAB", "BLOCK"])
+
+[node name="L1martyr" parent="." unique_id=1657065563 instance=ExtResource("4_3qg8m")]
+visible = false
+max_hp = 35
+current_hp = 35
+attack = 8
+defense = 6
+action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "DEFEND"])
+
+[node name="L1martyr2" parent="." unique_id=1670392938 instance=ExtResource("4_3qg8m")]
+visible = false
+max_hp = 35
+current_hp = 35
+attack = 8
+defense = 6
+action_cadence_0 = Array[String](["ATTACK", "ATTACK", "ATTACK", "DEFEND"])
+
+[node name="L1gark" parent="." unique_id=2120251354 instance=ExtResource("5_be81j")]
+max_hp = 35
+current_hp = 35
+attack = 10
+magic = 10
+action_cadence_0 = Array[String](["EVIL EYE", "ATTACK", "ATTACK", "FEED"])

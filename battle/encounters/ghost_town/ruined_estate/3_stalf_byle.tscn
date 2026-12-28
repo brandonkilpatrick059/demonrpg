@@ -12,29 +12,29 @@ music = ExtResource("2_8j0ys")
 can_escape = false
 
 [node name="L2stalf" parent="." unique_id=2121275838 instance=ExtResource("3_8j0ys")]
-max_hp = 60
-current_hp = 60
+max_hp = 45
+current_hp = 45
 attack = 8
 magic = 15
 action_cadence_0 = Array[String](["ATTACK", "FIRE", "EVIL EYE", "FIRE"])
 
 [node name="L2stalf2" parent="." unique_id=1623234508 instance=ExtResource("3_8j0ys")]
-max_hp = 60
-current_hp = 60
+max_hp = 45
+current_hp = 45
 attack = 8
 magic = 15
 action_cadence_0 = Array[String](["ATTACK", "FIRE", "EVIL EYE", "FIRE"])
 
 [node name="L2stalf3" parent="." unique_id=1071131891 instance=ExtResource("3_8j0ys")]
-max_hp = 60
-current_hp = 60
+max_hp = 45
+current_hp = 45
 attack = 8
 magic = 15
 action_cadence_0 = Array[String](["ATTACK", "FIRE", "EVIL EYE", "FIRE"])
 
 [node name="L2byle" parent="." unique_id=1170432072 instance=ExtResource("4_ab4ux")]
-max_hp = 70
-current_hp = 70
+max_hp = 50
+current_hp = 50
 speed = 8
 magic = 15
 action_cadence_0 = Array[String](["HEAL", "HEAL", "EVIL EYE", "ATTACK"])

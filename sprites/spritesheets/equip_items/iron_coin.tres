@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://jwk3o32qj45j"]
+
+[ext_resource type="Texture2D" uid="uid://cd0efhfsa41g2" path="res://sprites/spritesheets/equip_items/coin_iron.png" id="1_bqy5f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m15wq"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yqj0q"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4kfi4"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s16dn"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41mxo"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1o6x"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fnss"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hyasa"]
+atlas = ExtResource("1_bqy5f")
+region = Rect2(192, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m15wq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yqj0q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4kfi4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s16dn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41mxo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n1o6x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8fnss")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hyasa")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

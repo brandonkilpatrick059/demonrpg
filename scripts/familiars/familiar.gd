@@ -416,7 +416,10 @@ func get_stat_increase_value() -> int:
 
 func get_consume_buff_amount(stat : String) -> int:
 	var final_value : int = 0
-	var feed_buffs : Array[PostFeedBuff] = type.get_post_feed_buffs()
+	var feed_buffs : Array[PostFeedBuff] = []
+	feed_buffs.append_array(type.get_post_feed_buffs())
+	if(equipped_item != null):
+		feed_buffs.append_array(equipped_item.get_post_feed_buffs())
 	for buff in feed_buffs:
 		var buff_to_increase : String = buff.get_buff_consumed_stat_name()
 		if(buff_to_increase == stat):

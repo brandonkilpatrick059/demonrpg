@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b1akesejy3q52"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_uh16u"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_jfv8l"]
+[ext_resource type="PackedScene" uid="uid://5cl0snotsklx" path="res://familiars/base/L1_walker.tscn" id="3_5yyau"]
+[ext_resource type="PackedScene" uid="uid://be8nahf55fp0p" path="res://familiars/base/L1_braim.tscn" id="4_uh16u"]
+
+[node name="walker_braim" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_uh16u")
+opponents = [NodePath("L1walker"), NodePath("L1walker2"), NodePath("L1braim"), NodePath("L1braim2")]
+music = ExtResource("2_jfv8l")
+
+[node name="L1walker" parent="." unique_id=2120251354 instance=ExtResource("3_5yyau")]
+visible = false
+max_hp = 30
+current_hp = 30
+attack = 1
+magic = 10
+action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
+
+[node name="L1walker2" parent="." unique_id=1037086984 instance=ExtResource("3_5yyau")]
+visible = false
+max_hp = 30
+current_hp = 30
+attack = 1
+magic = 10
+action_cadence_0 = Array[String](["WITHER", "WITHER", "WITHER", "WITHER"])
+
+[node name="L1braim" parent="." unique_id=1658016037 instance=ExtResource("4_uh16u")]
+max_hp = 30
+current_hp = 30
+attack = 8
+defense = 10
+speed = 8
+action_cadence_0 = Array[String](["BLOCK", "ATTACK"])
+
+[node name="L1braim2" parent="." unique_id=57324097 instance=ExtResource("4_uh16u")]
+max_hp = 30
+current_hp = 30
+attack = 8
+defense = 10
+speed = 8
+action_cadence_0 = Array[String](["BLOCK", "ATTACK"])

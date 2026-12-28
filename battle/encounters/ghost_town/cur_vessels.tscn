@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://iq1ktd2r8own"]
+
+[ext_resource type="Script" uid="uid://bgf8cw3icgxok" path="res://scripts/battle_system/encounter.gd" id="1_etk7m"]
+[ext_resource type="AudioStream" uid="uid://dmwb2u8xa7t0e" path="res://audio/music/drone_1.ogg" id="2_ir8ms"]
+[ext_resource type="PackedScene" uid="uid://dwyadwknobwiw" path="res://familiars/base/L1_cur.tscn" id="3_etk7m"]
+[ext_resource type="PackedScene" uid="uid://kljr0hxngqkg" path="res://familiars/base/L0_homunculus.tscn" id="4_ir8ms"]
+
+[node name="cur_vessels" type="Node2D" unique_id=1645955725 node_paths=PackedStringArray("opponents")]
+script = ExtResource("1_etk7m")
+opponents = [NodePath("L1cur"), NodePath("L0Homunculus"), NodePath("L0Homunculus2"), NodePath("L0Homunculus3")]
+music = ExtResource("2_ir8ms")
+
+[node name="L1cur" parent="." unique_id=2025998125 instance=ExtResource("3_etk7m")]
+max_hp = 60
+current_hp = 60
+attack = 12
+speed = 8
+action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
+
+[node name="L0Homunculus" parent="." unique_id=691144450 instance=ExtResource("4_ir8ms")]
+max_hp = 30
+current_hp = 30
+action_cadence_0 = Array[String](["ATTACK"])
+
+[node name="L0Homunculus2" parent="." unique_id=1547339737 instance=ExtResource("4_ir8ms")]
+max_hp = 30
+current_hp = 30
+action_cadence_0 = Array[String](["ATTACK"])
+
+[node name="L0Homunculus3" parent="." unique_id=852417733 instance=ExtResource("4_ir8ms")]
+max_hp = 30
+current_hp = 30
+action_cadence_0 = Array[String](["ATTACK"])
