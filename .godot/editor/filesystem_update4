@@ -105,3 +105,4 @@ res://equip_items/equip_item_old_shield.tscn
 res://equip_items/equip_item_stone_coin.tscn
 res://equip_items/equip_item_quartz_coin.tscn
 res://battle/battle_system_sandbox.tscn
+res://sprites/spritesheets/equip_items/stone_coin.tres

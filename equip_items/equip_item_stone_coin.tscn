@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bbrckmnvrsvgp"]
 
 [ext_resource type="Script" uid="uid://d0hosismj2vbn" path="res://scripts/familiars/equip_item.gd" id="1_kdo3h"]
-[ext_resource type="SpriteFrames" uid="uid://rmi6304p0sm8" path="res://sprites/spritesheets/equip_items/shield.tres" id="2_syyyk"]
+[ext_resource type="SpriteFrames" uid="uid://di1uh3txmnr1x" path="res://sprites/spritesheets/equip_items/stone_coin.tres" id="2_kdo3h"]
 [ext_resource type="Script" uid="uid://xtykxchs28xu" path="res://scripts/utility/text.gd" id="3_m0f2q"]
 [ext_resource type="Script" uid="uid://d2o4p63uxtau6" path="res://scripts/familiars/type_item_sys/post_feed_buff.gd" id="4_naw31"]
 
@@ -9,7 +9,7 @@
 script = ExtResource("1_kdo3h")
 name_text = NodePath("name")
 description_text = NodePath("description")
-sprite_frames = ExtResource("2_syyyk")
+sprite_frames = ExtResource("2_kdo3h")
 post_feed_buffs = [NodePath("feed_defense_buff")]
 path_to_self = "res://equip_items/equip_item_stone_coin.tscn"
 

@@ -1272,7 +1272,7 @@ texture = ExtResource("43_mmoru")
 
 [node name="NPC_artifact_dealer" parent="." unique_id=1569602181 node_paths=PackedStringArray("trade_wares") instance=ExtResource("40_i6dfs")]
 position = Vector2(912, -1680)
-trade_wares = [NodePath("TradeWare"), NodePath("TradeWare2"), NodePath("TradeWare3"), NodePath("TradeWare4"), NodePath("TradeWare5")]
+trade_wares = [NodePath("TradeWare"), NodePath("TradeWare2"), NodePath("TradeWare3"), NodePath("TradeWare4"), NodePath("TradeWare5"), NodePath("TradeWare6"), NodePath("TradeWare7"), NodePath("TradeWare8"), NodePath("TradeWare9")]
 
 [node name="TradeWare" parent="NPC_artifact_dealer" unique_id=2102197861 node_paths=PackedStringArray("trade_item", "trade_cost") instance=ExtResource("44_mmoru")]
 trade_item = NodePath("EquipItemCloudyCharm")
