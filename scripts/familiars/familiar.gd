@@ -154,7 +154,9 @@ func gen_stat_increase():
 	stat_increase_value = 1
 	if(randf_range(0.0,1.0) < 0.5):
 		stat_increase = stats[0]
+		stat_increase_value = stat_increase_value + randi_range(0,1)
 	else:
+		#size-2 cause we're not including num actions
 		var random_index = randi_range(0,stats.size()-2)
 		stat_increase = stats[random_index]
 	var roll = randi_range(0,100)

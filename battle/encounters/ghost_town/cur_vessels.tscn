@@ -15,7 +15,7 @@ max_hp = 60
 current_hp = 60
 attack = 12
 speed = 8
-action_cadence_0 = Array[String](["BITE", "BITE", "BITE", "FEED"])
+action_cadence_0 = Array[String](["BITE", "BITE", "FEED", "FEED"])
 
 [node name="L0Homunculus" parent="." unique_id=691144450 instance=ExtResource("4_ir8ms")]
 max_hp = 30

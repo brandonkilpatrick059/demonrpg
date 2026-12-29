@@ -602,7 +602,7 @@ text = Array[String](["\"Go as far away from this place as you can\""])
 [node name="text9" type="Node" parent="interactable_area_book/play_texts2" unique_id=863300120]
 script = ExtResource("14_kpw7i")
 language_map = Array[String](["english"])
-text = Array[String](["\"I am sorry.\""])
+text = Array[String](["\"I am sorry\""])
 
 [node name="open_book" type="Sprite2D" parent="interactable_area_book" unique_id=349463397]
 position = Vector2(24, 40)

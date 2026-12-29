@@ -23,7 +23,7 @@ script = ExtResource("1_o3bwk")
 y_sort_enabled = true
 position = Vector2(12, -3)
 sprite_frames = ExtResource("2_o3bwk")
-frame_progress = 0.94375575
+frame_progress = 0.24266899
 script = ExtResource("3_la6h2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1722730895]
@@ -49,12 +49,12 @@ dark_texts = Array[bool]([true, true, true, true, true])
 [node name="text" type="Node" parent="play_texts" unique_id=567744996]
 script = ExtResource("8_t2765")
 language_map = Array[String](["english"])
-text = Array[String](["[color=white]No harm. No hurt.[/color]"])
+text = Array[String](["[color=white]No hurt me[/color]"])
 
 [node name="text3" type="Node" parent="play_texts" unique_id=1502676697]
 script = ExtResource("8_t2765")
 language_map = Array[String](["english"])
-text = Array[String](["[color=white]Me [color=purple]Seal-Maker[/color] [color=white]yes?[/color] "])
+text = Array[String](["[color=white]Me [color=purple]Seal-Maker[/color], [color=white]yes?[/color] "])
 
 [node name="text5" type="Node" parent="play_texts" unique_id=1222566669]
 script = ExtResource("8_t2765")

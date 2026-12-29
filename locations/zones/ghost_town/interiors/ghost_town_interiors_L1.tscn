@@ -699,7 +699,7 @@ shape = SubResource("RectangleShape2D_rnyrv")
 
 [node name="play_texts2" type="Node" parent="interactable_area_book_1" unique_id=1810562665 node_paths=PackedStringArray("texts")]
 script = ExtResource("9_cyr5h")
-texts = [NodePath("text"), NodePath("text2"), NodePath("text3"), NodePath("text6"), NodePath("text6"), NodePath("text5")]
+texts = [NodePath("text"), NodePath("text2"), NodePath("text3"), NodePath("text6"), NodePath("text4"), NodePath("text5")]
 
 [node name="text" type="Node" parent="interactable_area_book_1/play_texts2" unique_id=1970243781]
 script = ExtResource("10_cgafi")
@@ -1067,12 +1067,6 @@ sprite_frames = ExtResource("25_dai7j")
 [node name="ShadeMonster_multi_encounter11" parent="encounters" unique_id=374513670 instance=ExtResource("23_t3xoq")]
 z_index = 2
 position = Vector2(-432, -2760)
-multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
-sprite_frames = ExtResource("25_dai7j")
-
-[node name="ShadeMonster_multi_encounter12" parent="encounters" unique_id=372129983 instance=ExtResource("23_t3xoq")]
-z_index = 2
-position = Vector2(-360, -2784)
 multi_encounter = Array[PackedScene]([ExtResource("24_s4glu"), ExtResource("26_dai7j"), ExtResource("28_cmbnm"), ExtResource("26_nwvyl"), ExtResource("29_ooitk"), ExtResource("30_y2t6f"), ExtResource("31_6ypoh"), ExtResource("32_y2t6f")])
 sprite_frames = ExtResource("25_dai7j")
 
