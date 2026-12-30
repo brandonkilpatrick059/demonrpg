@@ -229,7 +229,7 @@ bus = &"effects"
 stream = ExtResource("14_h628r")
 volume_db = -16.0
 autoplay = true
-bus = &"effects"
+bus = &"music"
 
 [node name="Gate" parent="." unique_id=1985675524 instance=ExtResource("13_oxy48")]
 position = Vector2(0, 192)

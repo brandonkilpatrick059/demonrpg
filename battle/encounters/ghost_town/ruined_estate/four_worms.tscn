@@ -8,7 +8,6 @@
 script = ExtResource("1_1kntj")
 opponents = [NodePath("L0Worm"), NodePath("L0Worm2"), NodePath("L0Worm3"), NodePath("L0Worm4")]
 music = ExtResource("2_d8kie")
-can_escape = false
 
 [node name="L0Worm" parent="." unique_id=2025998125 instance=ExtResource("3_5an0k")]
 max_hp = 40

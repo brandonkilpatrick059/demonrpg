@@ -9,7 +9,6 @@
 script = ExtResource("1_hvwa4")
 opponents = [NodePath("L2shax"), NodePath("L2shax2"), NodePath("L2shax3"), NodePath("L2stalker")]
 music = ExtResource("2_euydg")
-can_escape = false
 
 [node name="L2shax" parent="." unique_id=749472024 instance=ExtResource("3_o20l5")]
 max_hp = 50

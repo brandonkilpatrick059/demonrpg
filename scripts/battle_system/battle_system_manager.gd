@@ -1195,10 +1195,11 @@ func queue_forced_action(actor : Familiar, action : BattleAction):
 
 func get_combined_action_queue():
 	combined_action_queue.clear()
+	
+	var index = 0
+	combined_action_queue.append_array(player_action_queue)
 	for opponent_action in opponent_action_queue:
 		insert_into_combined_action_queue(opponent_action)
-	for player_action in player_action_queue:
-		insert_into_combined_action_queue(player_action)
 	if(special_action_queue.size() > 0):
 		while(special_action_queue.size() > 0):
 			var special_action = special_action_queue.pop_front()
@@ -1227,7 +1228,7 @@ func insert_into_combined_action_queue(insert_item : ActionQueueItem):
 				new_combined_action_queue.append(item)
 			#if they have equal speed, choose randomly between them
 			elif(item.get_actor().get_speed() == insert_item.get_actor().get_speed()):
-				if(randi_range(0.0,1.0) < 0.5 ): #coin toss
+				if(randi_range(0,100) >= 50 ): #coin toss
 					if(not new_combined_action_queue.has(insert_item)):
 						new_combined_action_queue.append(insert_item)
 						item_appended = true

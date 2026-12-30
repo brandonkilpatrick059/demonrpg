@@ -352,7 +352,7 @@ text = Array[String](["(I can make out some of the text)"])
 [node name="text3" type="Node" parent="interactable_area_book_5/play_texts2" unique_id=640731119]
 script = ExtResource("11_gafim")
 language_map = Array[String](["english"])
-text = Array[String](["\"Things have been different since Jimmy's fight with the checkweighman.\""])
+text = Array[String](["\"Things have been different since Jimmy's fight with the checkweighman\""])
 
 [node name="text4" type="Node" parent="interactable_area_book_5/play_texts2" unique_id=964180062]
 script = ExtResource("11_gafim")
