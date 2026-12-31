@@ -1,0 +1,86 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cpospn1lcrp2"]
+
+[ext_resource type="Texture2D" uid="uid://c6daeclv13yam" path="res://sprites/spritesheets/battle/interface/item_glint.png" id="1_w0tan"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rpam7"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(96, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e1rik"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(96, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8kyk"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7hst"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5rok"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gwtvn"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8tva"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rsa6"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31wa7"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ydgkf"]
+atlas = ExtResource("1_w0tan")
+region = Rect2(96, 0, 24, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rpam7")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e1rik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8kyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w7hst")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5rok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gwtvn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8tva")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7rsa6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31wa7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ydgkf")
+}],
+"loop": 0,
+"name": &"glint",
+"speed": 9.0
+}]

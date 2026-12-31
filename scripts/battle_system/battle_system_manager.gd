@@ -401,8 +401,11 @@ func start_process():
 var player_familiar_index : int = 0
 var finished_input_indexes : Array[int] = []
 var status_shown : bool = false
+var item_glint_shown : bool = false
 func input_process():
-	if(player_familiar_index < player_familiars.size()):
+	if(not item_glint_shown):
+		show_item_glints()
+	elif(player_familiar_index < player_familiars.size()):
 		var current_familiar = player_familiars[player_familiar_index]
 		var num_actions : int = current_familiar.get_num_actions()
 		if(current_familiar != null && not current_familiar.is_dead()):
@@ -432,6 +435,36 @@ func input_new_action(current_familiar : Familiar):
 	elif(status_shown && not awaiting_input):
 		show_action_menu(current_familiar)
 		awaiting_input = true
+
+var positions_index : int = 0
+func show_item_glints():
+	if(positions_index < 4):
+		var opponent_position : FamiliarSlot = opponent_positions[positions_index]
+		var player_position : FamiliarSlot = player_positions[positions_index]
+		if(opponent_position.get_child_count() > 0):
+			var familiar : Familiar = opponent_position.get_child(0)
+			if(familiar.get_equipped_item() != null):
+				opponent_position.show_item_glint()
+				wait_timer.start(0.3)
+		if(player_position.get_child_count() > 0):
+			var familiar : Familiar = player_position.get_child(0)
+			if(familiar.get_equipped_item() != null):
+				player_position.show_item_glint()
+				wait_timer.start(0.3)
+		positions_index = positions_index + 1
+	else:
+		item_glint_shown = true
+	#for position : FamiliarSlot in opponent_positions:
+		#if(position.get_child_count() > 0):
+			#var familiar : Familiar = position.get_child(0)
+			#if(familiar.get_equipped_item() != null):
+				#position.show_item_glint()
+	#for position : FamiliarSlot in player_positions:
+		#if(position.get_child_count() > 0):
+			#var familiar : Familiar = position.get_child(0)
+			#if(familiar.get_equipped_item() != null):
+				#position.show_item_glint()
+	
 
 func show_status(familiar : Familiar):
 	status.global_position = familiar.global_position + Vector2(0,-64)

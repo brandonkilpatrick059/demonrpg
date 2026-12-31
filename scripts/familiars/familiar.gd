@@ -67,7 +67,7 @@ var energy_buffs : Array[Node] = []
 
 @export var exp_req_for_level_up : Array[int] = [
 	30, #Level 0 -> Level 1
-	300, #Level 1 -> Level 2
+	500, #Level 1 -> Level 2
 	3000, #Level 2 -> level 3
 	6000, #Level 3 -> Level 4
 ]
@@ -161,9 +161,9 @@ func gen_stat_increase():
 		stat_increase = stats[random_index]
 	var roll = randi_range(0,100)
 	var rolled_increase = 0
-	if(roll > 70 && roll < 90):
+	if(roll > 75 && roll < 95):
 		rolled_increase = 1
-	elif(roll > 90):
+	elif(roll > 95):
 		rolled_increase = 2
 	stat_increase_value = stat_increase_value + rolled_increase
 

@@ -43,7 +43,7 @@ func get_damage_reduction():
 func stack(stack_buff : BattleBuff):
 	if(stack_buff.is_deflect()):
 		set_deflect()
-		inactive_after_rounds = 2
+		rounds_active = 0
 	else:
 		var stack_reduction = stack_buff.get_damage_reduction()
 		var new_damage_reduction = damage_reduction + stack_reduction

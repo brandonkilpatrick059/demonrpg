@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://dxmosqab7qxhy" path="res://scripts/utility/play_default_animation.gd" id="7_213sk"]
 [ext_resource type="FontFile" uid="uid://bitlv1cop4rx3" path="res://fonts/Tiny5-Regular.ttf" id="9_qcet8"]
 [ext_resource type="PackedScene" uid="uid://b8ur5oaino4d1" path="res://battle/interface/battle_input/battle_mini_status.tscn" id="10_j1qn7"]
+[ext_resource type="SpriteFrames" uid="uid://cpospn1lcrp2" path="res://sprites/spritesheets/battle/interface/item_glint.tres" id="11_83n5i"]
 [ext_resource type="SpriteFrames" uid="uid://ls8yujdwrhbu" path="res://sprites/spritesheets/battle/interface/select_arrow.tres" id="12_5ix18"]
 [ext_resource type="PackedScene" uid="uid://bfh5a8mgq3k77" path="res://battle/interface/battle_message.tscn" id="12_sycs1"]
 [ext_resource type="PackedScene" uid="uid://bi4xmaplnycfb" path="res://battle/interface/battle_input/battle_status.tscn" id="13_qcet8"]
@@ -53,44 +54,51 @@ texture = ExtResource("4_72ene")
 
 [node name="opponent" type="Node2D" parent="familiars" unique_id=1919850254]
 
-[node name="1" type="Node2D" parent="familiars/opponent" unique_id=2031482404 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="1" type="Node2D" parent="familiars/opponent" unique_id=2031482404 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 modulate = Color(1, 1, 1, 0.25098)
 position = Vector2(-108, -38)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow1")
 upgrade_label = NodePath("../upgrade_label1")
 mini_status = NodePath("../BattleMiniStatus1")
+item_glint = NodePath("../item_glint1")
 
-[node name="2" type="Node2D" parent="familiars/opponent" unique_id=1229794576 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="2" type="Node2D" parent="familiars/opponent" unique_id=1229794576 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 modulate = Color(1, 1, 1, 0.25098)
 position = Vector2(-36, -38)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow2")
 upgrade_label = NodePath("../upgrade_label2")
 mini_status = NodePath("../BattleMiniStatus2")
+item_glint = NodePath("../item_glint2")
+glint_delay = 0.3
 
-[node name="3" type="Node2D" parent="familiars/opponent" unique_id=1450257773 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="3" type="Node2D" parent="familiars/opponent" unique_id=1450257773 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 modulate = Color(1, 1, 1, 0.25098)
 position = Vector2(36, -38)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow3")
 upgrade_label = NodePath("../upgrade_label3")
 mini_status = NodePath("../BattleMiniStatus3")
+item_glint = NodePath("../item_glint3")
+glint_delay = 0.6
 
-[node name="4" type="Node2D" parent="familiars/opponent" unique_id=61218693 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="4" type="Node2D" parent="familiars/opponent" unique_id=61218693 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 modulate = Color(1, 1, 1, 0.25098)
 position = Vector2(108, -38)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow4")
 upgrade_label = NodePath("../upgrade_label4")
 mini_status = NodePath("../BattleMiniStatus4")
+item_glint = NodePath("../item_glint4")
+glint_delay = 0.9
 
 [node name="SelectArrow1" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=2020381808]
 visible = false
 z_index = 5
 position = Vector2(-107, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.8324327
+frame_progress = 0.83861077
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow2" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=1886551892]
@@ -98,7 +106,7 @@ visible = false
 z_index = 5
 position = Vector2(-35, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.024523525
+frame_progress = 0.030707614
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow3" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=1162962541]
@@ -106,7 +114,7 @@ visible = false
 z_index = 5
 position = Vector2(36, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.024523525
+frame_progress = 0.030707614
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow4" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=477634836]
@@ -114,7 +122,7 @@ visible = false
 z_index = 5
 position = Vector2(108, -73)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.024523525
+frame_progress = 0.030707614
 script = ExtResource("7_213sk")
 
 [node name="upgrade_label1" type="Label" parent="familiars/opponent" unique_id=450660838]
@@ -181,43 +189,76 @@ visible = false
 z_index = 2
 position = Vector2(108, -11)
 
+[node name="item_glint1" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=60764044]
+position = Vector2(-108, -38)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame = 8
+frame_progress = 1.0
+
+[node name="item_glint2" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=334262039]
+position = Vector2(-36, -38)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame_progress = 0.41240415
+
+[node name="item_glint3" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=1932479879]
+position = Vector2(36, -38)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame_progress = 0.41240415
+
+[node name="item_glint4" type="AnimatedSprite2D" parent="familiars/opponent" unique_id=2100243446]
+position = Vector2(108, -38)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame_progress = 0.41240415
+
 [node name="player" type="Node2D" parent="familiars" unique_id=109880480]
 position = Vector2(0, -8)
 
-[node name="1" type="Node2D" parent="familiars/player" unique_id=436409953 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="1" type="Node2D" parent="familiars/player" unique_id=436409953 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 position = Vector2(-108, 50)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow1")
 upgrade_label = NodePath("../upgrade_label1")
 mini_status = NodePath("../BattleMiniStatus1")
+item_glint = NodePath("../item_glint1")
+glint_delay = 1.2
 
-[node name="2" type="Node2D" parent="familiars/player" unique_id=2123748859 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="2" type="Node2D" parent="familiars/player" unique_id=2123748859 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 position = Vector2(-36, 50)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow2")
 upgrade_label = NodePath("../upgrade_label2")
 mini_status = NodePath("../BattleMiniStatus2")
+item_glint = NodePath("../item_glint2")
+glint_delay = 1.5
 
-[node name="3" type="Node2D" parent="familiars/player" unique_id=1947783539 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="3" type="Node2D" parent="familiars/player" unique_id=1947783539 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 position = Vector2(36, 50)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow3")
 upgrade_label = NodePath("../upgrade_label3")
 mini_status = NodePath("../BattleMiniStatus3")
+item_glint = NodePath("../item_glint3")
+glint_delay = 1.8
 
-[node name="4" type="Node2D" parent="familiars/player" unique_id=1566813537 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status")]
+[node name="4" type="Node2D" parent="familiars/player" unique_id=1566813537 node_paths=PackedStringArray("select_arrow", "upgrade_label", "mini_status", "item_glint")]
 position = Vector2(108, 50)
 script = ExtResource("6_sycs1")
 select_arrow = NodePath("../SelectArrow4")
 upgrade_label = NodePath("../upgrade_label4")
 mini_status = NodePath("../BattleMiniStatus4")
+item_glint = NodePath("../item_glint4")
+glint_delay = 2.0
 
 [node name="SelectArrow1" type="AnimatedSprite2D" parent="familiars/player" unique_id=1857399642]
 visible = false
 z_index = 5
 position = Vector2(-107, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.70819795
+frame_progress = 0.71437407
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow2" type="AnimatedSprite2D" parent="familiars/player" unique_id=962630628]
@@ -225,7 +266,7 @@ visible = false
 z_index = 5
 position = Vector2(-35, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.024523525
+frame_progress = 0.030707614
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow3" type="AnimatedSprite2D" parent="familiars/player" unique_id=529547038]
@@ -233,7 +274,7 @@ visible = false
 z_index = 5
 position = Vector2(36, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.024523525
+frame_progress = 0.030707614
 script = ExtResource("7_213sk")
 
 [node name="SelectArrow4" type="AnimatedSprite2D" parent="familiars/player" unique_id=1867950404]
@@ -241,7 +282,7 @@ visible = false
 z_index = 5
 position = Vector2(108, 7)
 sprite_frames = ExtResource("12_5ix18")
-frame_progress = 0.024523525
+frame_progress = 0.030707614
 script = ExtResource("7_213sk")
 
 [node name="upgrade_label1" type="Label" parent="familiars/player" unique_id=1761104360]
@@ -307,6 +348,31 @@ position = Vector2(36, 77)
 visible = false
 z_index = 2
 position = Vector2(108, 77)
+
+[node name="item_glint1" type="AnimatedSprite2D" parent="familiars/player" unique_id=1968825956]
+position = Vector2(-108, 50)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame = 8
+frame_progress = 1.0
+
+[node name="item_glint2" type="AnimatedSprite2D" parent="familiars/player" unique_id=818017945]
+position = Vector2(-36, 50)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame_progress = 0.41240415
+
+[node name="item_glint3" type="AnimatedSprite2D" parent="familiars/player" unique_id=1420647316]
+position = Vector2(36, 50)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame_progress = 0.41240415
+
+[node name="item_glint4" type="AnimatedSprite2D" parent="familiars/player" unique_id=889209667]
+position = Vector2(108, 50)
+sprite_frames = ExtResource("11_83n5i")
+animation = &"glint"
+frame_progress = 0.41240415
 
 [node name="background" type="Node2D" parent="." unique_id=1709004281]
 visible = false

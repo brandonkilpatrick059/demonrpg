@@ -3,7 +3,7 @@ class_name NPCSealTrader extends StaticBody2D
 var awaiting_start_trade : bool = false
 
 var emerging : bool = false
-var emerged : bool = true
+var emerged : bool = false
 
 var active : bool = true
 

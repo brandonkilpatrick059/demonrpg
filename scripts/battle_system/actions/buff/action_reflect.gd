@@ -33,7 +33,7 @@ func get_announcement(actor : Familiar, target : Familiar) -> String:
 func _ready() -> void:
 	action_name = "DEFLECT"
 	target_type = TargetType.ANY_ALLY
-	energy_cost = 2
+	energy_cost = 1
 
 func clean_up():
 	made_defense = false

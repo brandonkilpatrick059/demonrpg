@@ -1,7 +1,7 @@
+AnimatedSprite2D
 Node
 Label
 Node2D
-AnimatedSprite2D
 AudioStreamPlayer
 StaticBody2D
 CollisionShape2D

@@ -57,7 +57,7 @@ direction = "RIGHT"
 script = ExtResource("9_8hmwl")
 path_text = NodePath("path_text")
 new_base_path = "res://familiars/base/L3_dylith.tscn"
-plus_defense = 10
+plus_defense = 5
 
 [node name="path_text" type="Node" parent="evolutions/dylith" unique_id=833111747]
 script = ExtResource("10_85poi")

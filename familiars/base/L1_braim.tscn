@@ -59,6 +59,6 @@ plus_attack = 5
 [node name="path_text" type="Node" parent="evolutions/carn" unique_id=1703794282]
 script = ExtResource("7_gsyfw")
 language_map = Array[String](["english"])
-text = Array[String](["Path of the Ox"])
+text = Array[String](["Path of the Goat"])
 
 [node name="TypeBeast" parent="." unique_id=696639826 instance=ExtResource("8_fqvrx")]

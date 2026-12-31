@@ -30,7 +30,7 @@ text = Array[String](["[color=red]-30%[/color] WHEN HEALED"])
 
 [node name="energy_back_on_feed" type="Node" parent="." unique_id=1443986140]
 script = ExtResource("4_c352i")
-energy_back = 1
+energy_back = 2
 
 [node name="heal_debuff" type="Node" parent="." unique_id=379645578]
 script = ExtResource("4_tf7go")

@@ -3,6 +3,8 @@ class_name FamiliarSlot extends Node2D
 @export var select_arrow : Node
 @export var upgrade_label : Label
 @export var mini_status : MiniBattleStatus
+@export var item_glint : AnimatedSprite2D
+@export var glint_delay : float = 0.0
 
 func show_select_arrow():
 	select_arrow.visible = true
@@ -31,3 +33,6 @@ func show_upgrade_label(set_text : String):
 
 func hide_upgrade_label():
 	upgrade_label.visible = false
+
+func show_item_glint():
+	item_glint.play("glint")

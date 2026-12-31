@@ -9,15 +9,15 @@ var intro_mult_eng : Array[String] = [
 ]
 
 var no_targets_eng : Array[String] = [
-	"There are no targets."
+	"There are no targets"
 ]
 
 var battle_end_victory_eng : Array[String] = [
-	"Nothing remains."
+	"Nothing remains"
 ]
 
 var battle_end_loss_eng : Array[String] = [
-	"You will soon die."
+	"You will soon die"
 ]
 
 var capture_available_eng : Array[String] = [
@@ -29,11 +29,11 @@ var player_deploy_eng : Array[String] = [
 ]
 
 var player_withdraw_eng : Array[String] = [
-	"Your familiars defend you."
+	"Your familiars defend you"
 ]
 
 var run_eng : Array[String] = [
-	"You manage to escape."
+	"You manage to escape"
 ]
 
 func get_text(code : String) -> String:

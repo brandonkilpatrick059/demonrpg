@@ -36,7 +36,7 @@ material = SubResource("CanvasItemMaterial_3iwel")
 position = Vector2(0, -96)
 up_left_arrow = true
 up_right_arrow = true
-path_names = Array[String](["Boar", "Ox"])
+path_names = Array[String](["Boar", "Goat"])
 
 [node name="Byle" parent="." unique_id=1637801225 instance=ExtResource("1_e8v85")]
 material = SubResource("CanvasItemMaterial_3iwel")

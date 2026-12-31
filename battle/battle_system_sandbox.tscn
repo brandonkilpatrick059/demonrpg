@@ -45,48 +45,63 @@ is_sandbox = true
 
 [node name="opponents" type="Node2D" parent="BattleSystem" unique_id=1490793808]
 
-[node name="L1martyr2" parent="BattleSystem/opponents" unique_id=670741705 instance=ExtResource("3_xl0jl")]
+[node name="L1martyr2" parent="BattleSystem/opponents" unique_id=670741705 node_paths=PackedStringArray("equipped_item") instance=ExtResource("3_xl0jl")]
 max_hp = 40
 current_hp = 40
+equipped_item = NodePath("EquipItemStoneCoin")
 
-[node name="L2shax" parent="BattleSystem/opponents" unique_id=749472024 instance=ExtResource("4_bhxgs")]
+[node name="EquipItemStoneCoin" parent="BattleSystem/opponents/L1martyr2" unique_id=450257335 instance=ExtResource("7_bhxgs")]
+
+[node name="L2shax" parent="BattleSystem/opponents" unique_id=749472024 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_bhxgs")]
 max_hp = 40
 current_hp = 40
 speed = 10
+equipped_item = NodePath("EquipItemQuartzCoin")
 
-[node name="L1martyr4" parent="BattleSystem/opponents" unique_id=1135284385 instance=ExtResource("3_xl0jl")]
+[node name="EquipItemQuartzCoin" parent="BattleSystem/opponents/L2shax" unique_id=1208133125 instance=ExtResource("9_6rqlv")]
+
+[node name="L1martyr4" parent="BattleSystem/opponents" unique_id=1135284385 node_paths=PackedStringArray("equipped_item") instance=ExtResource("3_xl0jl")]
 max_hp = 40
 current_hp = 40
+equipped_item = NodePath("EquipItemQuartzCoin")
 
-[node name="L2gorith" parent="BattleSystem/opponents" unique_id=350619396 instance=ExtResource("5_6rqlv")]
+[node name="EquipItemQuartzCoin" parent="BattleSystem/opponents/L1martyr4" unique_id=979938698 instance=ExtResource("9_6rqlv")]
+
+[node name="L2gorith" parent="BattleSystem/opponents" unique_id=350619396 node_paths=PackedStringArray("equipped_item") instance=ExtResource("5_6rqlv")]
 max_hp = 40
 current_hp = 40
 speed = 1
+equipped_item = NodePath("EquipItemQuartzCoin")
+
+[node name="EquipItemQuartzCoin" parent="BattleSystem/opponents/L2gorith" unique_id=1966165302 instance=ExtResource("9_6rqlv")]
 
 [node name="player" type="Node2D" parent="BattleSystem" unique_id=310176509]
 
 [node name="L3volac" parent="BattleSystem/player" unique_id=1170432072 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_2a837")]
 max_hp = 40
 current_hp = 40
-equipped_item = NodePath("EquipItemStoneCoin")
+equipped_item = NodePath("EquipItemQuartzCoin")
 
-[node name="EquipItemStoneCoin" parent="BattleSystem/player/L3volac" unique_id=450257335 instance=ExtResource("7_bhxgs")]
+[node name="EquipItemQuartzCoin" parent="BattleSystem/player/L3volac" unique_id=1863276595 instance=ExtResource("9_6rqlv")]
 
 [node name="L2maleye" parent="BattleSystem/player" unique_id=2120251354 node_paths=PackedStringArray("equipped_item") instance=ExtResource("6_2a837")]
 max_hp = 40
 current_hp = 40
 equipped_item = NodePath("EquipItemQuartzCoin")
 
-[node name="EquipItemQuartzCoin" parent="BattleSystem/player/L2maleye" unique_id=1208133125 instance=ExtResource("9_6rqlv")]
+[node name="EquipItemQuartzCoin" parent="BattleSystem/player/L2maleye" unique_id=1308291017 instance=ExtResource("9_6rqlv")]
 
 [node name="L2garn" parent="BattleSystem/player" unique_id=1722867992 node_paths=PackedStringArray("equipped_item") instance=ExtResource("7_ow41a")]
 equipped_item = NodePath("EquipItemGlassCoin")
 
 [node name="EquipItemGlassCoin" parent="BattleSystem/player/L2garn" unique_id=1845063025 instance=ExtResource("11_oasyy")]
 
-[node name="L3barbas" parent="BattleSystem/player" unique_id=888126814 instance=ExtResource("10_74jql")]
+[node name="L3barbas" parent="BattleSystem/player" unique_id=888126814 node_paths=PackedStringArray("equipped_item") instance=ExtResource("10_74jql")]
 max_hp = 40
 current_hp = 40
+equipped_item = NodePath("EquipItemQuartzCoin")
+
+[node name="EquipItemQuartzCoin" parent="BattleSystem/player/L3barbas" unique_id=2112185888 instance=ExtResource("9_6rqlv")]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1002522205 groups=["camera"]]
 position = Vector2(160, 90)

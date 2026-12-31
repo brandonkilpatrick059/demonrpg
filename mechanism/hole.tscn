@@ -40,7 +40,7 @@ debug_color = Color(0.886025, 0.3325347, 1.92523e-07, 0.41960785)
 [node name="Text" type="Node" parent="." unique_id=1141723804]
 script = ExtResource("4_8nl1j")
 language_map = Array[String](["english"])
-text = Array[String](["[color=white]The floor crumbles beneath you.[/color]"])
+text = Array[String](["[color=white]The floor crumbles beneath you[/color]"])
 metadata/_custom_type_script = "uid://xtykxchs28xu"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
