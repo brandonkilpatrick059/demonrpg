@@ -21,9 +21,9 @@ text = Array[String](["GLASS COIN"])
 [node name="description" type="Node" parent="." unique_id=1495079430]
 script = ExtResource("3_vp2o3")
 language_map = Array[String](["english"])
-text = Array[String](["[color=green]+2[/color][color=green][color=red] CONSUMED [/color][color=yellow]MAGIC[/color]"])
+text = Array[String](["[color=green]+1[/color][color=green][color=red] CONSUMED [/color][color=yellow]MAGIC[/color]"])
 
 [node name="feed_magic_buff" type="Node" parent="." unique_id=25413987]
 script = ExtResource("4_40l4g")
-buff_consumed_stat_by = 2
+buff_consumed_stat_by = 1
 buff_consumed_stat_name = "magic"

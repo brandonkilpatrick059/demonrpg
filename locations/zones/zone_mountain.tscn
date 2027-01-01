@@ -131,6 +131,7 @@ polygon = PackedVector2Array(144, -144, 168, -144, 168, -216, 192, -216, 192, -4
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1207380185]
 stream = ExtResource("10_50d4d")
+volume_db = -3.0
 autoplay = true
 bus = &"music"
 

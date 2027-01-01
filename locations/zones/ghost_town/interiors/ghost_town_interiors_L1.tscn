@@ -955,7 +955,73 @@ texture = ExtResource("13_rnyrv")
 [node name="effects" type="Node2D" parent="props" unique_id=1627422443]
 
 [node name="water_dripping" parent="props" unique_id=2054320277 instance=ExtResource("16_a0r67")]
-position = Vector2(-408, 192)
+position = Vector2(-408, 168)
+
+[node name="water_dripping2" parent="props" unique_id=56713678 instance=ExtResource("16_a0r67")]
+position = Vector2(-456, 0)
+
+[node name="water_dripping3" parent="props" unique_id=1385618241 instance=ExtResource("16_a0r67")]
+position = Vector2(0, 168)
+
+[node name="water_dripping4" parent="props" unique_id=497138467 instance=ExtResource("16_a0r67")]
+position = Vector2(-24, 0)
+
+[node name="water_dripping5" parent="props" unique_id=929027194 instance=ExtResource("16_a0r67")]
+position = Vector2(456, 168)
+
+[node name="water_dripping6" parent="props" unique_id=277377837 instance=ExtResource("16_a0r67")]
+position = Vector2(528, 0)
+
+[node name="water_dripping7" parent="props" unique_id=1110321455 instance=ExtResource("16_a0r67")]
+position = Vector2(840, 96)
+
+[node name="water_dripping8" parent="props" unique_id=2044506303 instance=ExtResource("16_a0r67")]
+position = Vector2(864, -48)
+
+[node name="water_dripping9" parent="props" unique_id=2114239945 instance=ExtResource("16_a0r67")]
+position = Vector2(984, -48)
+
+[node name="water_dripping10" parent="props" unique_id=1969914280 instance=ExtResource("16_a0r67")]
+position = Vector2(504, -600)
+
+[node name="water_dripping11" parent="props" unique_id=1719330197 instance=ExtResource("16_a0r67")]
+position = Vector2(456, -432)
+
+[node name="water_dripping12" parent="props" unique_id=66600210 instance=ExtResource("16_a0r67")]
+position = Vector2(-48, -600)
+
+[node name="water_dripping13" parent="props" unique_id=1199730383 instance=ExtResource("16_a0r67")]
+position = Vector2(48, -600)
+
+[node name="water_dripping14" parent="props" unique_id=1020338589 instance=ExtResource("16_a0r67")]
+position = Vector2(-480, -432)
+
+[node name="water_dripping15" parent="props" unique_id=546988455 instance=ExtResource("16_a0r67")]
+position = Vector2(-504, -1104)
+
+[node name="water_dripping16" parent="props" unique_id=649292465 instance=ExtResource("16_a0r67")]
+position = Vector2(-456, -936)
+
+[node name="water_dripping17" parent="props" unique_id=1386565524 instance=ExtResource("16_a0r67")]
+position = Vector2(-432, -1536)
+
+[node name="water_dripping18" parent="props" unique_id=1956469435 instance=ExtResource("16_a0r67")]
+position = Vector2(-360, -1704)
+
+[node name="water_dripping19" parent="props" unique_id=127339810 instance=ExtResource("16_a0r67")]
+position = Vector2(-24, -1536)
+
+[node name="water_dripping20" parent="props" unique_id=843071102 instance=ExtResource("16_a0r67")]
+position = Vector2(-72, -1704)
+
+[node name="water_dripping21" parent="props" unique_id=385986523 instance=ExtResource("16_a0r67")]
+position = Vector2(408, -1536)
+
+[node name="water_dripping22" parent="props" unique_id=314924262 instance=ExtResource("16_a0r67")]
+position = Vector2(-456, -2280)
+
+[node name="water_dripping23" parent="props" unique_id=7455908 instance=ExtResource("16_a0r67")]
+position = Vector2(-456, -2952)
 
 [node name="interactable_area_bookshelf" type="StaticBody2D" parent="." unique_id=2058086636 node_paths=PackedStringArray("scripts") groups=["interactable"]]
 z_index = 3

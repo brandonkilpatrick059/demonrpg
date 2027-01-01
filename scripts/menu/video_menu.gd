@@ -4,6 +4,8 @@ extends Node2D
 @onready var aspect_ratio_readout : Label = $menu/aspect_ratio_readout
 @onready var full_screen : Label = $menu/full_screen
 @onready var back : Label = $menu/back
+@onready var screen_shake : Label = $menu/screen_shake
+@onready var screen_shake_readout : Label = $menu/screen_shake_readout
 
 var selected_index : int = 0
 var menu_buttons : Array[String] = []
@@ -26,8 +28,8 @@ func _ready() -> void:
 	var viewport_vect : Vector2 = get_viewport().get_visible_rect().size
 	aspect_ratio_index = aspect_ratios.find(viewport_vect)
 	aspect_ratio_readout.text = ratio_labels[aspect_ratio_index]
-	menu_buttons = ["ASPECT RATIO","FULLSCREEN","BACK"]
-	menu_labels = [aspect_ratio,full_screen,back]
+	menu_buttons = ["ASPECT RATIO","SCREEN SHAKE","FULLSCREEN","BACK"]
+	menu_labels = [aspect_ratio,screen_shake,full_screen,back]
 
 func handle_control():
 	if(Input.is_action_just_pressed("down")):
@@ -56,6 +58,14 @@ func handle_control():
 					get_viewport().mode = 2
 				else:
 					get_viewport().mode = 4
+				parent_menu.play_sound(load("res://audio/effects/bell_quicker.ogg"))
+			"SCREEN SHAKE":
+				if(GlobalSettings.screen_shake_is_active()):
+					GlobalSettings.set_screen_shake_active(false)
+					screen_shake_readout.text = "OFF"
+				else:
+					GlobalSettings.set_screen_shake_active((true))
+					screen_shake_readout.text = "ON"
 				parent_menu.play_sound(load("res://audio/effects/bell_quicker.ogg"))
 			"BACK":
 				queue_free()

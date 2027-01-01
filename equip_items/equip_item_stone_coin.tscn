@@ -21,9 +21,9 @@ text = Array[String](["STONE COIN"])
 [node name="description" type="Node" parent="." unique_id=1495079430]
 script = ExtResource("3_m0f2q")
 language_map = Array[String](["english"])
-text = Array[String](["[color=green]+2[/color][color=green][color=red] CONSUMED [/color][color=yellow]DEFENSE[/color]"])
+text = Array[String](["[color=green]+1[/color][color=green][color=red] CONSUMED [/color][color=yellow]DEFENSE[/color]"])
 
 [node name="feed_defense_buff" type="Node" parent="." unique_id=25413987]
 script = ExtResource("4_naw31")
-buff_consumed_stat_by = 2
+buff_consumed_stat_by = 1
 buff_consumed_stat_name = "defense"

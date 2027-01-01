@@ -17,7 +17,6 @@
 [ext_resource type="PackedScene" uid="uid://bvd7qbovoofww" path="res://familiars/base/L3_barbas.tscn" id="10_74jql"]
 [ext_resource type="Shader" uid="uid://ctbt1f24kbll6" path="res://shaders/rain_shader.gdshader" id="10_utd3o"]
 [ext_resource type="Texture2D" uid="uid://5rlts5urifo0" path="res://sprites/effects/empty_screen_sprite.png" id="11_2a837"]
-[ext_resource type="PackedScene" uid="uid://okuy3yc8m6hs" path="res://equip_items/equip_item_glass_coin.tscn" id="11_oasyy"]
 [ext_resource type="Script" uid="uid://dtp58j4vg44s8" path="res://scripts/utility/rain_effect_layer.gd" id="12_ow41a"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mte6a"]
@@ -56,16 +55,12 @@ equipped_item = NodePath("EquipItemStoneCoin")
 max_hp = 40
 current_hp = 40
 speed = 10
-equipped_item = NodePath("EquipItemQuartzCoin")
-
-[node name="EquipItemQuartzCoin" parent="BattleSystem/opponents/L2shax" unique_id=1208133125 instance=ExtResource("9_6rqlv")]
+equipped_item = NodePath("")
 
 [node name="L1martyr4" parent="BattleSystem/opponents" unique_id=1135284385 node_paths=PackedStringArray("equipped_item") instance=ExtResource("3_xl0jl")]
 max_hp = 40
 current_hp = 40
-equipped_item = NodePath("EquipItemQuartzCoin")
-
-[node name="EquipItemQuartzCoin" parent="BattleSystem/opponents/L1martyr4" unique_id=979938698 instance=ExtResource("9_6rqlv")]
+equipped_item = NodePath("")
 
 [node name="L2gorith" parent="BattleSystem/opponents" unique_id=350619396 node_paths=PackedStringArray("equipped_item") instance=ExtResource("5_6rqlv")]
 max_hp = 40
@@ -80,9 +75,7 @@ equipped_item = NodePath("EquipItemQuartzCoin")
 [node name="L3volac" parent="BattleSystem/player" unique_id=1170432072 node_paths=PackedStringArray("equipped_item") instance=ExtResource("4_2a837")]
 max_hp = 40
 current_hp = 40
-equipped_item = NodePath("EquipItemQuartzCoin")
-
-[node name="EquipItemQuartzCoin" parent="BattleSystem/player/L3volac" unique_id=1863276595 instance=ExtResource("9_6rqlv")]
+equipped_item = NodePath("")
 
 [node name="L2maleye" parent="BattleSystem/player" unique_id=2120251354 node_paths=PackedStringArray("equipped_item") instance=ExtResource("6_2a837")]
 max_hp = 40
@@ -92,9 +85,7 @@ equipped_item = NodePath("EquipItemQuartzCoin")
 [node name="EquipItemQuartzCoin" parent="BattleSystem/player/L2maleye" unique_id=1308291017 instance=ExtResource("9_6rqlv")]
 
 [node name="L2garn" parent="BattleSystem/player" unique_id=1722867992 node_paths=PackedStringArray("equipped_item") instance=ExtResource("7_ow41a")]
-equipped_item = NodePath("EquipItemGlassCoin")
-
-[node name="EquipItemGlassCoin" parent="BattleSystem/player/L2garn" unique_id=1845063025 instance=ExtResource("11_oasyy")]
+equipped_item = NodePath("")
 
 [node name="L3barbas" parent="BattleSystem/player" unique_id=888126814 node_paths=PackedStringArray("equipped_item") instance=ExtResource("10_74jql")]
 max_hp = 40

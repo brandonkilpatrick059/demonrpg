@@ -108,9 +108,10 @@ func establish_origin():
 	origin = global_position
 
 func set_shake_degree(degree : int ):
-	shake_degree = degree
-	var controller_shake_degree = float(degree/6.0)
-	Input.start_joy_vibration(0,0.0,controller_shake_degree,0.5)
+	if(GlobalSettings.screen_shake_is_active()):
+		shake_degree = degree
+		var controller_shake_degree = float(degree/6.0)
+		Input.start_joy_vibration(0,0.0,controller_shake_degree,0.5)
 
 func set_familiars(set_player_familiars : Array[Familiar],
 set_opponent_familiars : Array[Familiar]):
@@ -454,17 +455,6 @@ func show_item_glints():
 		positions_index = positions_index + 1
 	else:
 		item_glint_shown = true
-	#for position : FamiliarSlot in opponent_positions:
-		#if(position.get_child_count() > 0):
-			#var familiar : Familiar = position.get_child(0)
-			#if(familiar.get_equipped_item() != null):
-				#position.show_item_glint()
-	#for position : FamiliarSlot in player_positions:
-		#if(position.get_child_count() > 0):
-			#var familiar : Familiar = position.get_child(0)
-			#if(familiar.get_equipped_item() != null):
-				#position.show_item_glint()
-	
 
 func show_status(familiar : Familiar):
 	status.global_position = familiar.global_position + Vector2(0,-64)

@@ -64,6 +64,7 @@ size = Vector2(24, 24)
 
 [sub_resource type="LabelSettings" id="LabelSettings_cea73"]
 font = ExtResource("14_k8f30")
+font_size = 8
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_uyohr"]
 shader = ExtResource("18_clcgd")
@@ -196,6 +197,7 @@ tile_set = ExtResource("4_rqhk6")
 collision_enabled = false
 
 [node name="walls" type="StaticBody2D" parent="." unique_id=444147778]
+visible = false
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="walls" unique_id=629223685]
 z_index = 10
@@ -440,6 +442,20 @@ position = Vector2(1560, -348)
 texture = ExtResource("10_ag6iq")
 offset = Vector2(12, 0)
 
+[node name="house_number" type="Label" parent="props/mine_building" unique_id=144061719]
+z_index = 10
+offset_left = 1560.0
+offset_top = -373.0
+offset_right = 1618.0
+offset_bottom = -250.0
+text = "STORE
+
+
+
+
+"
+label_settings = SubResource("LabelSettings_cea73")
+
 [node name="mine_church" type="Node2D" parent="props" unique_id=262577159]
 modulate = Color(0.65986115, 0.7197022, 0.7765929, 1)
 z_index = 6
@@ -521,6 +537,20 @@ z_index = -4
 position = Vector2(1560, -348)
 texture = ExtResource("10_ag6iq")
 offset = Vector2(12, 0)
+
+[node name="house_number" type="Label" parent="props/mine_building2" unique_id=1388421653]
+z_index = 10
+offset_left = 1559.0
+offset_top = -373.0
+offset_right = 1617.0
+offset_bottom = -250.0
+text = "SCHOOL
+
+
+
+
+"
+label_settings = SubResource("LabelSettings_cea73")
 
 [node name="company_house_1" type="Node2D" parent="props" unique_id=396368547]
 modulate = Color(0.65986115, 0.7197022, 0.7765929, 1)
