@@ -182,6 +182,16 @@ func handle_input():
 			if(grid_aligned() and $input_timer.is_stopped()):
 				handle_interact()
 
+func deactivate_summary():
+	if(showing_summary):
+		if(get_tree().get_first_node_in_group("rain_effect") != null):
+			var rain_effect = get_tree().get_first_node_in_group("rain_effect")
+			if(rain_effect.is_active()):
+				rain_effect.visible = true
+		showing_summary = false
+		$AudioStreamPlayer.stream = load("res://audio/effects/bell_quick.ogg")
+		$AudioStreamPlayer.play()
+
 func activate_summary():
 	if(familiar_team.size() > 0):
 		if(not showing_summary && $input_timer.is_stopped()):

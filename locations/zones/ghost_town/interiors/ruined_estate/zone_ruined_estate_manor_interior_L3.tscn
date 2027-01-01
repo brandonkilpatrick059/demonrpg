@@ -527,7 +527,7 @@ text = Array[String](["\"Those infernal miners have been digging tunnels between
 [node name="text5" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=1543070996]
 script = ExtResource("12_tq3q0")
 language_map = Array[String](["english"])
-text = Array[String](["\"No doubt trying to escape the watchful eyes of my guards.\""])
+text = Array[String](["\"No doubt trying to escape the scrutiny of my guards.\""])
 
 [node name="text7" type="Node" parent="props/interactable_area_book_office_1/play_texts2" unique_id=1579797136]
 script = ExtResource("12_tq3q0")

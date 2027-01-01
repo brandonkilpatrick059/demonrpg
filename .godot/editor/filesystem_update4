@@ -107,3 +107,6 @@ res://equip_items/equip_item_quartz_coin.tscn
 res://equip_items/equip_item_stone_coin.tscn
 res://scripts/utility/global_settings.gd
 res://locations/zones/ghost_town/zone_ghost_town.tscn
+res://locations/zones/ghost_town/interiors/ruined_estate/zone_ruined_estate_manor_interior_L3.tscn
+res://scripts/character/player/player.gd
+res://scripts/interface/familiar_summary.gd

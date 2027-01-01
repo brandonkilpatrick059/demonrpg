@@ -290,8 +290,9 @@ func handle_input():
 func exit_summary():
 	if(current_familiar != null):
 		current_familiar.set_inactive()
-	var player = get_tree().get_first_node_in_group("player")
+	var player : Player = get_tree().get_first_node_in_group("player")
 	current_familiar.reparent(player)
+	player.deactivate_summary()
 	if(not grimoire_mode):
 		get_tree().paused = false
 	if(equip_item_mode):
